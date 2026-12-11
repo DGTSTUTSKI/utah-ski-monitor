@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T11:10:42",
-   "last_ok_text": "Dec 11 11:10 AM",
+   "last_ok": "2026-12-11T12:33:18",
+   "last_ok_text": "Dec 11 12:33 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T11:10:43",
-   "last_ok_text": "Dec 11 11:10 AM",
+   "last_ok": "2026-12-11T12:33:19",
+   "last_ok_text": "Dec 11 12:33 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T11:10:43",
-   "last_ok_text": "Dec 11 11:10 AM",
+   "last_ok": "2026-12-11T12:33:19",
+   "last_ok_text": "Dec 11 12:33 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T11:10:43",
-   "last_ok_text": "Dec 11 11:10 AM",
+   "last_ok": "2026-12-11T12:33:19",
+   "last_ok_text": "Dec 11 12:33 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -3246,7 +3246,7 @@
  },
  "days": {
   "2026-12-11": {
-   "checks": 2,
+   "checks": 3,
    "solitude": {},
    "snowbird": {},
    "alta": {},
