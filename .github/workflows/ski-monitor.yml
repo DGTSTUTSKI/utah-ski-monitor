@@ -1,0 +1,83 @@
+name: Ski monitor
+run-name: ${{ github.event_name == 'schedule' && 'Scheduled check' || format('Manual - {0}', inputs.task) }}
+
+on:
+  schedule:
+    # Every 5 minutes from 5:02 AM to 6:57 PM Utah time. GitHub often starts these late.
+    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 5-18 * * *'
+      timezone: 'America/Denver'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'What to run'
+        type: choice
+        default: check
+        options:
+          - check
+          - probe
+          - status
+          - test-email
+
+permissions:
+  contents: write          # lets a run save the status files back to this repository
+
+concurrency:
+  group: ski-monitor       # never two runs at once
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: America/Denver
+      TASK: ${{ inputs.task || 'check' }}
+      UTAH_SKI_EMAIL_USER: ${{ secrets.SKI_EMAIL_USER }}
+      UTAH_SKI_SMTP_PASSWORD: ${{ secrets.SKI_EMAIL_APP_PASSWORD }}
+      UTAH_SKI_EMAIL_TO: ${{ secrets.SKI_EMAIL_TO }}
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}       # the newest saved status, even if this run had to wait its turn
+
+      - name: Run the task
+        run: |
+          for address in $(echo "$UTAH_SKI_EMAIL_USER,$UTAH_SKI_EMAIL_TO" | tr ',;' '  '); do
+            echo "::add-mask::$address"                              # keep every address out of this public log
+          done
+          script=$(ls utah_ski_monitor_*.py | sort -V | tail -n 1)   # newest version in the repository
+          probe=$(ls utah_ski_probe*.py | sort -V | tail -n 1)
+          echo "Task: $TASK | $script | $(python3 --version)"
+          case "$TASK" in
+            probe)      python3 "$probe" ;;
+            status)     python3 "$script" --status --all ;;
+            test-email) python3 "$script" --test-email ;;
+            *)
+              code=0
+              python3 "$script" --once || code=$?
+              case "$code" in
+                0) ;;
+                3) echo "::warning::No resort answered on this run. It will try again on the next one." ;;
+                4) echo "::error::An alert email could not be sent. The reason is in the lines above. The alert is kept and tried again on later runs."
+                   exit 1 ;;
+                *) exit "$code" ;;
+              esac
+              ;;
+          esac
+
+      - name: Save the status files
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in utah_ski_state.json utah_ski_changes.csv; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "Nothing to save."
+          else
+            git commit -q -m "Status update $(date '+%Y-%m-%d %H:%M')"
+            git push -q || { git pull -q --rebase && git push -q; }
+            echo "Saved."
+          fi
