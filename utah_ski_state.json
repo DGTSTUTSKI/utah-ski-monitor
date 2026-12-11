@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T12:33:18",
-   "last_ok_text": "Dec 11 12:33 PM",
+   "last_ok": "2026-12-11T13:48:31",
+   "last_ok_text": "Dec 11 1:48 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T12:33:19",
-   "last_ok_text": "Dec 11 12:33 PM",
+   "last_ok": "2026-12-11T13:48:31",
+   "last_ok_text": "Dec 11 1:48 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T12:33:19",
-   "last_ok_text": "Dec 11 12:33 PM",
+   "last_ok": "2026-12-11T13:48:31",
+   "last_ok_text": "Dec 11 1:48 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1941,16 +1941,16 @@
      },
      "area-2": {
       "name": "Ballroom",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-11T09:53:08",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "area-3": {
       "name": "Backside",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-11T09:53:08",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "area-4": {
@@ -2301,32 +2301,32 @@
      },
      "run-73": {
       "name": "Glory Gulch",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-74": {
       "name": "Running Dog Nose",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-75": {
       "name": "Glory Hole",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-76": {
       "name": "Yellow Trail",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-77": {
       "name": "East Greeley",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-106": {
@@ -2451,8 +2451,8 @@
      },
      "run-78": {
       "name": "Eddie's High Nowhere",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-79": {
@@ -2619,32 +2619,32 @@
      },
      "run-107": {
       "name": "Ballroom",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-108": {
       "name": "Harold's",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-109": {
       "name": "Shoulder Traverse",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-111": {
       "name": "Baldy Shoulder",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-112": {
       "name": "Tombstone",
-      "status": "open",
-      "since": "2026-12-11T09:53:08",
+      "status": "closed",
+      "since": "2026-12-11T13:48:31",
       "seen": "2026-12-11"
      },
      "run-43": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T12:33:19",
-   "last_ok_text": "Dec 11 12:33 PM",
+   "last_ok": "2026-12-11T13:48:32",
+   "last_ok_text": "Dec 11 1:48 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -3246,10 +3246,54 @@
  },
  "days": {
   "2026-12-11": {
-   "checks": 3,
+   "checks": 4,
    "solitude": {},
    "snowbird": {},
-   "alta": {},
+   "alta": {
+    "gates": {
+     "area-2": {
+      "closed": "1:48 PM"
+     },
+     "area-3": {
+      "closed": "1:48 PM"
+     }
+    },
+    "trails": {
+     "run-73": {
+      "closed": "1:48 PM"
+     },
+     "run-74": {
+      "closed": "1:48 PM"
+     },
+     "run-75": {
+      "closed": "1:48 PM"
+     },
+     "run-76": {
+      "closed": "1:48 PM"
+     },
+     "run-77": {
+      "closed": "1:48 PM"
+     },
+     "run-78": {
+      "closed": "1:48 PM"
+     },
+     "run-107": {
+      "closed": "1:48 PM"
+     },
+     "run-108": {
+      "closed": "1:48 PM"
+     },
+     "run-109": {
+      "closed": "1:48 PM"
+     },
+     "run-111": {
+      "closed": "1:48 PM"
+     },
+     "run-112": {
+      "closed": "1:48 PM"
+     }
+    }
+   },
    "brighton": {}
   }
  },
