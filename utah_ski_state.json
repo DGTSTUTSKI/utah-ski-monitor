@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T16:50:11",
-   "last_ok_text": "Dec 11 4:50 PM",
+   "last_ok": "2026-12-11T17:51:04",
+   "last_ok_text": "Dec 11 5:51 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -680,8 +680,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T16:50:11",
-   "last_ok_text": "Dec 11 4:50 PM",
+   "last_ok": "2026-12-11T17:51:04",
+   "last_ok_text": "Dec 11 5:51 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -705,8 +705,8 @@
      },
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
       "name": "Chickadee",
-      "status": "open",
-      "since": "2026-12-11T09:53:07",
+      "status": "expected",
+      "since": "2026-12-11T17:51:04",
       "seen": "2026-12-11"
      },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
@@ -1873,8 +1873,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T16:50:12",
-   "last_ok_text": "Dec 11 4:50 PM",
+   "last_ok": "2026-12-11T17:51:04",
+   "last_ok_text": "Dec 11 5:51 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2741,8 +2741,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T16:50:12",
-   "last_ok_text": "Dec 11 4:50 PM",
+   "last_ok": "2026-12-11T17:51:05",
+   "last_ok_text": "Dec 11 5:51 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -3260,7 +3260,7 @@
  },
  "days": {
   "2026-12-11": {
-   "checks": 7,
+   "checks": 8,
    "solitude": {
     "lifts": {
      "535": {
@@ -3305,6 +3305,9 @@
      },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "closed": "4:50 PM"
+     },
+     "40cf3fc5-e802-4508-9153-03778dec1e2c": {
+      "closed": "5:51 PM"
      }
     }
    },
