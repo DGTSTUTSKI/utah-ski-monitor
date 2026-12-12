@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-12T07:25:19",
-   "last_ok_text": "Dec 12 7:25 AM",
+   "last_ok": "2026-12-12T08:33:57",
+   "last_ok_text": "Dec 12 8:33 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -680,8 +680,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-12T07:25:20",
-   "last_ok_text": "Dec 12 7:25 AM",
+   "last_ok": "2026-12-12T08:33:58",
+   "last_ok_text": "Dec 12 8:33 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -773,8 +773,8 @@
     "gates": {
      "160f2c72-42ab-45c4-ba6e-ee6bca9fb3bd": {
       "name": "Cirque Traverse",
-      "status": "open",
-      "since": "2026-12-11T09:53:07",
+      "status": "closed",
+      "since": "2026-12-12T08:33:58",
       "seen": "2026-12-12"
      },
      "5d2dfb0d-1977-49c6-a078-ddf353f246ba": {
@@ -785,20 +785,20 @@
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
       "name": "High Baldy",
-      "status": "open",
-      "since": "2026-12-11T09:53:07",
+      "status": "closed",
+      "since": "2026-12-12T08:33:58",
       "seen": "2026-12-12"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "name": "Mineral Basin",
-      "status": "open",
-      "since": "2026-12-11T09:53:07",
+      "status": "closed",
+      "since": "2026-12-12T08:33:58",
       "seen": "2026-12-12"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
       "name": "Peruvian Gulch",
-      "status": "open",
-      "since": "2026-12-11T09:53:07",
+      "status": "closed",
+      "since": "2026-12-12T08:33:58",
       "seen": "2026-12-12"
      },
      "33c50988-831d-4f57-9454-02117fdcaf7e": {
@@ -1873,8 +1873,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-12T07:25:20",
-   "last_ok_text": "Dec 12 7:25 AM",
+   "last_ok": "2026-12-12T08:33:59",
+   "last_ok_text": "Dec 12 8:33 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2740,8 +2740,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-12T07:25:20",
-   "last_ok_text": "Dec 12 7:25 AM",
+   "last_ok": "2026-12-12T08:33:59",
+   "last_ok_text": "Dec 12 8:33 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -3696,6 +3696,18 @@
     "gates": {
      "33c50988-831d-4f57-9454-02117fdcaf7e": {
       "closed": "7:25 AM"
+     },
+     "160f2c72-42ab-45c4-ba6e-ee6bca9fb3bd": {
+      "closed": "8:33 AM"
+     },
+     "d7e05482-c761-432c-8865-325194f4323e": {
+      "closed": "8:33 AM"
+     },
+     "d2272159-05b3-49ee-b076-c75d98324920": {
+      "closed": "8:33 AM"
+     },
+     "b821409c-661a-4e14-b44e-4cce05fd17e6": {
+      "closed": "8:33 AM"
      }
     },
     "trails": {
@@ -3765,7 +3777,7 @@
      }
     }
    },
-   "checks": 2
+   "checks": 3
   }
  },
  "last_summary": "2026-12-11",
