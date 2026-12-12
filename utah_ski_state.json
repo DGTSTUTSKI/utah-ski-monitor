@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-12T11:34:30",
-   "last_ok_text": "Dec 12 11:34 AM",
+   "last_ok": "2026-12-12T12:53:44",
+   "last_ok_text": "Dec 12 12:53 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -137,8 +137,8 @@
      },
      "3273": {
       "name": "Home Run",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-12T12:53:44",
       "seen": "2026-12-12"
      },
      "3274": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-12T11:34:30",
-   "last_ok_text": "Dec 12 11:34 AM",
+   "last_ok": "2026-12-12T12:53:45",
+   "last_ok_text": "Dec 12 12:53 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -952,8 +952,8 @@
      },
      "20f6c6b4-5ba6-4b27-b1af-0b9f297d16de": {
       "name": "West 2nd South",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "068a17b1-8b6b-4780-b194-408b41438e74": {
@@ -1846,8 +1846,8 @@
      },
      "7e7fb6ee-9333-4386-9614-23ce69b4fae9": {
       "name": "Elbow Proper",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "3242a94a-3bb8-4886-ac0f-5be08beb363e": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-12T11:34:31",
-   "last_ok_text": "Dec 12 11:34 AM",
+   "last_ok": "2026-12-12T12:53:45",
+   "last_ok_text": "Dec 12 12:53 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1983,19 +1983,17 @@
      },
      "area-9": {
       "name": "Catherine's Area",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-11T16:50:12",
-      "seen": "2026-12-12",
-      "label": "scheduled"
+      "since": "2026-12-12T12:53:45",
+      "seen": "2026-12-12"
      },
      "area-10": {
       "name": "Supreme Bowl",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-11T16:50:12",
-      "seen": "2026-12-12",
-      "label": "scheduled"
+      "since": "2026-12-12T12:53:45",
+      "seen": "2026-12-12"
      },
      "area-11": {
       "name": "East Castle",
@@ -2006,11 +2004,10 @@
      },
      "area-12": {
       "name": "Summer Road",
-      "status": "expected",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-11T16:50:12",
-      "seen": "2026-12-12",
-      "label": "scheduled"
+      "since": "2026-12-12T12:53:45",
+      "seen": "2026-12-12"
      }
     },
     "trails": {
@@ -2130,74 +2127,74 @@
      },
      "run-53": {
       "name": "Catherine's Outrun",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-54": {
       "name": "Last Chance",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-55": {
       "name": "Snowshoe Hill",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-56": {
       "name": "Sunset",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-57": {
       "name": "So Long",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-58": {
       "name": "Sidewinder",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-59": {
       "name": "Back Forty",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-60": {
       "name": "Spiney Chutes",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-61": {
       "name": "Piney Glade",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-62": {
       "name": "Supreme Challenge",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-63": {
       "name": "Hammer Head",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-64": {
       "name": "Aviary",
-      "status": "closed",
-      "since": "2026-12-11T15:50:12",
+      "status": "open",
+      "since": "2026-12-12T12:53:45",
       "seen": "2026-12-12"
      },
      "run-65": {
@@ -2730,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-12T11:34:31",
-   "last_ok_text": "Dec 12 11:34 AM",
+   "last_ok": "2026-12-12T12:53:45",
+   "last_ok_text": "Dec 12 12:53 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -3701,6 +3698,9 @@
     "trails": {
      "3283": {
       "opened": "9:38 AM"
+     },
+     "3273": {
+      "opened": "12:53 PM"
      }
     }
    },
@@ -3965,6 +3965,12 @@
      },
      "1ec97bd8-183f-46bd-90f8-8d5f52339d98": {
       "opened": "11:34 AM"
+     },
+     "20f6c6b4-5ba6-4b27-b1af-0b9f297d16de": {
+      "opened": "12:53 PM"
+     },
+     "7e7fb6ee-9333-4386-9614-23ce69b4fae9": {
+      "opened": "12:53 PM"
      }
     },
     "lifts": {
@@ -3997,7 +4003,14 @@
      },
      "area-13": {
       "opened": "10:40 AM"
-     }
+     },
+     "area-9": {
+      "opened": "12:53 PM"
+     },
+     "area-10": {
+      "opened": "12:53 PM"
+     },
+     "area-12": {}
     },
     "lifts": {
      "lift-2": {
@@ -4239,6 +4252,42 @@
      },
      "run-65": {
       "opened": "11:34 AM"
+     },
+     "run-53": {
+      "opened": "12:53 PM"
+     },
+     "run-54": {
+      "opened": "12:53 PM"
+     },
+     "run-55": {
+      "opened": "12:53 PM"
+     },
+     "run-56": {
+      "opened": "12:53 PM"
+     },
+     "run-57": {
+      "opened": "12:53 PM"
+     },
+     "run-58": {
+      "opened": "12:53 PM"
+     },
+     "run-59": {
+      "opened": "12:53 PM"
+     },
+     "run-60": {
+      "opened": "12:53 PM"
+     },
+     "run-61": {
+      "opened": "12:53 PM"
+     },
+     "run-62": {
+      "opened": "12:53 PM"
+     },
+     "run-63": {
+      "opened": "12:53 PM"
+     },
+     "run-64": {
+      "opened": "12:53 PM"
      }
     }
    },
@@ -4267,7 +4316,7 @@
      }
     }
    },
-   "checks": 6
+   "checks": 7
   }
  },
  "last_summary": "2026-12-11",
