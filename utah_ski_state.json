@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T17:51:04",
-   "last_ok_text": "Dec 11 5:51 PM",
+   "last_ok": "2026-12-11T19:40:23",
+   "last_ok_text": "Dec 11 7:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -680,8 +680,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T17:51:04",
-   "last_ok_text": "Dec 11 5:51 PM",
+   "last_ok": "2026-12-11T19:40:25",
+   "last_ok_text": "Dec 11 7:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1873,8 +1873,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T17:51:04",
-   "last_ok_text": "Dec 11 5:51 PM",
+   "last_ok": "2026-12-11T19:40:25",
+   "last_ok_text": "Dec 11 7:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2741,8 +2741,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-11T17:51:05",
-   "last_ok_text": "Dec 11 5:51 PM",
+   "last_ok": "2026-12-11T19:40:25",
+   "last_ok_text": "Dec 11 7:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -3260,7 +3260,7 @@
  },
  "days": {
   "2026-12-11": {
-   "checks": 8,
+   "checks": 9,
    "solitude": {
     "lifts": {
      "535": {
