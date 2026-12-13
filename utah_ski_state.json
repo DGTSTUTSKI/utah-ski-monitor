@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-13T11:38:25",
-   "last_ok_text": "Dec 13 11:38 AM",
+   "last_ok": "2026-12-13T12:55:17",
+   "last_ok_text": "Dec 13 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-13T11:38:25",
-   "last_ok_text": "Dec 13 11:38 AM",
+   "last_ok": "2026-12-13T12:55:18",
+   "last_ok_text": "Dec 13 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1690,8 +1690,8 @@
      },
      "096c3c46-89f1-41f9-9214-c03acba8152c": {
       "name": "Chamonix Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-13T12:55:18",
       "seen": "2026-12-13"
      },
      "84d2d4bf-1eea-404d-abc5-9d1e2db72283": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-13T11:38:26",
-   "last_ok_text": "Dec 13 11:38 AM",
+   "last_ok": "2026-12-13T12:55:19",
+   "last_ok_text": "Dec 13 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-13T11:38:26",
-   "last_ok_text": "Dec 13 11:38 AM",
+   "last_ok": "2026-12-13T12:55:19",
+   "last_ok_text": "Dec 13 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -4562,6 +4562,9 @@
      },
      "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
       "opened": "10:43 AM"
+     },
+     "096c3c46-89f1-41f9-9214-c03acba8152c": {
+      "opened": "12:55 PM"
      }
     },
     "gates": {
@@ -4954,7 +4957,7 @@
      }
     }
    },
-   "checks": 6
+   "checks": 7
   }
  },
  "last_summary": "2026-12-12",
