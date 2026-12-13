@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-13T14:47:00",
-   "last_ok_text": "Dec 13 2:47 PM",
+   "last_ok": "2026-12-13T15:48:40",
+   "last_ok_text": "Dec 13 3:48 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-13T14:47:01",
-   "last_ok_text": "Dec 13 2:47 PM",
+   "last_ok": "2026-12-13T15:48:40",
+   "last_ok_text": "Dec 13 3:48 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -708,8 +708,8 @@
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "name": "Mineral Basin",
-      "status": "open",
-      "since": "2026-12-13T10:43:00",
+      "status": "expected",
+      "since": "2026-12-13T15:48:40",
       "seen": "2026-12-13"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-13T14:47:01",
-   "last_ok_text": "Dec 13 2:47 PM",
+   "last_ok": "2026-12-13T15:48:40",
+   "last_ok_text": "Dec 13 3:48 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-13T14:47:01",
-   "last_ok_text": "Dec 13 2:47 PM",
+   "last_ok": "2026-12-13T15:48:40",
+   "last_ok_text": "Dec 13 3:48 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -4463,7 +4463,8 @@
       "opened": "9:43 AM"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
-      "opened": "10:43 AM"
+      "opened": "10:43 AM",
+      "closed": "3:48 PM"
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
       "opened": "9:43 AM"
@@ -4993,7 +4994,7 @@
      }
     }
    },
-   "checks": 9
+   "checks": 10
   }
  },
  "last_summary": "2026-12-12",
