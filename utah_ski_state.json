@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-14T14:10:09",
-   "last_ok_text": "Dec 14 2:10 PM",
+   "last_ok": "2026-12-14T15:15:49",
+   "last_ok_text": "Dec 14 3:15 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-14T14:10:10",
-   "last_ok_text": "Dec 14 2:10 PM",
+   "last_ok": "2026-12-14T15:15:49",
+   "last_ok_text": "Dec 14 3:15 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-14T14:10:11",
-   "last_ok_text": "Dec 14 2:10 PM",
+   "last_ok": "2026-12-14T15:15:50",
+   "last_ok_text": "Dec 14 3:15 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1983,16 +1983,16 @@
      },
      "area-9": {
       "name": "Catherine's Area",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-14T11:38:38",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "area-10": {
       "name": "Supreme Bowl",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-14T11:38:38",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "area-11": {
@@ -2127,74 +2127,74 @@
      },
      "run-53": {
       "name": "Catherine's Outrun",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-54": {
       "name": "Last Chance",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-55": {
       "name": "Snowshoe Hill",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-56": {
       "name": "Sunset",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-57": {
       "name": "So Long",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-58": {
       "name": "Sidewinder",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-59": {
       "name": "Back Forty",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-60": {
       "name": "Spiney Chutes",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-61": {
       "name": "Piney Glade",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-62": {
       "name": "Supreme Challenge",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-63": {
       "name": "Hammer Head",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-64": {
       "name": "Aviary",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-14T15:15:50",
       "seen": "2026-12-14"
      },
      "run-65": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-14T14:10:11",
-   "last_ok_text": "Dec 14 2:10 PM",
+   "last_ok": "2026-12-14T15:15:50",
+   "last_ok_text": "Dec 14 3:15 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -5250,10 +5250,12 @@
       "opened": "10:14 AM"
      },
      "area-9": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "area-10": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "gate-2": {
       "opened": "12:58 PM"
@@ -5504,40 +5506,52 @@
       "opened": "11:38 AM"
      },
      "run-53": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-54": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-55": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-56": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-57": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-58": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-59": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-60": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-61": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-62": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-63": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-64": {
-      "opened": "11:38 AM"
+      "opened": "11:38 AM",
+      "closed": "3:15 PM"
      },
      "run-65": {
       "opened": "11:38 AM"
@@ -5560,7 +5574,7 @@
      }
     }
    },
-   "checks": 6
+   "checks": 7
   }
  },
  "last_summary": "2026-12-13",
