@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-14T12:58:11",
-   "last_ok_text": "Dec 14 12:58 PM",
+   "last_ok": "2026-12-14T14:10:09",
+   "last_ok_text": "Dec 14 2:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-14T12:58:11",
-   "last_ok_text": "Dec 14 12:58 PM",
+   "last_ok": "2026-12-14T14:10:10",
+   "last_ok_text": "Dec 14 2:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-14T12:58:12",
-   "last_ok_text": "Dec 14 12:58 PM",
+   "last_ok": "2026-12-14T14:10:11",
+   "last_ok_text": "Dec 14 2:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2004,9 +2004,9 @@
      },
      "area-12": {
       "name": "Summer Road",
-      "status": "closed",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-14T10:14:17",
+      "since": "2026-12-14T14:10:11",
       "seen": "2026-12-14"
      }
     },
@@ -2073,8 +2073,8 @@
      },
      "run-52": {
       "name": "Summer Road",
-      "status": "closed",
-      "since": "2026-12-13T16:43:19",
+      "status": "open",
+      "since": "2026-12-14T14:10:11",
       "seen": "2026-12-14"
      },
      "run-11": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-14T12:58:12",
-   "last_ok_text": "Dec 14 12:58 PM",
+   "last_ok": "2026-12-14T14:10:11",
+   "last_ok_text": "Dec 14 2:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2752,8 +2752,8 @@
      },
      "n:great western express": {
       "name": "Great Western Express",
-      "status": "hold",
-      "since": "2026-12-14T10:14:17",
+      "status": "open",
+      "since": "2026-12-14T14:10:11",
       "seen": "2026-12-14"
      },
      "n:majestic": {
@@ -2776,8 +2776,8 @@
      },
      "n:snake creek": {
       "name": "Snake Creek",
-      "status": "hold",
-      "since": "2026-12-14T10:14:17",
+      "status": "open",
+      "since": "2026-12-14T14:10:11",
       "seen": "2026-12-14"
      }
     },
@@ -5243,7 +5243,9 @@
       "opened": "10:14 AM"
      },
      "area-8": {},
-     "area-12": {},
+     "area-12": {
+      "opened": "2:10 PM"
+     },
      "gate-4": {
       "opened": "10:14 AM"
      },
@@ -5539,6 +5541,9 @@
      },
      "run-65": {
       "opened": "11:38 AM"
+     },
+     "run-52": {
+      "opened": "2:10 PM"
      }
     }
    },
@@ -5548,14 +5553,14 @@
       "closed": "10:14 AM"
      },
      "n:great western express": {
-      "closed": "10:14 AM"
+      "opened": "2:10 PM"
      },
      "n:snake creek": {
-      "closed": "10:14 AM"
+      "opened": "2:10 PM"
      }
     }
    },
-   "checks": 5
+   "checks": 6
   }
  },
  "last_summary": "2026-12-13",
