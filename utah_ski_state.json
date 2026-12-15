@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T11:04:38",
-   "last_ok_text": "Dec 15 11:04 AM",
+   "last_ok": "2026-12-15T12:27:56",
+   "last_ok_text": "Dec 15 12:27 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T11:04:38",
-   "last_ok_text": "Dec 15 11:04 AM",
+   "last_ok": "2026-12-15T12:27:57",
+   "last_ok_text": "Dec 15 12:27 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -892,8 +892,8 @@
      },
      "d8f7d983-10a7-4fec-89c0-cb0a667cd583": {
       "name": "Black Forest",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "c8530900-c01b-4c0b-8dd9-6e1e3586cee4": {
@@ -988,8 +988,8 @@
      },
      "815eccff-fa88-409b-9602-f5623c906a63": {
       "name": "Organ Grinder",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "4b5e133b-5188-4ed1-a772-4b48252cab4e": {
@@ -1144,26 +1144,26 @@
      },
      "70f7d221-42e7-495f-8111-6196248db4c5": {
       "name": "Road to Provo",
-      "status": "closed",
-      "since": "2026-12-14T11:38:38",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "018bb9e0-ecc0-471c-ac22-de03b9e5c12b": {
       "name": "Old Ladies",
-      "status": "closed",
-      "since": "2026-12-14T11:38:38",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "90494e32-c7e2-46d6-8afb-641a87988a05": {
       "name": "Shireen",
-      "status": "closed",
-      "since": "2026-12-14T11:38:38",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "68b8096e-c081-4d08-8410-7b81574161cf": {
       "name": "Mark Malu Fork",
-      "status": "closed",
-      "since": "2026-12-14T11:38:38",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "5a843855-7d69-4a31-b2f2-0242077a60d3": {
@@ -1270,8 +1270,8 @@
      },
      "69d966f4-32e3-45b0-a868-b44e546775dd": {
       "name": "Carbonate",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "7e84ee50-4623-466d-8c5c-9e82654a467b": {
@@ -1432,8 +1432,8 @@
      },
      "5d985ed6-cd92-48ce-ad9d-8678e65e08a6": {
       "name": "Chip's Bypass",
-      "status": "closed",
-      "since": "2026-12-12T09:38:28",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "5e8b3b0b-bba5-47e4-8083-2fcf87d37468": {
@@ -1768,8 +1768,8 @@
      },
      "98c881c2-a556-4e08-85ec-bcab5b156362": {
       "name": "Silver Dipper",
-      "status": "closed",
-      "since": "2026-12-14T11:38:38",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "7b7521a9-f902-4cfe-ac67-bec950deb405": {
@@ -1816,8 +1816,8 @@
      },
      "fd128400-724a-49e9-a856-0554feafc862": {
       "name": "Lower White Diamonds",
-      "status": "closed",
-      "since": "2026-12-14T11:38:38",
+      "status": "open",
+      "since": "2026-12-15T12:27:57",
       "seen": "2026-12-15"
      },
      "e3692af5-985c-4b0c-9033-009648bba9e4": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T11:04:39",
-   "last_ok_text": "Dec 15 11:04 AM",
+   "last_ok": "2026-12-15T12:27:57",
+   "last_ok_text": "Dec 15 12:27 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T11:04:39",
-   "last_ok_text": "Dec 15 11:04 AM",
+   "last_ok": "2026-12-15T12:27:58",
+   "last_ok_text": "Dec 15 12:27 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -5744,6 +5744,36 @@
      },
      "49007e2a-0256-471d-9660-698c2f46f7dc": {
       "opened": "11:04 AM"
+     },
+     "d8f7d983-10a7-4fec-89c0-cb0a667cd583": {
+      "opened": "12:27 PM"
+     },
+     "815eccff-fa88-409b-9602-f5623c906a63": {
+      "opened": "12:27 PM"
+     },
+     "70f7d221-42e7-495f-8111-6196248db4c5": {
+      "opened": "12:27 PM"
+     },
+     "018bb9e0-ecc0-471c-ac22-de03b9e5c12b": {
+      "opened": "12:27 PM"
+     },
+     "90494e32-c7e2-46d6-8afb-641a87988a05": {
+      "opened": "12:27 PM"
+     },
+     "68b8096e-c081-4d08-8410-7b81574161cf": {
+      "opened": "12:27 PM"
+     },
+     "69d966f4-32e3-45b0-a868-b44e546775dd": {
+      "opened": "12:27 PM"
+     },
+     "5d985ed6-cd92-48ce-ad9d-8678e65e08a6": {
+      "opened": "12:27 PM"
+     },
+     "98c881c2-a556-4e08-85ec-bcab5b156362": {
+      "opened": "12:27 PM"
+     },
+     "fd128400-724a-49e9-a856-0554feafc862": {
+      "opened": "12:27 PM"
      }
     }
    },
@@ -6077,7 +6107,7 @@
     }
    },
    "brighton": {},
-   "checks": 4
+   "checks": 5
   }
  },
  "last_summary": "2026-12-14",
