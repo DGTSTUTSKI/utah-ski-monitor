@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T06:24:01",
-   "last_ok_text": "Dec 15 6:24 AM",
+   "last_ok": "2026-12-15T08:08:56",
+   "last_ok_text": "Dec 15 8:08 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -680,8 +680,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T06:24:02",
-   "last_ok_text": "Dec 15 6:24 AM",
+   "last_ok": "2026-12-15T08:08:56",
+   "last_ok_text": "Dec 15 8:08 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1873,8 +1873,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T06:24:02",
-   "last_ok_text": "Dec 15 6:24 AM",
+   "last_ok": "2026-12-15T08:08:57",
+   "last_ok_text": "Dec 15 8:08 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2741,8 +2741,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T06:24:02",
-   "last_ok_text": "Dec 15 6:24 AM",
+   "last_ok": "2026-12-15T08:08:57",
+   "last_ok_text": "Dec 15 8:08 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -5695,7 +5695,7 @@
    "snowbird": {},
    "alta": {},
    "brighton": {},
-   "checks": 1
+   "checks": 2
   }
  },
  "last_summary": "2026-12-14",
