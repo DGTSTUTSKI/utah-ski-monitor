@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T09:44:54",
-   "last_ok_text": "Dec 15 9:44 AM",
+   "last_ok": "2026-12-15T11:04:38",
+   "last_ok_text": "Dec 15 11:04 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T09:44:55",
-   "last_ok_text": "Dec 15 9:44 AM",
+   "last_ok": "2026-12-15T11:04:38",
+   "last_ok_text": "Dec 15 11:04 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -838,8 +838,8 @@
      },
      "c438b247-ad5c-4f31-9472-31c8b605590e": {
       "name": "Bananas",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-15T11:04:38",
       "seen": "2026-12-15"
      },
      "b4696d92-ba78-4f0d-b455-0f4cd1c7ce03": {
@@ -994,8 +994,8 @@
      },
      "4b5e133b-5188-4ed1-a772-4b48252cab4e": {
       "name": "S.T.H.",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-15T11:04:38",
       "seen": "2026-12-15"
      },
      "adfbd447-5ebf-4c0f-ae21-d388e3d3cd47": {
@@ -1012,20 +1012,20 @@
      },
      "49d59738-9c09-4b9a-a300-89dd9d3ba45f": {
       "name": "Gad Gully",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-15T11:04:38",
       "seen": "2026-12-15"
      },
      "08b93d56-5ddd-4730-bd3f-544e70f5c557": {
       "name": "Gadzooks",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-15T11:04:38",
       "seen": "2026-12-15"
      },
      "49007e2a-0256-471d-9660-698c2f46f7dc": {
       "name": "Election",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-15T11:04:38",
       "seen": "2026-12-15"
      },
      "c025febe-41f7-4527-937f-654b4a49d6c7": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T09:44:55",
-   "last_ok_text": "Dec 15 9:44 AM",
+   "last_ok": "2026-12-15T11:04:39",
+   "last_ok_text": "Dec 15 11:04 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1955,11 +1955,10 @@
      },
      "area-4": {
       "name": "EBT/East Baldy Traverse",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-14T16:38:39",
-      "seen": "2026-12-15",
-      "label": "scheduled"
+      "since": "2026-12-15T11:04:39",
+      "seen": "2026-12-15"
      },
      "area-5": {
       "name": "Devil's Castle",
@@ -2236,8 +2235,8 @@
      },
      "run-21": {
       "name": "Razor Back",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-15T11:04:39",
       "seen": "2026-12-15"
      },
      "run-22": {
@@ -2254,8 +2253,8 @@
      },
      "run-24": {
       "name": "East Baldy Traverse (EBT)",
-      "status": "closed",
-      "since": "2026-12-13T16:43:19",
+      "status": "open",
+      "since": "2026-12-15T11:04:39",
       "seen": "2026-12-15"
      },
      "run-25": {
@@ -2728,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-15T09:44:56",
-   "last_ok_text": "Dec 15 9:44 AM",
+   "last_ok": "2026-12-15T11:04:39",
+   "last_ok_text": "Dec 15 11:04 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -5729,6 +5728,23 @@
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "opened": "9:44 AM"
      }
+    },
+    "trails": {
+     "c438b247-ad5c-4f31-9472-31c8b605590e": {
+      "opened": "11:04 AM"
+     },
+     "4b5e133b-5188-4ed1-a772-4b48252cab4e": {
+      "opened": "11:04 AM"
+     },
+     "49d59738-9c09-4b9a-a300-89dd9d3ba45f": {
+      "opened": "11:04 AM"
+     },
+     "08b93d56-5ddd-4730-bd3f-544e70f5c557": {
+      "opened": "11:04 AM"
+     },
+     "49007e2a-0256-471d-9660-698c2f46f7dc": {
+      "opened": "11:04 AM"
+     }
     }
    },
    "alta": {
@@ -5770,6 +5786,9 @@
      },
      "area-12": {
       "opened": "9:44 AM"
+     },
+     "area-4": {
+      "opened": "11:04 AM"
      }
     },
     "trails": {
@@ -6048,11 +6067,17 @@
      },
      "run-118": {
       "opened": "9:44 AM"
+     },
+     "run-21": {
+      "opened": "11:04 AM"
+     },
+     "run-24": {
+      "opened": "11:04 AM"
      }
     }
    },
    "brighton": {},
-   "checks": 3
+   "checks": 4
   }
  },
  "last_summary": "2026-12-14",
