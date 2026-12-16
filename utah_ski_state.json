@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T13:02:24",
-   "last_ok_text": "Dec 16 1:02 PM",
+   "last_ok": "2026-12-16T13:40:39",
+   "last_ok_text": "Dec 16 1:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T13:02:25",
-   "last_ok_text": "Dec 16 1:02 PM",
+   "last_ok": "2026-12-16T13:40:40",
+   "last_ok_text": "Dec 16 1:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1144,8 +1144,8 @@
      },
      "70f7d221-42e7-495f-8111-6196248db4c5": {
       "name": "Road to Provo",
-      "status": "open",
-      "since": "2026-12-15T12:27:57",
+      "status": "closed",
+      "since": "2026-12-16T13:40:40",
       "seen": "2026-12-16"
      },
      "018bb9e0-ecc0-471c-ac22-de03b9e5c12b": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T13:02:26",
-   "last_ok_text": "Dec 16 1:02 PM",
+   "last_ok": "2026-12-16T13:40:40",
+   "last_ok_text": "Dec 16 1:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T13:02:26",
-   "last_ok_text": "Dec 16 1:02 PM",
+   "last_ok": "2026-12-16T13:40:41",
+   "last_ok_text": "Dec 16 1:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -6379,6 +6379,9 @@
      },
      "6ef62523-1020-439e-85b7-4c8e40f1555e": {
       "opened": "11:56 AM"
+     },
+     "70f7d221-42e7-495f-8111-6196248db4c5": {
+      "closed": "1:40 PM"
      }
     }
    },
@@ -6804,7 +6807,7 @@
      }
     }
    },
-   "checks": 12
+   "checks": 13
   }
  },
  "last_summary": "2026-12-15",
