@@ -7,9 +7,9 @@ and emails an alert when something changes. GitHub Actions runs it, so nothing h
 
 | File | What it is |
 | --- | --- |
-| `utah_ski_monitor_2.2.py` | The monitor. If several versions are here, the highest number runs. |
+| `utah_ski_monitor_2.3.py` | The monitor. If several versions are here, the highest number runs. |
 | `utah_ski_probe_1.1.py` | Quick test that each resort's data can be read from GitHub. |
-| `.github/workflows/ski-monitor.yml` | The schedule: every 5 minutes, 5:02 AM to 6:57 PM Utah time. |
+| `.github/workflows/ski-monitor.yml` | The schedule: a check every 5 minutes, 8:30 AM to 4:30 PM Utah time. |
 | `utah_ski_state.json` | Last known status of everything. Each run rewrites it. |
 | `utah_ski_changes.csv` | One row per status change. Each run adds to it. |
 
@@ -27,9 +27,10 @@ Never upload a `utah_ski_config.json` that has a password in it. This repository
 
 ## Everyday use
 
-- **See what it did:** Actions tab. Open a run, then `run`, then `Run the task`.
+- **See what it did:** Actions tab. Open the newest green or running `Monitor shift`, then `run`, then `Run the task`.
+  One shift stays on for up to 5 h 40 min and checks every 5 minutes, so a day is only a few shifts.
+  Shifts marked cancelled, or lasting a few seconds, are spares that were not needed. That is normal.
 - **Run something by hand:** Actions > Ski monitor > Run workflow, and pick a task:
-  - `check` one normal check, with alerts
   - `probe` can GitHub read each resort's data?
   - `status` print what is open right now (changes nothing, sends nothing)
   - `test-email` send a sample alert
@@ -38,11 +39,10 @@ Never upload a `utah_ski_config.json` that has a password in it. This repository
 
 ## What a red X means
 
-- `check` failed with "An alert email could not be sent": the email login or connection failed.
+- A `Monitor shift` ended red with "An alert email could not be sent": the email login or connection failed.
   The alert is kept and retried. Fix the secret if needed, then run `test-email`.
 - `probe` or `status` failed: at least one resort did not answer GitHub.
 - A yellow warning "No resort answered" is a one-off miss. It tries again on the next run.
-- A manual run marked "cancelled" collided with a scheduled check. Run it again.
 
 ## Changing settings
 
@@ -66,4 +66,4 @@ named `utah_ski_config.json` (Add file > Create new file) holding only the lines
 - `daily_summary_time`: when the daily summary goes out. Use `null` for no summary.
 - `failure_alert_after`: failed checks in a row before a "no data" email.
 
-The hours it runs are set in `.github/workflows/ski-monitor.yml` (the `cron` line), not here.
+The hours it runs are set in `.github/workflows/ski-monitor.yml` (`ACTIVE_FROM` and `ACTIVE_UNTIL`), not here.
