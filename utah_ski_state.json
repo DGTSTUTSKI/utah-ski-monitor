@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T11:13:14",
-   "last_ok_text": "Dec 16 11:13 AM",
+   "last_ok": "2026-12-16T11:56:15",
+   "last_ok_text": "Dec 16 11:56 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T11:13:15",
-   "last_ok_text": "Dec 16 11:13 AM",
+   "last_ok": "2026-12-16T11:56:16",
+   "last_ok_text": "Dec 16 11:56 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -708,8 +708,8 @@
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "name": "Mineral Basin",
-      "status": "hold",
-      "since": "2026-12-16T08:53:51",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
@@ -776,14 +776,14 @@
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
       "name": "High Baldy",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "name": "Mineral Basin",
-      "status": "hold",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
@@ -808,8 +808,8 @@
     "trails": {
      "56c3e5bf-dec9-44b1-af18-05f2e43cd0a7": {
       "name": "49er Gully",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "5d133349-de2d-48b9-aa9f-59ed7d574d5a": {
@@ -862,8 +862,8 @@
      },
      "e1986194-4ad4-4ffb-a54d-dc81d73f47af": {
       "name": "Bassanova",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "c0af5649-33cd-43b2-bc4f-a68ac04575d6": {
@@ -904,8 +904,8 @@
      },
      "3979e1eb-bf2c-41a8-94af-3f39e6ad07d9": {
       "name": "Blackjack Traverse",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "211c4172-e364-4d37-aaa5-5e6abae3576d": {
@@ -916,8 +916,8 @@
      },
      "27979942-5d93-4013-b267-1aafe93b1312": {
       "name": "Blue By You",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "a0de129a-1051-4ff0-a939-151159887003": {
@@ -1450,8 +1450,8 @@
      },
      "46be5b5d-f9e9-4b2b-a284-48bde4321e61": {
       "name": "Mid-Baldy Traverse",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "4fb12de9-19f9-4515-808c-d5bc52d0cc7f": {
@@ -1624,68 +1624,68 @@
      },
      "6ef62523-1020-439e-85b7-4c8e40f1555e": {
       "name": "Junior's Powder Paradise",
-      "status": "closed",
-      "since": "2026-12-14T11:38:38",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "d57502b0-7388-4a5d-99a0-793ad23e40b0": {
       "name": "Nash Flora Lode",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "c1e40d1d-edca-47cd-87f1-5877e01d5abc": {
       "name": "Lone Star",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "cc420337-1ab0-4ed3-aa3f-c64cf44cc73b": {
       "name": "High Stakes",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "2fedeb68-992e-4311-873d-99c10054fb99": {
       "name": "Not Quite Corn",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "c2cf9531-94f8-484e-812f-eb91ae9842df": {
       "name": "Double Down",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "5faac260-a827-440c-a5b5-52ce4c69aded": {
       "name": "Lupine Loop",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "13de48ea-c964-405e-96f9-d31535a2b36d": {
       "name": "Niagra",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "8160efbf-1c81-42fc-b70e-319ab153b98d": {
       "name": "Gheen Gully",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "d9fb7298-875a-405a-b95b-fafc098b8fa6": {
       "name": "Limber Pines",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "8137b005-1d0b-4f39-af1f-8b3cdea2cfb6": {
       "name": "Fossil Chutes",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "096c3c46-89f1-41f9-9214-c03acba8152c": {
@@ -1714,8 +1714,8 @@
      },
      "6be429d1-e807-421d-9dae-068ef0182e7d": {
       "name": "Split Rock Gully",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "392a2dca-98e4-4482-95c1-894ab6b79fa3": {
@@ -1732,50 +1732,50 @@
      },
      "c5c69418-fdb2-4c93-9f98-f66f4a04a8c7": {
       "name": "Center of Gravity",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "437c1b09-3f95-471e-98b2-cc7a758a06e4": {
       "name": "Fields of Glory",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "b3d92ddd-c731-4844-b27f-cec1baa62e38": {
       "name": "West Baldy",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "bf2eca0d-dc74-4543-b27f-cba4caf36647": {
       "name": "High Baldy Traverse",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "900b9a99-b46b-4226-a72b-db65445ce9f2": {
       "name": "Keyhole Chute",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "25f3d53f-3c93-400f-9cf7-b684173230f7": {
       "name": "Venus Line",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "98c881c2-a556-4e08-85ec-bcab5b156362": {
       "name": "Silver Dipper",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "7b7521a9-f902-4cfe-ac67-bec950deb405": {
       "name": "Thanks for the Memories",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "70f76da6-edd6-4389-9bba-d07b0a963457": {
@@ -1786,8 +1786,8 @@
      },
      "70e67bd0-bceb-4eb9-b90c-501f4a7815ba": {
       "name": "The Keyhole",
-      "status": "closed",
-      "since": "2026-12-16T09:22:39",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "f3eccc10-6682-438a-8a67-8873526a8fa4": {
@@ -1816,8 +1816,8 @@
      },
      "fd128400-724a-49e9-a856-0554feafc862": {
       "name": "Lower White Diamonds",
-      "status": "closed",
-      "since": "2026-12-16T10:05:25",
+      "status": "open",
+      "since": "2026-12-16T11:56:16",
       "seen": "2026-12-16"
      },
      "e3692af5-985c-4b0c-9033-009648bba9e4": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T11:13:15",
-   "last_ok_text": "Dec 16 11:13 AM",
+   "last_ok": "2026-12-16T11:56:16",
+   "last_ok_text": "Dec 16 11:56 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T11:13:15",
-   "last_ok_text": "Dec 16 11:13 AM",
+   "last_ok": "2026-12-16T11:56:17",
+   "last_ok_text": "Dec 16 11:56 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2764,8 +2764,8 @@
      },
      "n:milly express": {
       "name": "Milly Express",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T11:56:17",
       "seen": "2026-12-16"
      },
      "n:porcupine": {
@@ -6271,7 +6271,9 @@
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "opened": "10:38 AM"
      },
-     "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {},
+     "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
+      "opened": "11:56 AM"
+     },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
       "opened": "8:53 AM"
      },
@@ -6287,93 +6289,96 @@
     },
     "gates": {
      "d7e05482-c761-432c-8865-325194f4323e": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      }
     },
     "trails": {
      "3979e1eb-bf2c-41a8-94af-3f39e6ad07d9": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "46be5b5d-f9e9-4b2b-a284-48bde4321e61": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "c5c69418-fdb2-4c93-9f98-f66f4a04a8c7": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "437c1b09-3f95-471e-98b2-cc7a758a06e4": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "b3d92ddd-c731-4844-b27f-cec1baa62e38": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "bf2eca0d-dc74-4543-b27f-cba4caf36647": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "900b9a99-b46b-4226-a72b-db65445ce9f2": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "25f3d53f-3c93-400f-9cf7-b684173230f7": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "7b7521a9-f902-4cfe-ac67-bec950deb405": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "70e67bd0-bceb-4eb9-b90c-501f4a7815ba": {
-      "closed": "9:22 AM"
+      "opened": "11:56 AM"
      },
      "56c3e5bf-dec9-44b1-af18-05f2e43cd0a7": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "e1986194-4ad4-4ffb-a54d-dc81d73f47af": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "27979942-5d93-4013-b267-1aafe93b1312": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "d57502b0-7388-4a5d-99a0-793ad23e40b0": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "c1e40d1d-edca-47cd-87f1-5877e01d5abc": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "cc420337-1ab0-4ed3-aa3f-c64cf44cc73b": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "2fedeb68-992e-4311-873d-99c10054fb99": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "c2cf9531-94f8-484e-812f-eb91ae9842df": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "5faac260-a827-440c-a5b5-52ce4c69aded": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "13de48ea-c964-405e-96f9-d31535a2b36d": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "8160efbf-1c81-42fc-b70e-319ab153b98d": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "d9fb7298-875a-405a-b95b-fafc098b8fa6": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "8137b005-1d0b-4f39-af1f-8b3cdea2cfb6": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "096c3c46-89f1-41f9-9214-c03acba8152c": {
       "closed": "10:05 AM"
      },
      "6be429d1-e807-421d-9dae-068ef0182e7d": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "98c881c2-a556-4e08-85ec-bcab5b156362": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
      },
      "fd128400-724a-49e9-a856-0554feafc862": {
-      "closed": "10:05 AM"
+      "opened": "11:56 AM"
+     },
+     "6ef62523-1020-439e-85b7-4c8e40f1555e": {
+      "opened": "11:56 AM"
      }
     }
    },
@@ -6755,10 +6760,13 @@
     "lifts": {
      "n:snake creek": {
       "opened": "10:05 AM"
+     },
+     "n:milly express": {
+      "opened": "11:56 AM"
      }
     }
    },
-   "checks": 9
+   "checks": 10
   }
  },
  "last_summary": "2026-12-15",
