@@ -1,37 +1,42 @@
 name: Ski monitor
-run-name: ${{ github.event_name == 'schedule' && 'Scheduled check' || format('Manual - {0}', inputs.task) }}
+run-name: ${{ github.event_name == 'schedule' && 'Monitor shift' || format('Manual - {0}', inputs.task) }}
 
+# GitHub starts scheduled runs late and skips many of them, so one run does not mean one check.
+# Each scheduled run is a "shift": it stays on for hours and checks every 5 minutes by itself.
+# The schedule below only has to start the next shift when one ends.
 on:
   schedule:
-    # Every 5 minutes from 5:02 AM to 6:57 PM Utah time. GitHub often starts these late.
-    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 5-18 * * *'
+    - cron: '7,22,37,52 * * * *'
       timezone: 'America/Denver'
   workflow_dispatch:
     inputs:
       task:
         description: 'What to run'
         type: choice
-        default: check
+        default: status
         options:
-          - check
-          - probe
           - status
+          - probe
           - test-email
 
 permissions:
   contents: write          # lets a run save the status files back to this repository
 
-concurrency:
-  group: ski-monitor       # never two runs at once
+concurrency:               # one shift at a time; manual tasks never wait behind a shift
+  group: ${{ github.event_name == 'schedule' && 'ski-monitor-shift' || format('ski-monitor-manual-{0}', github.run_id) }}
   cancel-in-progress: false
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 355
     env:
       TZ: America/Denver
-      TASK: ${{ inputs.task || 'check' }}
+      TASK: ${{ github.event_name == 'schedule' && 'shift' || inputs.task }}
+      ACTIVE_FROM: '0830'      # first check of the day (Utah time, 24-hour HHMM)
+      ACTIVE_UNTIL: '1630'     # no checks from this time on
+      EVERY_SECONDS: '300'     # time between checks
+      SHIFT_SECONDS: '20400'   # a shift hands over after 5 h 40 min (GitHub's limit for one run is 6 h)
       UTAH_SKI_EMAIL_USER: ${{ secrets.SKI_EMAIL_USER }}
       UTAH_SKI_SMTP_PASSWORD: ${{ secrets.SKI_EMAIL_APP_PASSWORD }}
       UTAH_SKI_EMAIL_TO: ${{ secrets.SKI_EMAIL_TO }}
@@ -39,45 +44,64 @@ jobs:
       - name: Get the files
         uses: actions/checkout@v7
         with:
-          ref: ${{ github.ref }}       # the newest saved status, even if this run had to wait its turn
+          ref: ${{ github.ref }}       # the newest saved status
 
       - name: Run the task
         run: |
           for address in $(echo "$UTAH_SKI_EMAIL_USER,$UTAH_SKI_EMAIL_TO" | tr ',;' '  '); do
             echo "::add-mask::$address"                              # keep every address out of this public log
           done
-          script=$(ls utah_ski_monitor_*.py | sort -V | tail -n 1)   # newest version in the repository
-          probe=$(ls utah_ski_probe*.py | sort -V | tail -n 1)
-          echo "Task: $TASK | $script | $(python3 --version)"
-          case "$TASK" in
-            probe)      python3 "$probe" ;;
-            status)     python3 "$script" --status --all ;;
-            test-email) python3 "$script" --test-email ;;
-            *)
-              code=0
-              python3 "$script" --once || code=$?
-              case "$code" in
-                0) ;;
-                3) echo "::warning::No resort answered on this run. It will try again on the next one." ;;
-                4) echo "::error::An alert email could not be sent. The reason is in the lines above. The alert is kept and tried again on later runs."
-                   exit 1 ;;
-                *) exit "$code" ;;
-              esac
-              ;;
-          esac
-
-      - name: Save the status files
-        if: ${{ !cancelled() }}
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in utah_ski_state.json utah_ski_changes.csv; do
-            if [ -f "$f" ]; then git add "$f"; fi
-          done
-          if git diff --cached --quiet; then
-            echo "Nothing to save."
-          else
+          newest() { ls $1 | sort -V | tail -n 1; }
+          hhmm() { echo $((10#$(date +%H%M))); }
+
+          save() {
+            for f in utah_ski_state.json utah_ski_changes.csv; do
+              if [ -f "$f" ]; then git add "$f"; fi
+            done
+            if git diff --cached --quiet; then return 0; fi
             git commit -q -m "Status update $(date '+%Y-%m-%d %H:%M')"
-            git push -q || { git pull -q --rebase && git push -q; }
-            echo "Saved."
+            if git push -q; then return 0; fi
+            if git pull -q --rebase && git push -q; then return 0; fi
+            git rebase --abort 2>/dev/null || true
+            echo "::warning::Could not save the status files this time."
+            return 1
+          }
+
+          echo "Task: $TASK | $(newest 'utah_ski_monitor_*.py') | $(python3 --version)"
+          case "$TASK" in
+            probe)      python3 "$(newest 'utah_ski_probe*.py')"; exit $? ;;
+            status)     python3 "$(newest 'utah_ski_monitor_*.py')" --status --all; exit $? ;;
+            test-email) code=0; python3 "$(newest 'utah_ski_monitor_*.py')" --test-email || code=$?
+                        save || true; exit "$code" ;;
+          esac
+
+          # ---- a shift: check every few minutes until the day ends or it is time to hand over ----
+          from=$((10#$ACTIVE_FROM)); until=$((10#$ACTIVE_UNTIL))
+          if [ "$(hhmm)" -ge "$until" ] || [ "$(hhmm)" -lt $((from - 200)) ]; then
+            echo "Outside the monitoring hours. Nothing to do."
+            exit 0
           fi
+          while [ "$(hhmm)" -lt "$from" ]; do sleep 20; done           # started up to 2 hours early: wait for the first check
+          stop=$(( $(date +%s) + SHIFT_SECONDS ))
+          trouble=0
+          while :; do
+            git pull -q --rebase || git rebase --abort 2>/dev/null || true   # picks up a new script version or settings
+            code=0
+            python3 "$(newest 'utah_ski_monitor_*.py')" --once || code=$?
+            save || true
+            case "$code" in
+              0) ;;
+              3) echo "::warning::No resort answered at $(date '+%H:%M'). Trying again at the next check." ;;
+              4) echo "::error::An alert email could not be sent at $(date '+%H:%M'). The reason is in the lines above. The alert is kept and tried again."
+                 trouble=1 ;;
+              *) exit "$code" ;;
+            esac
+            now=$(date +%s)
+            next=$(( (now / EVERY_SECONDS + 1) * EVERY_SECONDS ))
+            if [ "$next" -ge "$stop" ]; then echo "Handing over to the next shift."; break; fi
+            sleep $(( next - now ))
+            if [ "$(hhmm)" -ge "$until" ]; then echo "Done for the day."; break; fi
+          done
+          exit "$trouble"                                              # a shift that had email trouble ends red
