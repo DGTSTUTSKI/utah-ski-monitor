@@ -5,31 +5,28 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T08:53:50",
-   "last_ok_text": "Dec 16 8:53 AM",
+   "last_ok": "2026-12-16T09:22:38",
+   "last_ok_text": "Dec 16 9:22 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "535": {
       "name": "Link",
-      "status": "expected",
-      "since": "2026-12-15T17:05:10",
-      "seen": "2026-12-16",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-16T09:22:38",
+      "seen": "2026-12-16"
      },
      "536": {
       "name": "Moonbeam Express",
-      "status": "expected",
-      "since": "2026-12-15T17:05:10",
-      "seen": "2026-12-16",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-16T09:22:38",
+      "seen": "2026-12-16"
      },
      "856": {
       "name": "Magic Carpet",
-      "status": "expected",
-      "since": "2026-12-15T17:05:10",
-      "seen": "2026-12-16",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-16T09:22:38",
+      "seen": "2026-12-16"
      },
      "1003": {
       "name": "Soli Parks Tow",
@@ -39,31 +36,27 @@
      },
      "538": {
       "name": "Eagle Express",
-      "status": "expected",
-      "since": "2026-12-15T17:05:10",
-      "seen": "2026-12-16",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-16T09:22:38",
+      "seen": "2026-12-16"
      },
      "539": {
       "name": "Powderhorn II",
-      "status": "expected",
-      "since": "2026-12-15T17:05:10",
-      "seen": "2026-12-16",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-16T09:22:38",
+      "seen": "2026-12-16"
      },
      "537": {
       "name": "Apex Express",
-      "status": "expected",
-      "since": "2026-12-15T17:05:10",
-      "seen": "2026-12-16",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-16T09:22:38",
+      "seen": "2026-12-16"
      },
      "540": {
       "name": "Sunrise",
-      "status": "expected",
-      "since": "2026-12-15T17:05:10",
-      "seen": "2026-12-16",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-16T09:22:38",
+      "seen": "2026-12-16"
      },
      "541": {
       "name": "Summit Express",
@@ -84,8 +77,7 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-16",
-      "label": "Scheduled"
+      "seen": "2026-12-16"
      },
      "237": {
       "name": "Evergreen Peak",
@@ -120,8 +112,7 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-16",
-      "label": "Scheduled"
+      "seen": "2026-12-16"
      },
      "238": {
       "name": "Solitude Canyon",
@@ -680,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T08:53:51",
-   "last_ok_text": "Dec 16 8:53 AM",
+   "last_ok": "2026-12-16T09:22:39",
+   "last_ok_text": "Dec 16 9:22 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -785,14 +776,14 @@
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
       "name": "High Baldy",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "name": "Mineral Basin",
-      "status": "open",
-      "since": "2026-12-14T11:38:38",
+      "status": "hold",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
@@ -913,8 +904,8 @@
      },
      "3979e1eb-bf2c-41a8-94af-3f39e6ad07d9": {
       "name": "Blackjack Traverse",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "211c4172-e364-4d37-aaa5-5e6abae3576d": {
@@ -1459,8 +1450,8 @@
      },
      "46be5b5d-f9e9-4b2b-a284-48bde4321e61": {
       "name": "Mid-Baldy Traverse",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "4fb12de9-19f9-4515-808c-d5bc52d0cc7f": {
@@ -1741,38 +1732,38 @@
      },
      "c5c69418-fdb2-4c93-9f98-f66f4a04a8c7": {
       "name": "Center of Gravity",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "437c1b09-3f95-471e-98b2-cc7a758a06e4": {
       "name": "Fields of Glory",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "b3d92ddd-c731-4844-b27f-cec1baa62e38": {
       "name": "West Baldy",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "bf2eca0d-dc74-4543-b27f-cba4caf36647": {
       "name": "High Baldy Traverse",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "900b9a99-b46b-4226-a72b-db65445ce9f2": {
       "name": "Keyhole Chute",
-      "status": "open",
-      "since": "2026-12-13T09:43:36",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "25f3d53f-3c93-400f-9cf7-b684173230f7": {
       "name": "Venus Line",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "98c881c2-a556-4e08-85ec-bcab5b156362": {
@@ -1783,8 +1774,8 @@
      },
      "7b7521a9-f902-4cfe-ac67-bec950deb405": {
       "name": "Thanks for the Memories",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "70f76da6-edd6-4389-9bba-d07b0a963457": {
@@ -1795,8 +1786,8 @@
      },
      "70e67bd0-bceb-4eb9-b90c-501f4a7815ba": {
       "name": "The Keyhole",
-      "status": "open",
-      "since": "2026-12-13T09:43:36",
+      "status": "closed",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "f3eccc10-6682-438a-8a67-8873526a8fa4": {
@@ -1873,39 +1864,39 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T08:53:52",
-   "last_ok_text": "Dec 16 8:53 AM",
+   "last_ok": "2026-12-16T09:22:39",
+   "last_ok_text": "Dec 16 9:22 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "lift-2": {
       "name": "Sunnyside",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "lift-3": {
       "name": "Supreme",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "lift-4": {
       "name": "Sugarloaf",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "lift-5": {
       "name": "Collins",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "lift-6": {
       "name": "Wildcat",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      }
     },
@@ -1930,17 +1921,16 @@
      },
      "gate-4": {
       "name": "Blackjack Traverse",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "area-13": {
       "name": "High Traverse",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-15T17:05:11",
-      "seen": "2026-12-16",
-      "label": "scheduled"
+      "since": "2026-12-16T09:22:39",
+      "seen": "2026-12-16"
      },
      "area-14": {
       "name": "Main Street",
@@ -1968,11 +1958,10 @@
      },
      "area-4": {
       "name": "EBT/East Baldy Traverse",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-15T17:05:11",
-      "seen": "2026-12-16",
-      "label": "scheduled"
+      "since": "2026-12-16T09:22:39",
+      "seen": "2026-12-16"
      },
      "area-5": {
       "name": "Devil's Castle",
@@ -1990,27 +1979,24 @@
      },
      "area-8": {
       "name": "Rock N' Roll",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-15T17:05:11",
-      "seen": "2026-12-16",
-      "label": "scheduled"
+      "since": "2026-12-16T09:22:39",
+      "seen": "2026-12-16"
      },
      "area-9": {
       "name": "Catherine's Area",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-15T17:05:11",
-      "seen": "2026-12-16",
-      "label": "scheduled"
+      "since": "2026-12-16T09:22:39",
+      "seen": "2026-12-16"
      },
      "area-10": {
       "name": "Supreme Bowl",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-15T17:05:11",
-      "seen": "2026-12-16",
-      "label": "scheduled"
+      "since": "2026-12-16T09:22:39",
+      "seen": "2026-12-16"
      },
      "area-11": {
       "name": "East Castle",
@@ -2021,30 +2007,29 @@
      },
      "area-12": {
       "name": "Summer Road",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-15T17:05:11",
-      "seen": "2026-12-16",
-      "label": "scheduled"
+      "since": "2026-12-16T09:22:39",
+      "seen": "2026-12-16"
      }
     },
     "trails": {
      "run-1": {
       "name": "Patsey Marley",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-2": {
       "name": "Crooked Mile",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-3": {
       "name": "Sugar Way",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-4": {
@@ -2055,8 +2040,8 @@
      },
      "run-5": {
       "name": "Sunnyside",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-6": {
@@ -2067,8 +2052,8 @@
      },
      "run-7": {
       "name": "Home Run",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-8": {
@@ -2079,146 +2064,146 @@
      },
      "run-9": {
       "name": "Vail Ridge",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-10": {
       "name": "Over the River",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-52": {
       "name": "Summer Road",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-11": {
       "name": "Challenger",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-12": {
       "name": "No. 9 Express",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-13": {
       "name": "Sleepy Hollow",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-14": {
       "name": "Upper Big Dipper",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-15": {
       "name": "Big Dipper",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-16": {
       "name": "Rock N' Roll",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-17": {
       "name": "3 Bears",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-18": {
       "name": "Vicky's",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-53": {
       "name": "Catherine's Outrun",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-54": {
       "name": "Last Chance",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-55": {
       "name": "Snowshoe Hill",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-56": {
       "name": "Sunset",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-57": {
       "name": "So Long",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-58": {
       "name": "Sidewinder",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-59": {
       "name": "Back Forty",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-60": {
       "name": "Spiney Chutes",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-61": {
       "name": "Piney Glade",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-62": {
       "name": "Supreme Challenge",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-63": {
       "name": "Hammer Head",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-64": {
       "name": "Aviary",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-65": {
       "name": "Upper Sleepy Hollow",
-      "status": "closed",
-      "since": "2026-12-15T15:56:54",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-66": {
@@ -2241,56 +2226,56 @@
      },
      "run-19": {
       "name": "Devil's Elbow",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-20": {
       "name": "Rollercoaster",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-21": {
       "name": "Razor Back",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-22": {
       "name": "Sugar Bowl",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-23": {
       "name": "Gravy Boat",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-24": {
       "name": "East Baldy Traverse (EBT)",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-25": {
       "name": "Extrovert",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-26": {
       "name": "Amen",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-50": {
       "name": "Supreme Access",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-69": {
@@ -2313,8 +2298,8 @@
      },
      "run-72": {
       "name": "Chartreuse",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-73": {
@@ -2361,32 +2346,32 @@
      },
      "run-119": {
       "name": "Rustler Four",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-27": {
       "name": "Devil's Way",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-28": {
       "name": "Collin's Face",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-29": {
       "name": "Race Course",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-30": {
       "name": "Mambo",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-31": {
@@ -2403,68 +2388,68 @@
      },
      "run-33": {
       "name": "Spring Valley",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-34": {
       "name": "Strawberry",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-35": {
       "name": "Sunspot",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-36": {
       "name": "Race Course Saddle",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-37": {
       "name": "Saddle Traverse",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-38": {
       "name": "Corkscrew",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-39": {
       "name": "Nina's",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-41": {
       "name": "Lower Rustler",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-42": {
       "name": "Meadow",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-49": {
       "name": "Nordic Ski Track - 3km",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-51": {
       "name": "Lower Sunspot",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-78": {
@@ -2475,164 +2460,164 @@
      },
      "run-79": {
       "name": "Gunsight",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-80": {
       "name": "High Greeley",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-81": {
       "name": "Greeley Bowl",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-82": {
       "name": "Greeley Hill",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-83": {
       "name": "High Traverse",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-84": {
       "name": "High Race Course",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-85": {
       "name": "High Sunspot",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-86": {
       "name": "Spruces",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-87": {
       "name": "Columbine",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-88": {
       "name": "Watson Line",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-89": {
       "name": "Annie's",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-90": {
       "name": "Jake's",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-91": {
       "name": "No Name",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-92": {
       "name": "Santa Claus",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-93": {
       "name": "Jitterbug",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-94": {
       "name": "Christmas Tree",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-95": {
       "name": "Stone Crusher",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-96": {
       "name": "Lone Pine",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-97": {
       "name": "Alf's High Rustler",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-98": {
       "name": "Regal Chute",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-99": {
       "name": "Hourglass Chute",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-100": {
       "name": "Eagle's Nest",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-101": {
       "name": "North Rustler",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-102": {
       "name": "High Nowhere",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-103": {
       "name": "180 Bend",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-104": {
       "name": "West Rustler",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-105": {
       "name": "Fred's Slot",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-107": {
@@ -2667,74 +2652,74 @@
      },
      "run-43": {
       "name": "Aggie's Alley",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-44": {
       "name": "Blitz",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-45": {
       "name": "Taint",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-46": {
       "name": "Stimulation",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-47": {
       "name": "Johnson's Warm-up",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-48": {
       "name": "Punch Bowl",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-113": {
       "name": "Bear Paw",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-114": {
       "name": "Rock Gully",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-115": {
       "name": "Wildcat Face",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-116": {
       "name": "Wildcat Bowl",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-117": {
       "name": "Westward Ho",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      },
      "run-118": {
       "name": "Blackjack/Snowbird Return",
-      "status": "closed",
-      "since": "2026-12-15T17:05:11",
+      "status": "open",
+      "since": "2026-12-16T09:22:39",
       "seen": "2026-12-16"
      }
     }
@@ -2745,8 +2730,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T08:53:52",
-   "last_ok_text": "Dec 16 8:53 AM",
+   "last_ok": "2026-12-16T09:22:39",
+   "last_ok_text": "Dec 16 9:22 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2794,9 +2779,10 @@
      },
      "n:snake creek": {
       "name": "Snake Creek",
-      "status": "open",
-      "since": "2026-12-14T14:10:11",
-      "seen": "2026-12-16"
+      "status": "hold",
+      "since": "2026-12-16T09:22:39",
+      "seen": "2026-12-16",
+      "label": "Delayed"
      }
     },
     "gates": {},
@@ -6253,7 +6239,31 @@
    "checks": 11
   },
   "2026-12-16": {
-   "solitude": {},
+   "solitude": {
+    "lifts": {
+     "535": {
+      "opened": "9:22 AM"
+     },
+     "536": {
+      "opened": "9:22 AM"
+     },
+     "856": {
+      "opened": "9:22 AM"
+     },
+     "538": {
+      "opened": "9:22 AM"
+     },
+     "539": {
+      "opened": "9:22 AM"
+     },
+     "537": {
+      "opened": "9:22 AM"
+     },
+     "540": {
+      "opened": "9:22 AM"
+     }
+    }
+   },
    "snowbird": {
     "lifts": {
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {},
@@ -6268,11 +6278,382 @@
      "30edfb36-1bf4-48ed-9faf-2abe98574eea": {},
      "d17c601d-a1e2-4abb-bf7b-e1039a9dbc6a": {},
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {}
+    },
+    "gates": {
+     "d7e05482-c761-432c-8865-325194f4323e": {
+      "closed": "9:22 AM"
+     },
+     "d2272159-05b3-49ee-b076-c75d98324920": {
+      "closed": "9:22 AM"
+     }
+    },
+    "trails": {
+     "3979e1eb-bf2c-41a8-94af-3f39e6ad07d9": {
+      "closed": "9:22 AM"
+     },
+     "46be5b5d-f9e9-4b2b-a284-48bde4321e61": {
+      "closed": "9:22 AM"
+     },
+     "c5c69418-fdb2-4c93-9f98-f66f4a04a8c7": {
+      "closed": "9:22 AM"
+     },
+     "437c1b09-3f95-471e-98b2-cc7a758a06e4": {
+      "closed": "9:22 AM"
+     },
+     "b3d92ddd-c731-4844-b27f-cec1baa62e38": {
+      "closed": "9:22 AM"
+     },
+     "bf2eca0d-dc74-4543-b27f-cba4caf36647": {
+      "closed": "9:22 AM"
+     },
+     "900b9a99-b46b-4226-a72b-db65445ce9f2": {
+      "closed": "9:22 AM"
+     },
+     "25f3d53f-3c93-400f-9cf7-b684173230f7": {
+      "closed": "9:22 AM"
+     },
+     "7b7521a9-f902-4cfe-ac67-bec950deb405": {
+      "closed": "9:22 AM"
+     },
+     "70e67bd0-bceb-4eb9-b90c-501f4a7815ba": {
+      "closed": "9:22 AM"
+     }
     }
    },
-   "alta": {},
-   "brighton": {},
-   "checks": 5
+   "alta": {
+    "lifts": {
+     "lift-2": {
+      "opened": "9:22 AM"
+     },
+     "lift-3": {
+      "opened": "9:22 AM"
+     },
+     "lift-4": {
+      "opened": "9:22 AM"
+     },
+     "lift-5": {
+      "opened": "9:22 AM"
+     },
+     "lift-6": {
+      "opened": "9:22 AM"
+     }
+    },
+    "gates": {
+     "gate-4": {
+      "opened": "9:22 AM"
+     },
+     "area-13": {
+      "opened": "9:22 AM"
+     },
+     "area-4": {
+      "opened": "9:22 AM"
+     },
+     "area-8": {
+      "opened": "9:22 AM"
+     },
+     "area-9": {
+      "opened": "9:22 AM"
+     },
+     "area-10": {
+      "opened": "9:22 AM"
+     },
+     "area-12": {
+      "opened": "9:22 AM"
+     }
+    },
+    "trails": {
+     "run-1": {
+      "opened": "9:22 AM"
+     },
+     "run-2": {
+      "opened": "9:22 AM"
+     },
+     "run-3": {
+      "opened": "9:22 AM"
+     },
+     "run-5": {
+      "opened": "9:22 AM"
+     },
+     "run-7": {
+      "opened": "9:22 AM"
+     },
+     "run-9": {
+      "opened": "9:22 AM"
+     },
+     "run-10": {
+      "opened": "9:22 AM"
+     },
+     "run-52": {
+      "opened": "9:22 AM"
+     },
+     "run-11": {
+      "opened": "9:22 AM"
+     },
+     "run-12": {
+      "opened": "9:22 AM"
+     },
+     "run-13": {
+      "opened": "9:22 AM"
+     },
+     "run-14": {
+      "opened": "9:22 AM"
+     },
+     "run-15": {
+      "opened": "9:22 AM"
+     },
+     "run-16": {
+      "opened": "9:22 AM"
+     },
+     "run-17": {
+      "opened": "9:22 AM"
+     },
+     "run-18": {
+      "opened": "9:22 AM"
+     },
+     "run-53": {
+      "opened": "9:22 AM"
+     },
+     "run-54": {
+      "opened": "9:22 AM"
+     },
+     "run-55": {
+      "opened": "9:22 AM"
+     },
+     "run-56": {
+      "opened": "9:22 AM"
+     },
+     "run-57": {
+      "opened": "9:22 AM"
+     },
+     "run-58": {
+      "opened": "9:22 AM"
+     },
+     "run-59": {
+      "opened": "9:22 AM"
+     },
+     "run-60": {
+      "opened": "9:22 AM"
+     },
+     "run-61": {
+      "opened": "9:22 AM"
+     },
+     "run-62": {
+      "opened": "9:22 AM"
+     },
+     "run-63": {
+      "opened": "9:22 AM"
+     },
+     "run-64": {
+      "opened": "9:22 AM"
+     },
+     "run-65": {
+      "opened": "9:22 AM"
+     },
+     "run-19": {
+      "opened": "9:22 AM"
+     },
+     "run-20": {
+      "opened": "9:22 AM"
+     },
+     "run-21": {
+      "opened": "9:22 AM"
+     },
+     "run-22": {
+      "opened": "9:22 AM"
+     },
+     "run-23": {
+      "opened": "9:22 AM"
+     },
+     "run-24": {
+      "opened": "9:22 AM"
+     },
+     "run-25": {
+      "opened": "9:22 AM"
+     },
+     "run-26": {
+      "opened": "9:22 AM"
+     },
+     "run-50": {
+      "opened": "9:22 AM"
+     },
+     "run-72": {
+      "opened": "9:22 AM"
+     },
+     "run-119": {
+      "opened": "9:22 AM"
+     },
+     "run-27": {
+      "opened": "9:22 AM"
+     },
+     "run-28": {
+      "opened": "9:22 AM"
+     },
+     "run-29": {
+      "opened": "9:22 AM"
+     },
+     "run-30": {
+      "opened": "9:22 AM"
+     },
+     "run-33": {
+      "opened": "9:22 AM"
+     },
+     "run-34": {
+      "opened": "9:22 AM"
+     },
+     "run-35": {
+      "opened": "9:22 AM"
+     },
+     "run-36": {
+      "opened": "9:22 AM"
+     },
+     "run-37": {
+      "opened": "9:22 AM"
+     },
+     "run-38": {
+      "opened": "9:22 AM"
+     },
+     "run-39": {
+      "opened": "9:22 AM"
+     },
+     "run-41": {
+      "opened": "9:22 AM"
+     },
+     "run-42": {
+      "opened": "9:22 AM"
+     },
+     "run-49": {
+      "opened": "9:22 AM"
+     },
+     "run-51": {
+      "opened": "9:22 AM"
+     },
+     "run-79": {
+      "opened": "9:22 AM"
+     },
+     "run-80": {
+      "opened": "9:22 AM"
+     },
+     "run-81": {
+      "opened": "9:22 AM"
+     },
+     "run-82": {
+      "opened": "9:22 AM"
+     },
+     "run-83": {
+      "opened": "9:22 AM"
+     },
+     "run-84": {
+      "opened": "9:22 AM"
+     },
+     "run-85": {
+      "opened": "9:22 AM"
+     },
+     "run-86": {
+      "opened": "9:22 AM"
+     },
+     "run-87": {
+      "opened": "9:22 AM"
+     },
+     "run-88": {
+      "opened": "9:22 AM"
+     },
+     "run-89": {
+      "opened": "9:22 AM"
+     },
+     "run-90": {
+      "opened": "9:22 AM"
+     },
+     "run-91": {
+      "opened": "9:22 AM"
+     },
+     "run-92": {
+      "opened": "9:22 AM"
+     },
+     "run-93": {
+      "opened": "9:22 AM"
+     },
+     "run-94": {
+      "opened": "9:22 AM"
+     },
+     "run-95": {
+      "opened": "9:22 AM"
+     },
+     "run-96": {
+      "opened": "9:22 AM"
+     },
+     "run-97": {
+      "opened": "9:22 AM"
+     },
+     "run-98": {
+      "opened": "9:22 AM"
+     },
+     "run-99": {
+      "opened": "9:22 AM"
+     },
+     "run-100": {
+      "opened": "9:22 AM"
+     },
+     "run-101": {
+      "opened": "9:22 AM"
+     },
+     "run-102": {
+      "opened": "9:22 AM"
+     },
+     "run-103": {
+      "opened": "9:22 AM"
+     },
+     "run-104": {
+      "opened": "9:22 AM"
+     },
+     "run-105": {
+      "opened": "9:22 AM"
+     },
+     "run-43": {
+      "opened": "9:22 AM"
+     },
+     "run-44": {
+      "opened": "9:22 AM"
+     },
+     "run-45": {
+      "opened": "9:22 AM"
+     },
+     "run-46": {
+      "opened": "9:22 AM"
+     },
+     "run-47": {
+      "opened": "9:22 AM"
+     },
+     "run-48": {
+      "opened": "9:22 AM"
+     },
+     "run-113": {
+      "opened": "9:22 AM"
+     },
+     "run-114": {
+      "opened": "9:22 AM"
+     },
+     "run-115": {
+      "opened": "9:22 AM"
+     },
+     "run-116": {
+      "opened": "9:22 AM"
+     },
+     "run-117": {
+      "opened": "9:22 AM"
+     },
+     "run-118": {
+      "opened": "9:22 AM"
+     }
+    }
+   },
+   "brighton": {
+    "lifts": {
+     "n:snake creek": {
+      "closed": "9:22 AM"
+     }
+    }
+   },
+   "checks": 6
   }
  },
  "last_summary": "2026-12-15",
