@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T12:30:21",
-   "last_ok_text": "Dec 16 12:30 PM",
+   "last_ok": "2026-12-16T13:02:24",
+   "last_ok_text": "Dec 16 1:02 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T12:30:23",
-   "last_ok_text": "Dec 16 12:30 PM",
+   "last_ok": "2026-12-16T13:02:25",
+   "last_ok_text": "Dec 16 1:02 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T12:30:23",
-   "last_ok_text": "Dec 16 12:30 PM",
+   "last_ok": "2026-12-16T13:02:26",
+   "last_ok_text": "Dec 16 1:02 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-16T12:30:23",
-   "last_ok_text": "Dec 16 12:30 PM",
+   "last_ok": "2026-12-16T13:02:26",
+   "last_ok_text": "Dec 16 1:02 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -3043,8 +3043,8 @@
      },
      "n:backdoor": {
       "name": "Backdoor",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:devil's dip": {
@@ -3055,50 +3055,50 @@
      },
      "n:wee willow": {
       "name": "Wee Willow",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:main street": {
       "name": "Main Street",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:canyon": {
       "name": "Canyon",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:evergreen": {
       "name": "Evergreen",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:easy out": {
       "name": "Easy Out",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:exhibition": {
       "name": "Exhibition",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:perris bowl": {
       "name": "Perris Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:christy bowl": {
       "name": "Christy Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:milly bowl": {
@@ -3109,8 +3109,8 @@
      },
      "n:state street": {
       "name": "State Street",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:lone pine": {
@@ -3133,14 +3133,14 @@
      },
      "n:waterfall": {
       "name": "Waterfall",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:majestic access": {
       "name": "Majestic Access",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-16T13:02:26",
       "seen": "2026-12-16"
      },
      "n:pioneer": {
@@ -6764,9 +6764,47 @@
      "n:milly express": {
       "opened": "11:56 AM"
      }
+    },
+    "trails": {
+     "n:backdoor": {
+      "opened": "1:02 PM"
+     },
+     "n:wee willow": {
+      "opened": "1:02 PM"
+     },
+     "n:main street": {
+      "opened": "1:02 PM"
+     },
+     "n:canyon": {
+      "opened": "1:02 PM"
+     },
+     "n:evergreen": {
+      "opened": "1:02 PM"
+     },
+     "n:easy out": {
+      "opened": "1:02 PM"
+     },
+     "n:exhibition": {
+      "opened": "1:02 PM"
+     },
+     "n:perris bowl": {
+      "opened": "1:02 PM"
+     },
+     "n:christy bowl": {
+      "opened": "1:02 PM"
+     },
+     "n:state street": {
+      "opened": "1:02 PM"
+     },
+     "n:waterfall": {
+      "opened": "1:02 PM"
+     },
+     "n:majestic access": {
+      "opened": "1:02 PM"
+     }
     }
    },
-   "checks": 11
+   "checks": 12
   }
  },
  "last_summary": "2026-12-15",
