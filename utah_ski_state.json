@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T09:30:01",
-   "last_ok_text": "Dec 17 9:30 AM",
+   "last_ok": "2026-12-17T09:35:01",
+   "last_ok_text": "Dec 17 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -281,8 +281,8 @@
      },
      "3308": {
       "name": "Paradise Lost",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T09:35:01",
       "seen": "2026-12-17"
      },
      "3288": {
@@ -371,8 +371,8 @@
      },
      "3283": {
       "name": "Wall Street",
-      "status": "closed",
-      "since": "2026-12-14T10:14:16",
+      "status": "open",
+      "since": "2026-12-17T09:35:01",
       "seen": "2026-12-17"
      },
      "3292": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T09:30:01",
-   "last_ok_text": "Dec 17 9:30 AM",
+   "last_ok": "2026-12-17T09:35:01",
+   "last_ok_text": "Dec 17 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T09:30:01",
-   "last_ok_text": "Dec 17 9:30 AM",
+   "last_ok": "2026-12-17T09:35:01",
+   "last_ok_text": "Dec 17 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T09:30:03",
-   "last_ok_text": "Dec 17 9:30 AM",
+   "last_ok": "2026-12-17T09:35:02",
+   "last_ok_text": "Dec 17 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -6936,6 +6936,14 @@
      "540": {
       "opened": "9:05 AM"
      }
+    },
+    "trails": {
+     "3308": {
+      "opened": "9:35 AM"
+     },
+     "3283": {
+      "opened": "9:35 AM"
+     }
     }
    },
    "snowbird": {
@@ -7378,7 +7386,7 @@
      }
     }
    },
-   "checks": 13
+   "checks": 14
   }
  },
  "last_summary": "2026-12-16",
