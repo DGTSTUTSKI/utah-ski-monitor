@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T10:55:00",
-   "last_ok_text": "Dec 17 10:55 AM",
+   "last_ok": "2026-12-17T11:00:01",
+   "last_ok_text": "Dec 17 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -60,8 +60,8 @@
      },
      "541": {
       "name": "Summit Express",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "542": {
@@ -389,14 +389,14 @@
      },
      "3322": {
       "name": "Back Door",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3323": {
       "name": "Broadway",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3341": {
@@ -407,32 +407,32 @@
      },
      "3333": {
       "name": "Corner Chute",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3324": {
       "name": "Dynamite",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3325": {
       "name": "Front Door",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3344": {
       "name": "Headwall Forest",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3326": {
       "name": "Liberty",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3346": {
@@ -449,8 +449,8 @@
      },
      "3327": {
       "name": "Mine",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3313": {
@@ -485,8 +485,8 @@
      },
      "3335": {
       "name": "Scree Slope",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3315": {
@@ -497,8 +497,8 @@
      },
      "3336": {
       "name": "Shaft",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3328": {
@@ -521,8 +521,8 @@
      },
      "3281": {
       "name": "Summit Access West",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:00:01",
       "seen": "2026-12-17"
      },
      "3318": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T10:55:01",
-   "last_ok_text": "Dec 17 10:55 AM",
+   "last_ok": "2026-12-17T11:00:01",
+   "last_ok_text": "Dec 17 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T10:55:01",
-   "last_ok_text": "Dec 17 10:55 AM",
+   "last_ok": "2026-12-17T11:00:02",
+   "last_ok_text": "Dec 17 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T10:55:01",
-   "last_ok_text": "Dec 17 10:55 AM",
+   "last_ok": "2026-12-17T11:00:02",
+   "last_ok_text": "Dec 17 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -6935,6 +6935,9 @@
      },
      "540": {
       "opened": "9:05 AM"
+     },
+     "541": {
+      "opened": "11:00 AM"
      }
     },
     "trails": {
@@ -6943,6 +6946,39 @@
      },
      "3283": {
       "opened": "9:35 AM"
+     },
+     "3322": {
+      "opened": "11:00 AM"
+     },
+     "3323": {
+      "opened": "11:00 AM"
+     },
+     "3333": {
+      "opened": "11:00 AM"
+     },
+     "3324": {
+      "opened": "11:00 AM"
+     },
+     "3325": {
+      "opened": "11:00 AM"
+     },
+     "3344": {
+      "opened": "11:00 AM"
+     },
+     "3326": {
+      "opened": "11:00 AM"
+     },
+     "3327": {
+      "opened": "11:00 AM"
+     },
+     "3335": {
+      "opened": "11:00 AM"
+     },
+     "3336": {
+      "opened": "11:00 AM"
+     },
+     "3281": {
+      "opened": "11:00 AM"
      }
     }
    },
@@ -7392,7 +7428,7 @@
      }
     }
    },
-   "checks": 30
+   "checks": 31
   }
  },
  "last_summary": "2026-12-16",
