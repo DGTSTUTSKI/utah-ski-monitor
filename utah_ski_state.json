@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T08:50:01",
-   "last_ok_text": "Dec 17 8:50 AM",
+   "last_ok": "2026-12-17T08:55:01",
+   "last_ok_text": "Dec 17 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -680,45 +680,45 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T08:50:01",
-   "last_ok_text": "Dec 17 8:50 AM",
+   "last_ok": "2026-12-17T08:55:01",
+   "last_ok_text": "Dec 17 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
       "name": "Aerial Tram",
-      "status": "expected",
-      "since": "2026-12-16T15:50:00",
+      "status": "hold",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
       "name": "Peruvian",
-      "status": "expected",
-      "since": "2026-12-17T08:30:07",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
       "name": "Peruvian Tunnel",
-      "status": "expected",
-      "since": "2026-12-17T08:30:07",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
       "name": "Chickadee",
-      "status": "expected",
-      "since": "2026-12-17T08:30:07",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "name": "Little Cloud",
-      "status": "expected",
-      "since": "2026-12-16T15:50:00",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "name": "Mineral Basin",
-      "status": "expected",
-      "since": "2026-12-16T15:37:50",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
@@ -729,32 +729,32 @@
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
       "name": "Chickadee Conveyor",
-      "status": "expected",
-      "since": "2026-12-16T16:05:01",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "30edfb36-1bf4-48ed-9faf-2abe98574eea": {
       "name": "Gad 2",
-      "status": "expected",
-      "since": "2026-12-16T16:05:01",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "d17c601d-a1e2-4abb-bf7b-e1039a9dbc6a": {
       "name": "Gadzoom",
-      "status": "expected",
-      "since": "2026-12-16T16:05:01",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "04a1146f-8081-4315-9b02-ead256044986": {
       "name": "Mid-Gad",
-      "status": "expected",
-      "since": "2026-12-17T08:30:07",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "name": "Wilbere",
-      "status": "expected",
-      "since": "2026-12-17T08:30:07",
+      "status": "open",
+      "since": "2026-12-17T08:55:01",
       "seen": "2026-12-17"
      },
      "9de32fe5-668d-41ff-92c4-457057eab804": {
@@ -1873,8 +1873,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T08:50:01",
-   "last_ok_text": "Dec 17 8:50 AM",
+   "last_ok": "2026-12-17T08:55:01",
+   "last_ok_text": "Dec 17 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2745,8 +2745,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T08:50:01",
-   "last_ok_text": "Dec 17 8:50 AM",
+   "last_ok": "2026-12-17T08:55:02",
+   "last_ok_text": "Dec 17 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -6941,14 +6941,36 @@
    "solitude": {},
    "snowbird": {
     "lifts": {
-     "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {},
-     "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {},
-     "40cf3fc5-e802-4508-9153-03778dec1e2c": {
-      "closed": "8:30 AM"
+     "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
+      "opened": "8:55 AM"
      },
-     "04a1146f-8081-4315-9b02-ead256044986": {},
+     "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
+      "opened": "8:55 AM"
+     },
+     "40cf3fc5-e802-4508-9153-03778dec1e2c": {
+      "opened": "8:55 AM"
+     },
+     "04a1146f-8081-4315-9b02-ead256044986": {
+      "opened": "8:55 AM"
+     },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
-      "closed": "8:30 AM"
+      "opened": "8:55 AM"
+     },
+     "8f527037-58c4-4f80-abe1-b69d02c32b5f": {},
+     "85f8f19f-e003-4e04-a119-b076aa642f7d": {
+      "opened": "8:55 AM"
+     },
+     "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
+      "opened": "8:55 AM"
+     },
+     "15b5ea33-10d6-490d-af0c-f13b0c858206": {
+      "opened": "8:55 AM"
+     },
+     "30edfb36-1bf4-48ed-9faf-2abe98574eea": {
+      "opened": "8:55 AM"
+     },
+     "d17c601d-a1e2-4abb-bf7b-e1039a9dbc6a": {
+      "opened": "8:55 AM"
      }
     }
    },
@@ -7164,7 +7186,7 @@
      }
     }
    },
-   "checks": 5
+   "checks": 6
   }
  },
  "last_summary": "2026-12-16",
