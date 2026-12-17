@@ -5,31 +5,28 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T09:00:01",
-   "last_ok_text": "Dec 17 9:00 AM",
+   "last_ok": "2026-12-17T09:05:00",
+   "last_ok_text": "Dec 17 9:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "535": {
       "name": "Link",
-      "status": "expected",
-      "since": "2026-12-16T16:05:00",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:00",
+      "seen": "2026-12-17"
      },
      "536": {
       "name": "Moonbeam Express",
-      "status": "expected",
-      "since": "2026-12-16T16:05:00",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:00",
+      "seen": "2026-12-17"
      },
      "856": {
       "name": "Magic Carpet",
-      "status": "expected",
-      "since": "2026-12-16T16:05:00",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:00",
+      "seen": "2026-12-17"
      },
      "1003": {
       "name": "Soli Parks Tow",
@@ -39,31 +36,27 @@
      },
      "538": {
       "name": "Eagle Express",
-      "status": "expected",
-      "since": "2026-12-16T16:05:00",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:00",
+      "seen": "2026-12-17"
      },
      "539": {
       "name": "Powderhorn II",
-      "status": "expected",
-      "since": "2026-12-16T16:05:00",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:00",
+      "seen": "2026-12-17"
      },
      "537": {
       "name": "Apex Express",
-      "status": "expected",
-      "since": "2026-12-16T16:05:00",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:00",
+      "seen": "2026-12-17"
      },
      "540": {
       "name": "Sunrise",
-      "status": "expected",
-      "since": "2026-12-16T16:05:00",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:00",
+      "seen": "2026-12-17"
      },
      "541": {
       "name": "Summit Express",
@@ -84,8 +77,7 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "seen": "2026-12-17"
      },
      "237": {
       "name": "Evergreen Peak",
@@ -120,8 +112,7 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "seen": "2026-12-17"
      },
      "238": {
       "name": "Solitude Canyon",
@@ -680,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T09:00:01",
-   "last_ok_text": "Dec 17 9:00 AM",
+   "last_ok": "2026-12-17T09:05:00",
+   "last_ok_text": "Dec 17 9:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1873,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T09:00:01",
-   "last_ok_text": "Dec 17 9:00 AM",
+   "last_ok": "2026-12-17T09:05:00",
+   "last_ok_text": "Dec 17 9:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2745,8 +2736,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T09:00:01",
-   "last_ok_text": "Dec 17 9:00 AM",
+   "last_ok": "2026-12-17T09:05:01",
+   "last_ok_text": "Dec 17 9:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2758,52 +2749,45 @@
      },
      "n:crest 6": {
       "name": "Crest 6",
-      "status": "expected",
-      "since": "2026-12-17T08:30:08",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:01",
+      "seen": "2026-12-17"
      },
      "n:explorer": {
       "name": "Explorer",
-      "status": "expected",
-      "since": "2026-12-17T08:30:08",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:01",
+      "seen": "2026-12-17"
      },
      "n:great western express": {
       "name": "Great Western Express",
-      "status": "expected",
-      "since": "2026-12-17T08:30:08",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:01",
+      "seen": "2026-12-17"
      },
      "n:majestic": {
       "name": "Majestic",
-      "status": "expected",
-      "since": "2026-12-17T08:30:08",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:01",
+      "seen": "2026-12-17"
      },
      "n:milly express": {
       "name": "Milly Express",
-      "status": "expected",
-      "since": "2026-12-17T08:30:08",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:01",
+      "seen": "2026-12-17"
      },
      "n:porcupine": {
       "name": "Porcupine",
-      "status": "expected",
-      "since": "2026-12-17T08:30:08",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:01",
+      "seen": "2026-12-17"
      },
      "n:snake creek": {
       "name": "Snake Creek",
-      "status": "expected",
-      "since": "2026-12-17T08:30:08",
-      "seen": "2026-12-17",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-17T09:05:01",
+      "seen": "2026-12-17"
      }
     },
     "gates": {},
@@ -6938,7 +6922,31 @@
    "checks": 25
   },
   "2026-12-17": {
-   "solitude": {},
+   "solitude": {
+    "lifts": {
+     "535": {
+      "opened": "9:05 AM"
+     },
+     "536": {
+      "opened": "9:05 AM"
+     },
+     "856": {
+      "opened": "9:05 AM"
+     },
+     "538": {
+      "opened": "9:05 AM"
+     },
+     "539": {
+      "opened": "9:05 AM"
+     },
+     "537": {
+      "opened": "9:05 AM"
+     },
+     "540": {
+      "opened": "9:05 AM"
+     }
+    }
+   },
    "snowbird": {
     "lifts": {
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
@@ -7170,23 +7178,29 @@
    "brighton": {
     "lifts": {
      "n:crest 6": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
      },
      "n:explorer": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
      },
-     "n:great western express": {},
+     "n:great western express": {
+      "opened": "9:05 AM"
+     },
      "n:majestic": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
      },
-     "n:milly express": {},
-     "n:porcupine": {},
+     "n:milly express": {
+      "opened": "9:05 AM"
+     },
+     "n:porcupine": {
+      "opened": "9:05 AM"
+     },
      "n:snake creek": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
      }
     }
    },
-   "checks": 7
+   "checks": 8
   }
  },
  "last_summary": "2026-12-16",
