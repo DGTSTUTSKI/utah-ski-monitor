@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T15:30:01",
-   "last_ok_text": "Dec 17 3:30 PM",
+   "last_ok": "2026-12-17T15:35:00",
+   "last_ok_text": "Dec 17 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -60,9 +60,10 @@
      },
      "541": {
       "name": "Summit Express",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-17"
+      "status": "expected",
+      "since": "2026-12-17T15:35:00",
+      "seen": "2026-12-17",
+      "label": "Scheduled"
      },
      "542": {
       "name": "Honeycomb Return",
@@ -119,7 +120,8 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-17T11:05:01",
-      "seen": "2026-12-17"
+      "seen": "2026-12-17",
+      "label": "Scheduled"
      }
     },
     "trails": {
@@ -671,8 +673,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T15:30:02",
-   "last_ok_text": "Dec 17 3:30 PM",
+   "last_ok": "2026-12-17T15:35:02",
+   "last_ok_text": "Dec 17 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -690,8 +692,8 @@
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
       "name": "Peruvian Tunnel",
-      "status": "open",
-      "since": "2026-12-17T08:55:01",
+      "status": "expected",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
@@ -708,8 +710,8 @@
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "name": "Mineral Basin",
-      "status": "open",
-      "since": "2026-12-17T08:55:01",
+      "status": "expected",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
@@ -1864,8 +1866,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T15:30:03",
-   "last_ok_text": "Dec 17 3:30 PM",
+   "last_ok": "2026-12-17T15:35:02",
+   "last_ok_text": "Dec 17 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1877,8 +1879,8 @@
      },
      "lift-3": {
       "name": "Supreme",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "lift-4": {
@@ -1909,8 +1911,8 @@
      },
      "gate-2": {
       "name": "Keyhole",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "gate-3": {
@@ -2079,32 +2081,32 @@
      },
      "run-11": {
       "name": "Challenger",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "run-12": {
       "name": "No. 9 Express",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "run-13": {
       "name": "Sleepy Hollow",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "run-14": {
       "name": "Upper Big Dipper",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "run-15": {
       "name": "Big Dipper",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "run-16": {
@@ -2115,14 +2117,14 @@
      },
      "run-17": {
       "name": "3 Bears",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "run-18": {
       "name": "Vicky's",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "run-53": {
@@ -2199,8 +2201,8 @@
      },
      "run-65": {
       "name": "Upper Sleepy Hollow",
-      "status": "open",
-      "since": "2026-12-17T09:20:01",
+      "status": "closed",
+      "since": "2026-12-17T15:35:02",
       "seen": "2026-12-17"
      },
      "run-66": {
@@ -2727,8 +2729,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T15:30:03",
-   "last_ok_text": "Dec 17 3:30 PM",
+   "last_ok": "2026-12-17T15:35:02",
+   "last_ok_text": "Dec 17 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -6937,7 +6939,8 @@
       "opened": "9:05 AM"
      },
      "541": {
-      "opened": "11:00 AM"
+      "opened": "11:00 AM",
+      "closed": "3:35 PM"
      }
     },
     "trails": {
@@ -7003,7 +7006,8 @@
       "opened": "8:55 AM"
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
-      "opened": "8:55 AM"
+      "opened": "8:55 AM",
+      "closed": "3:35 PM"
      },
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
       "opened": "8:55 AM"
@@ -7021,7 +7025,8 @@
       "opened": "8:55 AM"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
-      "opened": "8:55 AM"
+      "opened": "8:55 AM",
+      "closed": "3:35 PM"
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
       "opened": "8:55 AM"
@@ -7043,7 +7048,8 @@
       "opened": "9:20 AM"
      },
      "lift-3": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "lift-4": {
       "opened": "9:20 AM"
@@ -7083,7 +7089,8 @@
       "opened": "9:20 AM"
      },
      "gate-2": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "gate-4": {
       "opened": "9:20 AM"
@@ -7257,28 +7264,35 @@
       "opened": "9:20 AM"
      },
      "run-11": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-12": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-13": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-14": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-15": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-16": {
       "opened": "9:20 AM"
      },
      "run-17": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-18": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-53": {
       "opened": "9:20 AM"
@@ -7317,7 +7331,8 @@
       "opened": "9:20 AM"
      },
      "run-65": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-19": {
       "opened": "9:20 AM"
@@ -7453,7 +7468,7 @@
      }
     }
    },
-   "checks": 86
+   "checks": 87
   }
  },
  "last_summary": "2026-12-16",
