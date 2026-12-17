@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T11:00:01",
-   "last_ok_text": "Dec 17 11:00 AM",
+   "last_ok": "2026-12-17T11:05:01",
+   "last_ok_text": "Dec 17 11:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -116,9 +116,9 @@
      },
      "238": {
       "name": "Solitude Canyon",
-      "status": "closed",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-11T09:53:06",
+      "since": "2026-12-17T11:05:01",
       "seen": "2026-12-17"
      }
     },
@@ -467,8 +467,8 @@
      },
      "3314": {
       "name": "Polaris",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:05:01",
       "seen": "2026-12-17"
      },
      "3303": {
@@ -515,8 +515,8 @@
      },
      "3317": {
       "name": "Summit Access East",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:05:01",
       "seen": "2026-12-17"
      },
      "3281": {
@@ -533,8 +533,8 @@
      },
      "3319": {
       "name": "Zip-A-Dee",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-17T11:05:01",
       "seen": "2026-12-17"
      },
      "3329": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T11:00:01",
-   "last_ok_text": "Dec 17 11:00 AM",
+   "last_ok": "2026-12-17T11:05:01",
+   "last_ok_text": "Dec 17 11:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T11:00:02",
-   "last_ok_text": "Dec 17 11:00 AM",
+   "last_ok": "2026-12-17T11:05:01",
+   "last_ok_text": "Dec 17 11:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T11:00:02",
-   "last_ok_text": "Dec 17 11:00 AM",
+   "last_ok": "2026-12-17T11:05:01",
+   "last_ok_text": "Dec 17 11:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -6979,6 +6979,20 @@
      },
      "3281": {
       "opened": "11:00 AM"
+     },
+     "3314": {
+      "opened": "11:05 AM"
+     },
+     "3317": {
+      "opened": "11:05 AM"
+     },
+     "3319": {
+      "opened": "11:05 AM"
+     }
+    },
+    "gates": {
+     "238": {
+      "opened": "11:05 AM"
      }
     }
    },
@@ -7428,7 +7442,7 @@
      }
     }
    },
-   "checks": 31
+   "checks": 32
   }
  },
  "last_summary": "2026-12-16",
