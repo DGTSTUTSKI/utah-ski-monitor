@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T13:20:01",
-   "last_ok_text": "Dec 17 1:20 PM",
+   "last_ok": "2026-12-17T13:25:00",
+   "last_ok_text": "Dec 17 1:25 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -485,8 +485,8 @@
      },
      "3335": {
       "name": "Scree Slope",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
+      "status": "closed",
+      "since": "2026-12-17T13:25:00",
       "seen": "2026-12-17"
      },
      "3315": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T13:20:02",
-   "last_ok_text": "Dec 17 1:20 PM",
+   "last_ok": "2026-12-17T13:25:02",
+   "last_ok_text": "Dec 17 1:25 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T13:20:03",
-   "last_ok_text": "Dec 17 1:20 PM",
+   "last_ok": "2026-12-17T13:25:02",
+   "last_ok_text": "Dec 17 1:25 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-17T13:20:03",
-   "last_ok_text": "Dec 17 1:20 PM",
+   "last_ok": "2026-12-17T13:25:02",
+   "last_ok_text": "Dec 17 1:25 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -6972,7 +6972,8 @@
       "opened": "11:00 AM"
      },
      "3335": {
-      "opened": "11:00 AM"
+      "opened": "11:00 AM",
+      "closed": "1:25 PM"
      },
      "3336": {
       "opened": "11:00 AM"
@@ -7444,7 +7445,7 @@
      }
     }
    },
-   "checks": 60
+   "checks": 61
   }
  },
  "last_summary": "2026-12-16",
