@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T15:35:00",
-   "last_ok_text": "Dec 18 3:35 PM",
+   "last_ok": "2026-12-18T15:40:01",
+   "last_ok_text": "Dec 18 3:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -673,8 +673,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T15:35:02",
-   "last_ok_text": "Dec 18 3:35 PM",
+   "last_ok": "2026-12-18T15:40:02",
+   "last_ok_text": "Dec 18 3:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1866,8 +1866,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T15:35:02",
-   "last_ok_text": "Dec 18 3:35 PM",
+   "last_ok": "2026-12-18T15:40:02",
+   "last_ok_text": "Dec 18 3:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1879,8 +1879,8 @@
      },
      "lift-3": {
       "name": "Supreme",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "lift-4": {
@@ -1905,14 +1905,14 @@
     "gates": {
      "gate-1": {
       "name": "Sugarloaf Pass",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "gate-2": {
       "name": "Keyhole",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "gate-3": {
@@ -1978,9 +1978,9 @@
      },
      "area-8": {
       "name": "Rock N' Roll",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-18T09:20:02",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "area-9": {
@@ -2081,50 +2081,50 @@
      },
      "run-11": {
       "name": "Challenger",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "run-12": {
       "name": "No. 9 Express",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "run-13": {
       "name": "Sleepy Hollow",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "run-14": {
       "name": "Upper Big Dipper",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "run-15": {
       "name": "Big Dipper",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "run-16": {
       "name": "Rock N' Roll",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "run-17": {
       "name": "3 Bears",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "run-18": {
       "name": "Vicky's",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "run-53": {
@@ -2201,8 +2201,8 @@
      },
      "run-65": {
       "name": "Upper Sleepy Hollow",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T15:40:02",
       "seen": "2026-12-18"
      },
      "run-66": {
@@ -2729,8 +2729,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T15:35:02",
-   "last_ok_text": "Dec 18 3:35 PM",
+   "last_ok": "2026-12-18T15:40:03",
+   "last_ok_text": "Dec 18 3:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -7667,7 +7667,8 @@
       "opened": "9:20 AM"
      },
      "lift-3": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "lift-4": {
       "opened": "9:20 AM"
@@ -7687,7 +7688,8 @@
       "opened": "9:20 AM"
      },
      "area-8": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "area-9": {
       "opened": "9:20 AM",
@@ -7701,10 +7703,12 @@
       "opened": "9:20 AM"
      },
      "gate-1": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "gate-2": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "gate-4": {
       "opened": "9:20 AM"
@@ -7883,28 +7887,36 @@
       "opened": "9:20 AM"
      },
      "run-11": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "run-12": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "run-13": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "run-14": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "run-15": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "run-16": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "run-17": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "run-18": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "run-53": {
       "opened": "9:20 AM",
@@ -7955,7 +7967,8 @@
       "closed": "3:05 PM"
      },
      "run-65": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:40 PM"
      },
      "run-19": {
       "opened": "9:20 AM"
@@ -8072,7 +8085,7 @@
      }
     }
    },
-   "checks": 87
+   "checks": 88
   }
  },
  "last_summary": "2026-12-17",
