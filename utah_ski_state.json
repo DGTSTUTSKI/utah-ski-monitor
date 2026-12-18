@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T08:35:01",
-   "last_ok_text": "Dec 18 8:35 AM",
+   "last_ok": "2026-12-18T08:40:00",
+   "last_ok_text": "Dec 18 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -678,8 +678,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T08:35:02",
-   "last_ok_text": "Dec 18 8:35 AM",
+   "last_ok": "2026-12-18T08:40:02",
+   "last_ok_text": "Dec 18 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -721,8 +721,8 @@
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
       "name": "Baldy",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "expected",
+      "since": "2026-12-18T08:40:02",
       "seen": "2026-12-18"
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
@@ -1871,8 +1871,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T08:35:03",
-   "last_ok_text": "Dec 18 8:35 AM",
+   "last_ok": "2026-12-18T08:40:02",
+   "last_ok_text": "Dec 18 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2741,8 +2741,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T08:35:03",
-   "last_ok_text": "Dec 18 8:35 AM",
+   "last_ok": "2026-12-18T08:40:02",
+   "last_ok_text": "Dec 18 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -7578,7 +7578,8 @@
      },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "closed": "8:30 AM"
-     }
+     },
+     "5118b2ec-f453-41ac-9217-35971a314258": {}
     }
    },
    "alta": {
@@ -7796,7 +7797,7 @@
      }
     }
    },
-   "checks": 2
+   "checks": 3
   }
  },
  "last_summary": "2026-12-17",
