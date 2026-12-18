@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T11:45:01",
-   "last_ok_text": "Dec 18 11:45 AM",
+   "last_ok": "2026-12-18T11:50:00",
+   "last_ok_text": "Dec 18 11:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T11:45:02",
-   "last_ok_text": "Dec 18 11:45 AM",
+   "last_ok": "2026-12-18T11:50:02",
+   "last_ok_text": "Dec 18 11:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T11:45:02",
-   "last_ok_text": "Dec 18 11:45 AM",
+   "last_ok": "2026-12-18T11:50:02",
+   "last_ok_text": "Dec 18 11:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2235,8 +2235,8 @@
      },
      "run-21": {
       "name": "Razor Back",
-      "status": "open",
-      "since": "2026-12-18T09:20:02",
+      "status": "closed",
+      "since": "2026-12-18T11:50:02",
       "seen": "2026-12-18"
      },
      "run-22": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T11:45:02",
-   "last_ok_text": "Dec 18 11:45 AM",
+   "last_ok": "2026-12-18T11:50:02",
+   "last_ok_text": "Dec 18 11:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -7912,7 +7912,8 @@
       "opened": "9:20 AM"
      },
      "run-21": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "11:50 AM"
      },
      "run-22": {
       "opened": "9:20 AM"
@@ -8019,7 +8020,7 @@
      }
     }
    },
-   "checks": 40
+   "checks": 41
   }
  },
  "last_summary": "2026-12-17",
