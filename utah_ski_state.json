@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T13:00:00",
-   "last_ok_text": "Dec 18 1:00 PM",
+   "last_ok": "2026-12-18T13:05:00",
+   "last_ok_text": "Dec 18 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T13:00:01",
-   "last_ok_text": "Dec 18 1:00 PM",
+   "last_ok": "2026-12-18T13:05:02",
+   "last_ok_text": "Dec 18 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -826,14 +826,14 @@
      },
      "8c497b27-17d4-41bf-a168-65cb4662f86c": {
       "name": "Alimony Chutes",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-18T13:05:02",
       "seen": "2026-12-18"
      },
      "e77bde19-7be4-4568-a925-ae2424921bc6": {
       "name": "Altar Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-18T13:05:02",
       "seen": "2026-12-18"
      },
      "c438b247-ad5c-4f31-9472-31c8b605590e": {
@@ -1594,32 +1594,32 @@
      },
      "348edcf7-3c34-4ee3-aae0-cb2f65302b44": {
       "name": "Richie's Run",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-18T13:05:02",
       "seen": "2026-12-18"
      },
      "d719ea95-fd9b-4774-846f-be7bb1f59ccf": {
       "name": "The Endoras",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-18T13:05:02",
       "seen": "2026-12-18"
      },
      "d4955363-6b85-4833-814a-6fd0dd4a409f": {
       "name": "Bookmark Gully",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-18T13:05:02",
       "seen": "2026-12-18"
      },
      "9e3441fe-ab5d-4a8f-8f9e-812549ddfda5": {
       "name": "Bookends Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-18T13:05:02",
       "seen": "2026-12-18"
      },
      "8447b329-7908-4a1b-9bbf-aa2bea80f004": {
       "name": "Path to Paradise",
-      "status": "closed",
-      "since": "2026-12-14T11:38:38",
+      "status": "open",
+      "since": "2026-12-18T13:05:02",
       "seen": "2026-12-18"
      },
      "6ef62523-1020-439e-85b7-4c8e40f1555e": {
@@ -1822,14 +1822,14 @@
      },
      "e3692af5-985c-4b0c-9033-009648bba9e4": {
       "name": "Bookends Traverse",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-18T13:05:02",
       "seen": "2026-12-18"
      },
      "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
       "name": "Upper White Diamonds",
-      "status": "closed",
-      "since": "2026-12-14T11:38:38",
+      "status": "open",
+      "since": "2026-12-18T13:05:02",
       "seen": "2026-12-18"
      },
      "1ec97bd8-183f-46bd-90f8-8d5f52339d98": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T13:00:02",
-   "last_ok_text": "Dec 18 1:00 PM",
+   "last_ok": "2026-12-18T13:05:02",
+   "last_ok_text": "Dec 18 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T13:00:02",
-   "last_ok_text": "Dec 18 1:00 PM",
+   "last_ok": "2026-12-18T13:05:02",
+   "last_ok_text": "Dec 18 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -7617,6 +7617,33 @@
      },
      "b9206fd5-2efc-42c8-b47e-177cd8d54bad": {
       "opened": "9:05 AM"
+     },
+     "8c497b27-17d4-41bf-a168-65cb4662f86c": {
+      "opened": "1:05 PM"
+     },
+     "e77bde19-7be4-4568-a925-ae2424921bc6": {
+      "opened": "1:05 PM"
+     },
+     "348edcf7-3c34-4ee3-aae0-cb2f65302b44": {
+      "opened": "1:05 PM"
+     },
+     "d719ea95-fd9b-4774-846f-be7bb1f59ccf": {
+      "opened": "1:05 PM"
+     },
+     "d4955363-6b85-4833-814a-6fd0dd4a409f": {
+      "opened": "1:05 PM"
+     },
+     "9e3441fe-ab5d-4a8f-8f9e-812549ddfda5": {
+      "opened": "1:05 PM"
+     },
+     "8447b329-7908-4a1b-9bbf-aa2bea80f004": {
+      "opened": "1:05 PM"
+     },
+     "e3692af5-985c-4b0c-9033-009648bba9e4": {
+      "opened": "1:05 PM"
+     },
+     "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
+      "opened": "1:05 PM"
      }
     }
    },
@@ -8020,7 +8047,7 @@
      }
     }
    },
-   "checks": 56
+   "checks": 57
   }
  },
  "last_summary": "2026-12-17",
