@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T09:10:00",
-   "last_ok_text": "Dec 18 9:10 AM",
+   "last_ok": "2026-12-18T09:15:01",
+   "last_ok_text": "Dec 18 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T09:10:01",
-   "last_ok_text": "Dec 18 9:10 AM",
+   "last_ok": "2026-12-18T09:15:02",
+   "last_ok_text": "Dec 18 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -800,8 +800,8 @@
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "name": "Snowbird/Alta Connection",
-      "status": "open",
-      "since": "2026-12-18T09:00:02",
+      "status": "hold",
+      "since": "2026-12-18T09:15:02",
       "seen": "2026-12-18"
      }
     },
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T09:10:02",
-   "last_ok_text": "Dec 18 9:10 AM",
+   "last_ok": "2026-12-18T09:15:03",
+   "last_ok_text": "Dec 18 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2734,8 +2734,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T09:10:02",
-   "last_ok_text": "Dec 18 9:10 AM",
+   "last_ok": "2026-12-18T09:15:03",
+   "last_ok_text": "Dec 18 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -7609,7 +7609,8 @@
     },
     "gates": {
      "d1560c28-c08a-46d5-a980-8329c903601d": {
-      "opened": "9:00 AM"
+      "opened": "9:00 AM",
+      "closed": "9:15 AM"
      }
     },
     "trails": {
@@ -7850,7 +7851,7 @@
      }
     }
    },
-   "checks": 9
+   "checks": 10
   }
  },
  "last_summary": "2026-12-17",
