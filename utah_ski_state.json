@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T15:55:00",
-   "last_ok_text": "Dec 18 3:55 PM",
+   "last_ok": "2026-12-18T16:00:00",
+   "last_ok_text": "Dec 18 4:00 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -673,15 +673,15 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T15:55:01",
-   "last_ok_text": "Dec 18 3:55 PM",
+   "last_ok": "2026-12-18T16:00:01",
+   "last_ok_text": "Dec 18 4:00 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
       "name": "Aerial Tram",
-      "status": "open",
-      "since": "2026-12-18T09:00:02",
+      "status": "expected",
+      "since": "2026-12-18T16:00:01",
       "seen": "2026-12-18"
      },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
@@ -704,8 +704,8 @@
      },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "name": "Little Cloud",
-      "status": "open",
-      "since": "2026-12-18T09:00:02",
+      "status": "expected",
+      "since": "2026-12-18T16:00:01",
       "seen": "2026-12-18"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
@@ -1866,8 +1866,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T15:55:01",
-   "last_ok_text": "Dec 18 3:55 PM",
+   "last_ok": "2026-12-18T16:00:02",
+   "last_ok_text": "Dec 18 4:00 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2729,8 +2729,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T15:55:01",
-   "last_ok_text": "Dec 18 3:55 PM",
+   "last_ok": "2026-12-18T16:00:02",
+   "last_ok_text": "Dec 18 4:00 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -7582,7 +7582,8 @@
       "closed": "3:35 PM"
      },
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
-      "opened": "9:00 AM"
+      "opened": "9:00 AM",
+      "closed": "4:00 PM"
      },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
       "opened": "9:00 AM"
@@ -7592,7 +7593,8 @@
       "closed": "3:35 PM"
      },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
-      "opened": "9:00 AM"
+      "opened": "9:00 AM",
+      "closed": "4:00 PM"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "opened": "9:00 AM",
@@ -8085,7 +8087,7 @@
      }
     }
    },
-   "checks": 91
+   "checks": 92
   }
  },
  "last_summary": "2026-12-17",
