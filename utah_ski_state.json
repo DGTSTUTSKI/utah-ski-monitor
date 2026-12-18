@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T14:10:01",
-   "last_ok_text": "Dec 18 2:10 PM",
+   "last_ok": "2026-12-18T14:15:00",
+   "last_ok_text": "Dec 18 2:15 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -635,8 +635,8 @@
      },
      "3320": {
       "name": "Evening Star",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-18T14:15:00",
       "seen": "2026-12-18"
      },
      "3374": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T14:10:02",
-   "last_ok_text": "Dec 18 2:10 PM",
+   "last_ok": "2026-12-18T14:15:02",
+   "last_ok_text": "Dec 18 2:15 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T14:10:02",
-   "last_ok_text": "Dec 18 2:10 PM",
+   "last_ok": "2026-12-18T14:15:02",
+   "last_ok_text": "Dec 18 2:15 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-18T14:10:03",
-   "last_ok_text": "Dec 18 2:10 PM",
+   "last_ok": "2026-12-18T14:15:02",
+   "last_ok_text": "Dec 18 2:15 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -7559,6 +7559,11 @@
      "541": {
       "opened": "9:05 AM"
      }
+    },
+    "trails": {
+     "3320": {
+      "opened": "2:15 PM"
+     }
     }
    },
    "snowbird": {
@@ -8047,7 +8052,7 @@
      }
     }
    },
-   "checks": 70
+   "checks": 71
   }
  },
  "last_summary": "2026-12-17",
