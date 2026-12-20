@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-20T08:50:01",
-   "last_ok_text": "Dec 20 8:50 AM",
+   "last_ok": "2026-12-20T08:55:01",
+   "last_ok_text": "Dec 20 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -678,8 +678,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-20T08:50:02",
-   "last_ok_text": "Dec 20 8:50 AM",
+   "last_ok": "2026-12-20T08:55:02",
+   "last_ok_text": "Dec 20 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1871,15 +1871,15 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-20T08:50:02",
-   "last_ok_text": "Dec 20 8:50 AM",
+   "last_ok": "2026-12-20T08:55:02",
+   "last_ok_text": "Dec 20 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "lift-2": {
       "name": "Sunnyside",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "lift-3": {
@@ -2029,62 +2029,62 @@
     "trails": {
      "run-1": {
       "name": "Patsey Marley",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-2": {
       "name": "Crooked Mile",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-3": {
       "name": "Sugar Way",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-4": {
       "name": "Dipsy Doodle",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-5": {
       "name": "Sunnyside",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-6": {
       "name": "Blue Bell",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-7": {
       "name": "Home Run",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-8": {
       "name": "Race Hill",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-9": {
       "name": "Vail Ridge",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-10": {
       "name": "Over the River",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-52": {
@@ -2371,8 +2371,8 @@
      },
      "run-28": {
       "name": "Collin's Face",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-29": {
@@ -2383,8 +2383,8 @@
      },
      "run-30": {
       "name": "Mambo",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-31": {
@@ -2431,26 +2431,26 @@
      },
      "run-38": {
       "name": "Corkscrew",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-39": {
       "name": "Nina's",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-41": {
       "name": "Lower Rustler",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-42": {
       "name": "Meadow",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-49": {
@@ -2629,8 +2629,8 @@
      },
      "run-105": {
       "name": "Fred's Slot",
-      "status": "open",
-      "since": "2026-12-19T09:20:01",
+      "status": "closed",
+      "since": "2026-12-20T08:55:02",
       "seen": "2026-12-20"
      },
      "run-107": {
@@ -2743,8 +2743,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-20T08:50:03",
-   "last_ok_text": "Dec 20 8:50 AM",
+   "last_ok": "2026-12-20T08:55:02",
+   "last_ok_text": "Dec 20 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -8767,6 +8767,9 @@
     "lifts": {
      "lift-5": {
       "closed": "8:30 AM"
+     },
+     "lift-2": {
+      "closed": "8:55 AM"
      }
     },
     "gates": {
@@ -8925,6 +8928,57 @@
      },
      "run-112": {
       "closed": "8:30 AM"
+     },
+     "run-1": {
+      "closed": "8:55 AM"
+     },
+     "run-2": {
+      "closed": "8:55 AM"
+     },
+     "run-3": {
+      "closed": "8:55 AM"
+     },
+     "run-4": {
+      "closed": "8:55 AM"
+     },
+     "run-5": {
+      "closed": "8:55 AM"
+     },
+     "run-6": {
+      "closed": "8:55 AM"
+     },
+     "run-7": {
+      "closed": "8:55 AM"
+     },
+     "run-8": {
+      "closed": "8:55 AM"
+     },
+     "run-9": {
+      "closed": "8:55 AM"
+     },
+     "run-10": {
+      "closed": "8:55 AM"
+     },
+     "run-28": {
+      "closed": "8:55 AM"
+     },
+     "run-30": {
+      "closed": "8:55 AM"
+     },
+     "run-38": {
+      "closed": "8:55 AM"
+     },
+     "run-39": {
+      "closed": "8:55 AM"
+     },
+     "run-41": {
+      "closed": "8:55 AM"
+     },
+     "run-42": {
+      "closed": "8:55 AM"
+     },
+     "run-105": {
+      "closed": "8:55 AM"
      }
     }
    },
@@ -8948,7 +9002,7 @@
      }
     }
    },
-   "checks": 5
+   "checks": 6
   }
  },
  "last_summary": "2026-12-19",
