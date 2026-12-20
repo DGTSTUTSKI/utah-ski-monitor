@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-20T10:30:01",
-   "last_ok_text": "Dec 20 10:30 AM",
+   "last_ok": "2026-12-20T10:35:01",
+   "last_ok_text": "Dec 20 10:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-20T10:30:02",
-   "last_ok_text": "Dec 20 10:30 AM",
+   "last_ok": "2026-12-20T10:35:02",
+   "last_ok_text": "Dec 20 10:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1036,8 +1036,8 @@
      },
      "29bf4c4d-7198-4df4-95c0-79d7030b774e": {
       "name": "Gad 2 Return",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-20T10:35:02",
       "seen": "2026-12-20"
      },
      "416f9491-5691-4a90-96a5-7c1617400d45": {
@@ -1096,8 +1096,8 @@
      },
      "1cbaaa7d-a146-4bde-b903-40b4ee553e3c": {
       "name": "Ted's Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-20T10:35:02",
       "seen": "2026-12-20"
      },
      "e5bca704-3bd2-46d6-9ec1-db40fbfe5c12": {
@@ -1114,8 +1114,8 @@
      },
      "81122b63-9de2-4ea0-94f2-e69dad412b3f": {
       "name": "Mozzarella Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-20T10:35:02",
       "seen": "2026-12-20"
      },
      "44928707-d264-434c-b5f5-d6ceee2aa2bf": {
@@ -1132,8 +1132,8 @@
      },
      "6d0cf6bc-d453-44f0-9f65-f4c182d3743f": {
       "name": "Lower Tiger Tail",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-20T10:35:02",
       "seen": "2026-12-20"
      },
      "caf1c104-65e3-4342-8b78-7017d2797222": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-20T10:30:02",
-   "last_ok_text": "Dec 20 10:30 AM",
+   "last_ok": "2026-12-20T10:35:02",
+   "last_ok_text": "Dec 20 10:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-20T10:30:02",
-   "last_ok_text": "Dec 20 10:30 AM",
+   "last_ok": "2026-12-20T10:35:02",
+   "last_ok_text": "Dec 20 10:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -8779,6 +8779,20 @@
      "04a1146f-8081-4315-9b02-ead256044986": {
       "opened": "9:00 AM"
      }
+    },
+    "trails": {
+     "29bf4c4d-7198-4df4-95c0-79d7030b774e": {
+      "opened": "10:35 AM"
+     },
+     "1cbaaa7d-a146-4bde-b903-40b4ee553e3c": {
+      "opened": "10:35 AM"
+     },
+     "81122b63-9de2-4ea0-94f2-e69dad412b3f": {
+      "opened": "10:35 AM"
+     },
+     "6d0cf6bc-d453-44f0-9f65-f4c182d3743f": {
+      "opened": "10:35 AM"
+     }
     }
    },
    "alta": {
@@ -9201,7 +9215,7 @@
      }
     }
    },
-   "checks": 25
+   "checks": 26
   }
  },
  "last_summary": "2026-12-19",
