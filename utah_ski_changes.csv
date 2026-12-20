@@ -3469,3 +3469,8 @@
 2026-12-20 16:05:02,Brighton,lifts,Great Western Express,hold,closed,
 2026-12-20 16:05:02,Brighton,lifts,Milly Express,open,closed,
 2026-12-20 16:05:02,Brighton,lifts,Porcupine,open,closed,
+2026-12-20 16:10:01,Snowbird,lifts,Peruvian,open,expected,
+2026-12-20 16:10:01,Snowbird,lifts,Chickadee Conveyor,open,expected,
+2026-12-20 16:10:01,Snowbird,lifts,Gad 2,open,expected,
+2026-12-20 16:10:01,Snowbird,lifts,Gadzoom,open,expected,
+2026-12-20 16:10:01,Snowbird,lifts,Mid-Gad,open,expected,
