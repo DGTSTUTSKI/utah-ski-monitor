@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:40:00",
-   "last_ok_text": "Dec 21 10:40 AM",
+   "last_ok": "2026-12-21T10:45:00",
+   "last_ok_text": "Dec 21 10:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:40:01",
-   "last_ok_text": "Dec 21 10:40 AM",
+   "last_ok": "2026-12-21T10:45:01",
+   "last_ok_text": "Dec 21 10:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -820,8 +820,8 @@
      },
      "16111a9d-f5df-45b4-9447-a82ff1324570": {
       "name": "Alice Avenue",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-21T10:45:01",
       "seen": "2026-12-21"
      },
      "8c497b27-17d4-41bf-a168-65cb4662f86c": {
@@ -922,8 +922,8 @@
      },
      "a0de129a-1051-4ff0-a939-151159887003": {
       "name": "Bluebell",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-21T10:45:01",
       "seen": "2026-12-21"
      },
      "51a3f368-1701-40e6-97c7-8cd8887b0d5b": {
@@ -964,8 +964,8 @@
      },
      "1df88760-689d-4427-9a11-1596dad55818": {
       "name": "Easy Street",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-21T10:45:01",
       "seen": "2026-12-21"
      },
      "991cbb50-08ad-4d46-99ad-418f6265007b": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:40:02",
-   "last_ok_text": "Dec 21 10:40 AM",
+   "last_ok": "2026-12-21T10:45:02",
+   "last_ok_text": "Dec 21 10:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:40:02",
-   "last_ok_text": "Dec 21 10:40 AM",
+   "last_ok": "2026-12-21T10:45:02",
+   "last_ok_text": "Dec 21 10:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9386,6 +9386,15 @@
      },
      "068a17b1-8b6b-4780-b194-408b41438e74": {
       "opened": "10:40 AM"
+     },
+     "16111a9d-f5df-45b4-9447-a82ff1324570": {
+      "opened": "10:45 AM"
+     },
+     "a0de129a-1051-4ff0-a939-151159887003": {
+      "opened": "10:45 AM"
+     },
+     "1df88760-689d-4427-9a11-1596dad55818": {
+      "opened": "10:45 AM"
      }
     }
    },
@@ -9758,7 +9767,7 @@
      }
     }
    },
-   "checks": 27
+   "checks": 28
   }
  },
  "last_summary": "2026-12-20",
