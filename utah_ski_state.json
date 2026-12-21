@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:35:01",
-   "last_ok_text": "Dec 21 10:35 AM",
+   "last_ok": "2026-12-21T10:40:00",
+   "last_ok_text": "Dec 21 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:35:02",
-   "last_ok_text": "Dec 21 10:35 AM",
+   "last_ok": "2026-12-21T10:40:01",
+   "last_ok_text": "Dec 21 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -946,8 +946,8 @@
      },
      "abb658af-a06d-497a-b084-aafebdf080f1": {
       "name": "Mini Miners' Camp",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-21T10:40:01",
       "seen": "2026-12-21"
      },
      "20f6c6b4-5ba6-4b27-b1af-0b9f297d16de": {
@@ -958,8 +958,8 @@
      },
      "068a17b1-8b6b-4780-b194-408b41438e74": {
       "name": "W. 2nd Short",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-21T10:40:01",
       "seen": "2026-12-21"
      },
      "1df88760-689d-4427-9a11-1596dad55818": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:35:02",
-   "last_ok_text": "Dec 21 10:35 AM",
+   "last_ok": "2026-12-21T10:40:02",
+   "last_ok_text": "Dec 21 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:35:02",
-   "last_ok_text": "Dec 21 10:35 AM",
+   "last_ok": "2026-12-21T10:40:02",
+   "last_ok_text": "Dec 21 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9379,6 +9379,14 @@
      "89bdf53e-d028-4374-be08-197d78d47011": {
       "opened": "10:15 AM"
      }
+    },
+    "trails": {
+     "abb658af-a06d-497a-b084-aafebdf080f1": {
+      "opened": "10:40 AM"
+     },
+     "068a17b1-8b6b-4780-b194-408b41438e74": {
+      "opened": "10:40 AM"
+     }
     }
    },
    "alta": {
@@ -9750,7 +9758,7 @@
      }
     }
    },
-   "checks": 26
+   "checks": 27
   }
  },
  "last_summary": "2026-12-20",
