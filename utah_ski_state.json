@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T08:55:00",
-   "last_ok_text": "Dec 21 8:55 AM",
+   "last_ok": "2026-12-21T09:00:01",
+   "last_ok_text": "Dec 21 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -678,8 +678,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T08:55:01",
-   "last_ok_text": "Dec 21 8:55 AM",
+   "last_ok": "2026-12-21T09:00:02",
+   "last_ok_text": "Dec 21 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1871,8 +1871,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T08:55:02",
-   "last_ok_text": "Dec 21 8:55 AM",
+   "last_ok": "2026-12-21T09:00:02",
+   "last_ok_text": "Dec 21 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2735,11 +2735,11 @@
    "baseline": true
   },
   "brighton": {
-   "fail_count": 1,
+   "fail_count": 0,
    "fail_alerted": false,
-   "last_error": "HTTP 500 from www.brightonresort.com",
-   "last_ok": "2026-12-21T08:50:03",
-   "last_ok_text": "Dec 21 8:50 AM",
+   "last_error": "",
+   "last_ok": "2026-12-21T09:00:02",
+   "last_ok_text": "Dec 21 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9565,7 +9565,7 @@
      }
     }
    },
-   "checks": 6
+   "checks": 7
   }
  },
  "last_summary": "2026-12-20",
