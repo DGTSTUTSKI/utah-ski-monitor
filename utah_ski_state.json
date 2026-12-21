@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T11:45:01",
-   "last_ok_text": "Dec 21 11:45 AM",
+   "last_ok": "2026-12-21T11:50:01",
+   "last_ok_text": "Dec 21 11:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T11:45:02",
-   "last_ok_text": "Dec 21 11:45 AM",
+   "last_ok": "2026-12-21T11:50:03",
+   "last_ok_text": "Dec 21 11:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -850,8 +850,8 @@
      },
      "925bd7cb-78b9-4ec3-a358-23e772fd2bf6": {
       "name": "Bass Benches",
-      "status": "open",
-      "since": "2026-12-16T14:20:28",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "7d2f8582-398b-419a-8d64-4d7c2afbc8d7": {
@@ -928,8 +928,8 @@
      },
      "51a3f368-1701-40e6-97c7-8cd8887b0d5b": {
       "name": "Bonar's Pass",
-      "status": "open",
-      "since": "2026-12-16T14:20:28",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "359f9763-24d2-444e-b6c0-f1158871d2d3": {
@@ -1006,8 +1006,8 @@
      },
      "ba28c1fb-77b9-41a0-941c-e9c1eec36869": {
       "name": "Upper Bassackwards",
-      "status": "open",
-      "since": "2026-12-16T14:20:28",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "49d59738-9c09-4b9a-a300-89dd9d3ba45f": {
@@ -1144,56 +1144,56 @@
      },
      "70f7d221-42e7-495f-8111-6196248db4c5": {
       "name": "Road to Provo",
-      "status": "open",
-      "since": "2026-12-16T14:20:28",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "018bb9e0-ecc0-471c-ac22-de03b9e5c12b": {
       "name": "Old Ladies",
-      "status": "open",
-      "since": "2026-12-15T12:27:57",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "90494e32-c7e2-46d6-8afb-641a87988a05": {
       "name": "Shireen",
-      "status": "open",
-      "since": "2026-12-15T12:27:57",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "68b8096e-c081-4d08-8410-7b81574161cf": {
       "name": "Mark Malu Fork",
-      "status": "open",
-      "since": "2026-12-15T12:27:57",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "5a843855-7d69-4a31-b2f2-0242077a60d3": {
       "name": "Rasta Chutes",
-      "status": "open",
-      "since": "2026-12-16T14:20:28",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "c3944cf8-9aeb-4878-8b6a-5d3e298434c4": {
       "name": "Knucklehead Traverse",
-      "status": "open",
-      "since": "2026-12-13T14:47:01",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "48cc8a17-e325-4bd3-bcb6-c465a04f5890": {
       "name": "Hoop's",
-      "status": "open",
-      "since": "2026-12-16T14:20:28",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "fad40676-1f5a-479e-851f-8bdad37f929a": {
       "name": "Come From Behind Gully",
-      "status": "open",
-      "since": "2026-12-16T14:20:28",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "7c677594-6dc7-4099-95d3-70bfad4ba99e": {
       "name": "Goblin Gully",
-      "status": "open",
-      "since": "2026-12-13T14:47:01",
+      "status": "closed",
+      "since": "2026-12-21T11:50:03",
       "seen": "2026-12-21"
      },
      "01f34b79-b60f-41cf-bf11-f42703c1a211": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T11:45:02",
-   "last_ok_text": "Dec 21 11:45 AM",
+   "last_ok": "2026-12-21T11:50:03",
+   "last_ok_text": "Dec 21 11:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T11:45:02",
-   "last_ok_text": "Dec 21 11:45 AM",
+   "last_ok": "2026-12-21T11:50:03",
+   "last_ok_text": "Dec 21 11:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9398,6 +9398,42 @@
      },
      "359f9763-24d2-444e-b6c0-f1158871d2d3": {
       "opened": "11:40 AM"
+     },
+     "925bd7cb-78b9-4ec3-a358-23e772fd2bf6": {
+      "closed": "11:50 AM"
+     },
+     "51a3f368-1701-40e6-97c7-8cd8887b0d5b": {
+      "closed": "11:50 AM"
+     },
+     "ba28c1fb-77b9-41a0-941c-e9c1eec36869": {
+      "closed": "11:50 AM"
+     },
+     "70f7d221-42e7-495f-8111-6196248db4c5": {
+      "closed": "11:50 AM"
+     },
+     "018bb9e0-ecc0-471c-ac22-de03b9e5c12b": {
+      "closed": "11:50 AM"
+     },
+     "90494e32-c7e2-46d6-8afb-641a87988a05": {
+      "closed": "11:50 AM"
+     },
+     "68b8096e-c081-4d08-8410-7b81574161cf": {
+      "closed": "11:50 AM"
+     },
+     "5a843855-7d69-4a31-b2f2-0242077a60d3": {
+      "closed": "11:50 AM"
+     },
+     "c3944cf8-9aeb-4878-8b6a-5d3e298434c4": {
+      "closed": "11:50 AM"
+     },
+     "48cc8a17-e325-4bd3-bcb6-c465a04f5890": {
+      "closed": "11:50 AM"
+     },
+     "fad40676-1f5a-479e-851f-8bdad37f929a": {
+      "closed": "11:50 AM"
+     },
+     "7c677594-6dc7-4099-95d3-70bfad4ba99e": {
+      "closed": "11:50 AM"
      }
     },
     "gates": {
@@ -9775,7 +9811,7 @@
      }
     }
    },
-   "checks": 40
+   "checks": 41
   }
  },
  "last_summary": "2026-12-20",
