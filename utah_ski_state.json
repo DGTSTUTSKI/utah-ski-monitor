@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T14:55:01",
-   "last_ok_text": "Dec 21 2:55 PM",
+   "last_ok": "2026-12-21T15:00:01",
+   "last_ok_text": "Dec 21 3:00 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T14:55:01",
-   "last_ok_text": "Dec 21 2:55 PM",
+   "last_ok": "2026-12-21T15:00:02",
+   "last_ok_text": "Dec 21 3:00 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -826,14 +826,14 @@
      },
      "8c497b27-17d4-41bf-a168-65cb4662f86c": {
       "name": "Alimony Chutes",
-      "status": "open",
-      "since": "2026-12-18T13:05:02",
+      "status": "closed",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      },
      "e77bde19-7be4-4568-a925-ae2424921bc6": {
       "name": "Altar Bowl",
-      "status": "open",
-      "since": "2026-12-18T13:05:02",
+      "status": "closed",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      },
      "c438b247-ad5c-4f31-9472-31c8b605590e": {
@@ -1594,14 +1594,14 @@
      },
      "348edcf7-3c34-4ee3-aae0-cb2f65302b44": {
       "name": "Richie's Run",
-      "status": "open",
-      "since": "2026-12-18T13:05:02",
+      "status": "closed",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      },
      "d719ea95-fd9b-4774-846f-be7bb1f59ccf": {
       "name": "The Endoras",
-      "status": "open",
-      "since": "2026-12-18T13:05:02",
+      "status": "closed",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      },
      "d4955363-6b85-4833-814a-6fd0dd4a409f": {
@@ -1612,8 +1612,8 @@
      },
      "9e3441fe-ab5d-4a8f-8f9e-812549ddfda5": {
       "name": "Bookends Bowl",
-      "status": "open",
-      "since": "2026-12-18T13:05:02",
+      "status": "closed",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      },
      "8447b329-7908-4a1b-9bbf-aa2bea80f004": {
@@ -1630,8 +1630,8 @@
      },
      "d57502b0-7388-4a5d-99a0-793ad23e40b0": {
       "name": "Nash Flora Lode",
-      "status": "open",
-      "since": "2026-12-16T11:56:16",
+      "status": "closed",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      },
      "c1e40d1d-edca-47cd-87f1-5877e01d5abc": {
@@ -1768,8 +1768,8 @@
      },
      "98c881c2-a556-4e08-85ec-bcab5b156362": {
       "name": "Silver Dipper",
-      "status": "open",
-      "since": "2026-12-16T11:56:16",
+      "status": "closed",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      },
      "7b7521a9-f902-4cfe-ac67-bec950deb405": {
@@ -1822,8 +1822,8 @@
      },
      "e3692af5-985c-4b0c-9033-009648bba9e4": {
       "name": "Bookends Traverse",
-      "status": "open",
-      "since": "2026-12-18T13:05:02",
+      "status": "closed",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      },
      "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T14:55:02",
-   "last_ok_text": "Dec 21 2:55 PM",
+   "last_ok": "2026-12-21T15:00:02",
+   "last_ok_text": "Dec 21 3:00 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2004,9 +2004,9 @@
      },
      "area-12": {
       "name": "Summer Road",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-21T09:20:03",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      }
     },
@@ -2073,8 +2073,8 @@
      },
      "run-52": {
       "name": "Summer Road",
-      "status": "open",
-      "since": "2026-12-21T09:20:03",
+      "status": "closed",
+      "since": "2026-12-21T15:00:02",
       "seen": "2026-12-21"
      },
      "run-11": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T14:55:02",
-   "last_ok_text": "Dec 21 2:55 PM",
+   "last_ok": "2026-12-21T15:00:02",
+   "last_ok_text": "Dec 21 3:00 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9446,6 +9446,30 @@
      },
      "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
       "closed": "2:55 PM"
+     },
+     "8c497b27-17d4-41bf-a168-65cb4662f86c": {
+      "closed": "3:00 PM"
+     },
+     "e77bde19-7be4-4568-a925-ae2424921bc6": {
+      "closed": "3:00 PM"
+     },
+     "348edcf7-3c34-4ee3-aae0-cb2f65302b44": {
+      "closed": "3:00 PM"
+     },
+     "d719ea95-fd9b-4774-846f-be7bb1f59ccf": {
+      "closed": "3:00 PM"
+     },
+     "9e3441fe-ab5d-4a8f-8f9e-812549ddfda5": {
+      "closed": "3:00 PM"
+     },
+     "d57502b0-7388-4a5d-99a0-793ad23e40b0": {
+      "closed": "3:00 PM"
+     },
+     "98c881c2-a556-4e08-85ec-bcab5b156362": {
+      "closed": "3:00 PM"
+     },
+     "e3692af5-985c-4b0c-9033-009648bba9e4": {
+      "closed": "3:00 PM"
      }
     },
     "gates": {
@@ -9486,7 +9510,8 @@
       "opened": "9:20 AM"
      },
      "area-12": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:00 PM"
      },
      "gate-2": {
       "opened": "9:20 AM"
@@ -9531,7 +9556,8 @@
       "opened": "9:20 AM"
      },
      "run-52": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:00 PM"
      },
      "run-119": {
       "opened": "9:20 AM"
@@ -9825,7 +9851,7 @@
      }
     }
    },
-   "checks": 79
+   "checks": 80
   }
  },
  "last_summary": "2026-12-20",
