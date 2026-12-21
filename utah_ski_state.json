@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T11:35:01",
-   "last_ok_text": "Dec 21 11:35 AM",
+   "last_ok": "2026-12-21T11:40:00",
+   "last_ok_text": "Dec 21 11:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T11:35:02",
-   "last_ok_text": "Dec 21 11:35 AM",
+   "last_ok": "2026-12-21T11:40:02",
+   "last_ok_text": "Dec 21 11:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -934,8 +934,8 @@
      },
      "359f9763-24d2-444e-b6c0-f1158871d2d3": {
       "name": "Tiny Tiger",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-21T11:40:02",
       "seen": "2026-12-21"
      },
      "f4c3b07f-6657-4160-bdcc-4262a8cf306e": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T11:35:03",
-   "last_ok_text": "Dec 21 11:35 AM",
+   "last_ok": "2026-12-21T11:40:02",
+   "last_ok_text": "Dec 21 11:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T11:35:03",
-   "last_ok_text": "Dec 21 11:35 AM",
+   "last_ok": "2026-12-21T11:40:02",
+   "last_ok_text": "Dec 21 11:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9395,6 +9395,9 @@
      },
      "1df88760-689d-4427-9a11-1596dad55818": {
       "opened": "10:45 AM"
+     },
+     "359f9763-24d2-444e-b6c0-f1158871d2d3": {
+      "opened": "11:40 AM"
      }
     }
    },
@@ -9767,7 +9770,7 @@
      }
     }
    },
-   "checks": 38
+   "checks": 39
   }
  },
  "last_summary": "2026-12-20",
