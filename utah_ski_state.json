@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T09:10:01",
-   "last_ok_text": "Dec 21 9:10 AM",
+   "last_ok": "2026-12-21T09:15:00",
+   "last_ok_text": "Dec 21 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -42,10 +42,9 @@
      },
      "539": {
       "name": "Powderhorn II",
-      "status": "hold",
-      "since": "2026-12-21T09:05:00",
-      "seen": "2026-12-21",
-      "label": "Delayed"
+      "status": "open",
+      "since": "2026-12-21T09:15:00",
+      "seen": "2026-12-21"
      },
      "537": {
       "name": "Apex Express",
@@ -672,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T09:10:02",
-   "last_ok_text": "Dec 21 9:10 AM",
+   "last_ok": "2026-12-21T09:15:01",
+   "last_ok_text": "Dec 21 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1865,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T09:10:02",
-   "last_ok_text": "Dec 21 9:10 AM",
+   "last_ok": "2026-12-21T09:15:02",
+   "last_ok_text": "Dec 21 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2732,8 +2731,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T09:10:02",
-   "last_ok_text": "Dec 21 9:10 AM",
+   "last_ok": "2026-12-21T09:15:02",
+   "last_ok_text": "Dec 21 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9329,7 +9328,9 @@
      "538": {
       "opened": "9:05 AM"
      },
-     "539": {},
+     "539": {
+      "opened": "9:15 AM"
+     },
      "540": {
       "opened": "9:05 AM"
      },
@@ -9599,7 +9600,7 @@
      }
     }
    },
-   "checks": 9
+   "checks": 10
   }
  },
  "last_summary": "2026-12-20",
