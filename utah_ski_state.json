@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T09:20:01",
-   "last_ok_text": "Dec 21 9:20 AM",
+   "last_ok": "2026-12-21T09:25:00",
+   "last_ok_text": "Dec 21 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T09:20:02",
-   "last_ok_text": "Dec 21 9:20 AM",
+   "last_ok": "2026-12-21T09:25:01",
+   "last_ok_text": "Dec 21 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T09:20:03",
-   "last_ok_text": "Dec 21 9:20 AM",
+   "last_ok": "2026-12-21T09:25:02",
+   "last_ok_text": "Dec 21 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T09:20:03",
-   "last_ok_text": "Dec 21 9:20 AM",
+   "last_ok": "2026-12-21T09:25:02",
+   "last_ok_text": "Dec 21 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2754,13 +2754,15 @@
       "name": "Great Western Express",
       "status": "hold",
       "since": "2026-12-21T09:20:03",
-      "seen": "2026-12-21"
+      "seen": "2026-12-21",
+      "label": "Delayed"
      },
      "n:majestic": {
       "name": "Majestic",
-      "status": "open",
-      "since": "2026-12-21T09:05:02",
-      "seen": "2026-12-21"
+      "status": "hold",
+      "since": "2026-12-21T09:25:02",
+      "seen": "2026-12-21",
+      "label": "Delayed"
      },
      "n:milly express": {
       "name": "Milly Express",
@@ -9732,7 +9734,8 @@
       "closed": "9:20 AM"
      },
      "n:majestic": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "9:25 AM"
      },
      "n:milly express": {
       "opened": "9:05 AM"
@@ -9745,7 +9748,7 @@
      }
     }
    },
-   "checks": 11
+   "checks": 12
   }
  },
  "last_summary": "2026-12-20",
