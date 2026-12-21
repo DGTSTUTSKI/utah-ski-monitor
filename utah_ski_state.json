@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:10:00",
-   "last_ok_text": "Dec 21 10:10 AM",
+   "last_ok": "2026-12-21T10:15:00",
+   "last_ok_text": "Dec 21 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:10:01",
-   "last_ok_text": "Dec 21 10:10 AM",
+   "last_ok": "2026-12-21T10:15:01",
+   "last_ok_text": "Dec 21 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -750,14 +750,14 @@
      },
      "9de32fe5-668d-41ff-92c4-457057eab804": {
       "name": "Baby Thunder",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-21T10:15:01",
       "seen": "2026-12-21"
      },
      "89bdf53e-d028-4374-be08-197d78d47011": {
       "name": "Baby Thunder Conveyor",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-21T10:15:01",
       "seen": "2026-12-21"
      }
     },
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:10:02",
-   "last_ok_text": "Dec 21 10:10 AM",
+   "last_ok": "2026-12-21T10:15:02",
+   "last_ok_text": "Dec 21 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-21T10:10:02",
-   "last_ok_text": "Dec 21 10:10 AM",
+   "last_ok": "2026-12-21T10:15:02",
+   "last_ok_text": "Dec 21 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9372,6 +9372,12 @@
      },
      "04a1146f-8081-4315-9b02-ead256044986": {
       "opened": "9:05 AM"
+     },
+     "9de32fe5-668d-41ff-92c4-457057eab804": {
+      "opened": "10:15 AM"
+     },
+     "89bdf53e-d028-4374-be08-197d78d47011": {
+      "opened": "10:15 AM"
      }
     }
    },
@@ -9744,7 +9750,7 @@
      }
     }
    },
-   "checks": 21
+   "checks": 22
   }
  },
  "last_summary": "2026-12-20",
