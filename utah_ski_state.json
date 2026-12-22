@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T15:25:01",
-   "last_ok_text": "Dec 22 3:25 PM",
+   "last_ok": "2026-12-22T15:30:00",
+   "last_ok_text": "Dec 22 3:30 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T15:25:02",
-   "last_ok_text": "Dec 22 3:25 PM",
+   "last_ok": "2026-12-22T15:30:01",
+   "last_ok_text": "Dec 22 3:30 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T15:25:02",
-   "last_ok_text": "Dec 22 3:25 PM",
+   "last_ok": "2026-12-22T15:30:02",
+   "last_ok_text": "Dec 22 3:30 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1877,8 +1877,8 @@
      },
      "lift-3": {
       "name": "Supreme",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T15:30:02",
       "seen": "2026-12-22"
      },
      "lift-4": {
@@ -2080,32 +2080,32 @@
      },
      "run-11": {
       "name": "Challenger",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T15:30:02",
       "seen": "2026-12-22"
      },
      "run-12": {
       "name": "No. 9 Express",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T15:30:02",
       "seen": "2026-12-22"
      },
      "run-13": {
       "name": "Sleepy Hollow",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T15:30:02",
       "seen": "2026-12-22"
      },
      "run-14": {
       "name": "Upper Big Dipper",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T15:30:02",
       "seen": "2026-12-22"
      },
      "run-15": {
       "name": "Big Dipper",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T15:30:02",
       "seen": "2026-12-22"
      },
      "run-16": {
@@ -2116,14 +2116,14 @@
      },
      "run-17": {
       "name": "3 Bears",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T15:30:02",
       "seen": "2026-12-22"
      },
      "run-18": {
       "name": "Vicky's",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T15:30:02",
       "seen": "2026-12-22"
      },
      "run-53": {
@@ -2200,8 +2200,8 @@
      },
      "run-65": {
       "name": "Upper Sleepy Hollow",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T15:30:02",
       "seen": "2026-12-22"
      },
      "run-66": {
@@ -2728,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T15:25:03",
-   "last_ok_text": "Dec 22 3:25 PM",
+   "last_ok": "2026-12-22T15:30:02",
+   "last_ok_text": "Dec 22 3:30 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10100,7 +10100,8 @@
       "opened": "9:20 AM"
      },
      "lift-3": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:30 PM"
      },
      "lift-4": {
       "opened": "9:20 AM"
@@ -10295,25 +10296,32 @@
       "opened": "9:20 AM"
      },
      "run-11": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:30 PM"
      },
      "run-12": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:30 PM"
      },
      "run-13": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:30 PM"
      },
      "run-14": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:30 PM"
      },
      "run-15": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:30 PM"
      },
      "run-17": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:30 PM"
      },
      "run-18": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:30 PM"
      },
      "run-53": {
       "opened": "9:20 AM",
@@ -10364,7 +10372,8 @@
       "closed": "3:05 PM"
      },
      "run-65": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:30 PM"
      },
      "run-19": {
       "opened": "9:20 AM"
@@ -10462,7 +10471,7 @@
      }
     }
    },
-   "checks": 85
+   "checks": 86
   }
  },
  "last_summary": "2026-12-21",
