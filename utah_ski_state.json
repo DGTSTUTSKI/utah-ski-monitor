@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:00:01",
-   "last_ok_text": "Dec 22 10:00 AM",
+   "last_ok": "2026-12-22T10:05:00",
+   "last_ok_text": "Dec 22 10:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -672,8 +672,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:00:02",
-   "last_ok_text": "Dec 22 10:00 AM",
+   "last_ok": "2026-12-22T10:05:01",
+   "last_ok_text": "Dec 22 10:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1865,8 +1865,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:00:02",
-   "last_ok_text": "Dec 22 10:00 AM",
+   "last_ok": "2026-12-22T10:05:02",
+   "last_ok_text": "Dec 22 10:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2441,8 +2441,8 @@
      },
      "run-49": {
       "name": "Nordic Ski Track - 3km",
-      "status": "open",
-      "since": "2026-12-22T09:20:02",
+      "status": "closed",
+      "since": "2026-12-22T10:05:02",
       "seen": "2026-12-22"
      },
      "run-51": {
@@ -2729,8 +2729,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:00:02",
-   "last_ok_text": "Dec 22 10:00 AM",
+   "last_ok": "2026-12-22T10:05:02",
+   "last_ok_text": "Dec 22 10:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10143,7 +10143,8 @@
       "opened": "9:20 AM"
      },
      "run-49": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "10:05 AM"
      },
      "run-51": {
       "opened": "9:20 AM"
@@ -10382,7 +10383,7 @@
      }
     }
    },
-   "checks": 19
+   "checks": 20
   }
  },
  "last_summary": "2026-12-21",
