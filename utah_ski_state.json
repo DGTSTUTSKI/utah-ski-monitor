@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T12:00:01",
-   "last_ok_text": "Dec 22 12:00 PM",
+   "last_ok": "2026-12-22T12:05:01",
+   "last_ok_text": "Dec 22 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T12:00:02",
-   "last_ok_text": "Dec 22 12:00 PM",
+   "last_ok": "2026-12-22T12:05:02",
+   "last_ok_text": "Dec 22 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1276,14 +1276,14 @@
      },
      "7e84ee50-4623-466d-8c5c-9e82654a467b": {
       "name": "Get Serious Chutes",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-22T12:05:02",
       "seen": "2026-12-22"
      },
      "5458d630-2e06-4010-844a-6a4a9aca52f3": {
       "name": "Jones Avenue",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-22T12:05:02",
       "seen": "2026-12-22"
      },
      "bdca8044-421c-457b-a10c-a7298fb4ed7e": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T12:00:02",
-   "last_ok_text": "Dec 22 12:00 PM",
+   "last_ok": "2026-12-22T12:05:02",
+   "last_ok_text": "Dec 22 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2728,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T12:00:02",
-   "last_ok_text": "Dec 22 12:00 PM",
+   "last_ok": "2026-12-22T12:05:02",
+   "last_ok_text": "Dec 22 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10060,6 +10060,12 @@
      },
      "d9fb7298-875a-405a-b95b-fafc098b8fa6": {
       "closed": "9:10 AM"
+     },
+     "7e84ee50-4623-466d-8c5c-9e82654a467b": {
+      "opened": "12:05 PM"
+     },
+     "5458d630-2e06-4010-844a-6a4a9aca52f3": {
+      "opened": "12:05 PM"
      }
     }
    },
@@ -10420,7 +10426,7 @@
      }
     }
    },
-   "checks": 43
+   "checks": 44
   }
  },
  "last_summary": "2026-12-21",
