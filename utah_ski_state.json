@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T09:05:01",
-   "last_ok_text": "Dec 22 9:05 AM",
+   "last_ok": "2026-12-22T09:10:01",
+   "last_ok_text": "Dec 22 9:10 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -36,10 +36,9 @@
      },
      "538": {
       "name": "Eagle Express",
-      "status": "closed",
-      "since": "2026-12-22T09:05:01",
-      "seen": "2026-12-22",
-      "label": "Patrol Closure"
+      "status": "open",
+      "since": "2026-12-22T09:10:01",
+      "seen": "2026-12-22"
      },
      "539": {
       "name": "Powderhorn II",
@@ -56,10 +55,9 @@
      },
      "540": {
       "name": "Sunrise",
-      "status": "hold",
-      "since": "2026-12-22T09:05:01",
-      "seen": "2026-12-22",
-      "label": "Delayed"
+      "status": "open",
+      "since": "2026-12-22T09:10:01",
+      "seen": "2026-12-22"
      },
      "541": {
       "name": "Summit Express",
@@ -519,8 +517,8 @@
      },
      "3317": {
       "name": "Summit Access East",
-      "status": "open",
-      "since": "2026-12-17T11:05:01",
+      "status": "closed",
+      "since": "2026-12-22T09:10:01",
       "seen": "2026-12-22"
      },
      "3281": {
@@ -537,8 +535,8 @@
      },
      "3319": {
       "name": "Zip-A-Dee",
-      "status": "open",
-      "since": "2026-12-17T11:05:01",
+      "status": "closed",
+      "since": "2026-12-22T09:10:01",
       "seen": "2026-12-22"
      },
      "3329": {
@@ -675,8 +673,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T09:05:02",
-   "last_ok_text": "Dec 22 9:05 AM",
+   "last_ok": "2026-12-22T09:10:02",
+   "last_ok_text": "Dec 22 9:10 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -748,8 +746,8 @@
      },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "name": "Wilbere",
-      "status": "expected",
-      "since": "2026-12-22T08:30:17",
+      "status": "open",
+      "since": "2026-12-22T09:10:02",
       "seen": "2026-12-22"
      },
      "9de32fe5-668d-41ff-92c4-457057eab804": {
@@ -1682,8 +1680,8 @@
      },
      "d9fb7298-875a-405a-b95b-fafc098b8fa6": {
       "name": "Limber Pines",
-      "status": "open",
-      "since": "2026-12-16T11:56:16",
+      "status": "closed",
+      "since": "2026-12-22T09:10:02",
       "seen": "2026-12-22"
      },
      "8137b005-1d0b-4f39-af1f-8b3cdea2cfb6": {
@@ -1868,8 +1866,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T09:05:02",
-   "last_ok_text": "Dec 22 9:05 AM",
+   "last_ok": "2026-12-22T09:10:02",
+   "last_ok_text": "Dec 22 9:10 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2736,8 +2734,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T09:05:02",
-   "last_ok_text": "Dec 22 9:05 AM",
+   "last_ok": "2026-12-22T09:10:02",
+   "last_ok_text": "Dec 22 9:10 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9944,14 +9942,24 @@
      "537": {
       "opened": "8:30 AM"
      },
-     "538": {},
+     "538": {
+      "opened": "9:10 AM"
+     },
      "539": {},
-     "540": {},
+     "540": {
+      "opened": "9:10 AM"
+     },
      "541": {}
     },
     "trails": {
      "3281": {
       "closed": "8:30 AM"
+     },
+     "3317": {
+      "closed": "9:10 AM"
+     },
+     "3319": {
+      "closed": "9:10 AM"
      }
     }
    },
@@ -9976,7 +9984,7 @@
       "opened": "9:00 AM"
      },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
-      "closed": "8:30 AM"
+      "opened": "9:10 AM"
      },
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
       "opened": "9:00 AM"
@@ -10015,6 +10023,9 @@
      },
      "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
       "opened": "8:55 AM"
+     },
+     "d9fb7298-875a-405a-b95b-fafc098b8fa6": {
+      "closed": "9:10 AM"
      }
     }
    },
@@ -10226,7 +10237,7 @@
      }
     }
    },
-   "checks": 8
+   "checks": 9
   }
  },
  "last_summary": "2026-12-21",
