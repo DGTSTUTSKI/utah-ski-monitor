@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:55:01",
-   "last_ok_text": "Dec 22 10:55 AM",
+   "last_ok": "2026-12-22T11:00:01",
+   "last_ok_text": "Dec 22 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -60,10 +60,10 @@
      },
      "541": {
       "name": "Summit Express",
-      "status": "hold",
-      "since": "2026-12-22T09:05:01",
+      "status": "expected",
+      "since": "2026-12-22T11:00:01",
       "seen": "2026-12-22",
-      "label": "Delayed"
+      "label": "Pending Avalanche Mitigation"
      },
      "542": {
       "name": "Honeycomb Return",
@@ -410,15 +410,17 @@
      },
      "3333": {
       "name": "Corner Chute",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T11:00:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3324": {
       "name": "Dynamite",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T11:00:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3325": {
       "name": "Front Door",
@@ -682,8 +684,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:55:02",
-   "last_ok_text": "Dec 22 10:55 AM",
+   "last_ok": "2026-12-22T11:00:02",
+   "last_ok_text": "Dec 22 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1875,8 +1877,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:55:02",
-   "last_ok_text": "Dec 22 10:55 AM",
+   "last_ok": "2026-12-22T11:00:02",
+   "last_ok_text": "Dec 22 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2739,8 +2741,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:55:02",
-   "last_ok_text": "Dec 22 10:55 AM",
+   "last_ok": "2026-12-22T11:00:02",
+   "last_ok_text": "Dec 22 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9994,6 +9996,12 @@
      },
      "3336": {
       "closed": "10:55 AM"
+     },
+     "3333": {
+      "closed": "11:00 AM"
+     },
+     "3324": {
+      "closed": "11:00 AM"
      }
     }
    },
@@ -10421,7 +10429,7 @@
      }
     }
    },
-   "checks": 30
+   "checks": 31
   }
  },
  "last_summary": "2026-12-21",
