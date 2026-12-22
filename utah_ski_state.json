@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T15:30:00",
-   "last_ok_text": "Dec 22 3:30 PM",
+   "last_ok": "2026-12-22T15:35:01",
+   "last_ok_text": "Dec 22 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -60,9 +60,10 @@
      },
      "541": {
       "name": "Summit Express",
-      "status": "open",
-      "since": "2026-12-22T11:10:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T15:35:01",
+      "seen": "2026-12-22",
+      "label": "Scheduled"
      },
      "542": {
       "name": "Honeycomb Return",
@@ -119,7 +120,8 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-17T11:05:01",
-      "seen": "2026-12-22"
+      "seen": "2026-12-22",
+      "label": "Scheduled"
      }
     },
     "trails": {
@@ -671,8 +673,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T15:30:01",
-   "last_ok_text": "Dec 22 3:30 PM",
+   "last_ok": "2026-12-22T15:35:02",
+   "last_ok_text": "Dec 22 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1866,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T15:30:02",
-   "last_ok_text": "Dec 22 3:30 PM",
+   "last_ok": "2026-12-22T15:35:02",
+   "last_ok_text": "Dec 22 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2728,8 +2730,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T15:30:02",
-   "last_ok_text": "Dec 22 3:30 PM",
+   "last_ok": "2026-12-22T15:35:02",
+   "last_ok_text": "Dec 22 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9946,7 +9948,8 @@
       "opened": "9:10 AM"
      },
      "541": {
-      "opened": "11:10 AM"
+      "opened": "11:10 AM",
+      "closed": "3:35 PM"
      }
     },
     "trails": {
@@ -10471,7 +10474,7 @@
      }
     }
    },
-   "checks": 86
+   "checks": 87
   }
  },
  "last_summary": "2026-12-21",
