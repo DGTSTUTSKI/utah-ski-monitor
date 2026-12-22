@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T12:05:01",
-   "last_ok_text": "Dec 22 12:05 PM",
+   "last_ok": "2026-12-22T12:10:01",
+   "last_ok_text": "Dec 22 12:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T12:05:02",
-   "last_ok_text": "Dec 22 12:05 PM",
+   "last_ok": "2026-12-22T12:10:02",
+   "last_ok_text": "Dec 22 12:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -940,8 +940,8 @@
      },
      "f4c3b07f-6657-4160-bdcc-4262a8cf306e": {
       "name": "Lazy Susan",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-22T12:10:02",
       "seen": "2026-12-22"
      },
      "abb658af-a06d-497a-b084-aafebdf080f1": {
@@ -970,8 +970,8 @@
      },
      "991cbb50-08ad-4d46-99ad-418f6265007b": {
       "name": "Thunder Junction",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-22T12:10:02",
       "seen": "2026-12-22"
      },
      "63afcd96-379e-4dfd-a3dc-281285aa09a5": {
@@ -1042,8 +1042,8 @@
      },
      "416f9491-5691-4a90-96a5-7c1617400d45": {
       "name": "Low Saddle",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-22T12:10:02",
       "seen": "2026-12-22"
      },
      "2e347471-3caf-43b9-9e52-e7a4b7dc6e1f": {
@@ -1084,8 +1084,8 @@
      },
      "b410a496-1ce8-44b8-8363-446cf634c637": {
       "name": "Thunder Alley",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-22T12:10:02",
       "seen": "2026-12-22"
      },
      "1dc8f90e-84fe-4664-ac09-4dbb7c6e37e2": {
@@ -1108,8 +1108,8 @@
      },
      "fd53e3cd-b168-478a-bc82-f8e2dd95e768": {
       "name": "Middle Tiger Tail",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-22T12:10:02",
       "seen": "2026-12-22"
      },
      "81122b63-9de2-4ea0-94f2-e69dad412b3f": {
@@ -1138,8 +1138,8 @@
      },
      "caf1c104-65e3-4342-8b78-7017d2797222": {
       "name": "Thunder Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-22T12:10:02",
       "seen": "2026-12-22"
      },
      "70f7d221-42e7-495f-8111-6196248db4c5": {
@@ -1192,8 +1192,8 @@
      },
      "7c677594-6dc7-4099-95d3-70bfad4ba99e": {
       "name": "Goblin Gully",
-      "status": "closed",
-      "since": "2026-12-21T11:50:03",
+      "status": "open",
+      "since": "2026-12-22T12:10:02",
       "seen": "2026-12-22"
      },
      "01f34b79-b60f-41cf-bf11-f42703c1a211": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T12:05:02",
-   "last_ok_text": "Dec 22 12:05 PM",
+   "last_ok": "2026-12-22T12:10:02",
+   "last_ok_text": "Dec 22 12:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2728,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T12:05:02",
-   "last_ok_text": "Dec 22 12:05 PM",
+   "last_ok": "2026-12-22T12:10:02",
+   "last_ok_text": "Dec 22 12:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10066,6 +10066,27 @@
      },
      "5458d630-2e06-4010-844a-6a4a9aca52f3": {
       "opened": "12:05 PM"
+     },
+     "f4c3b07f-6657-4160-bdcc-4262a8cf306e": {
+      "opened": "12:10 PM"
+     },
+     "991cbb50-08ad-4d46-99ad-418f6265007b": {
+      "opened": "12:10 PM"
+     },
+     "416f9491-5691-4a90-96a5-7c1617400d45": {
+      "opened": "12:10 PM"
+     },
+     "b410a496-1ce8-44b8-8363-446cf634c637": {
+      "opened": "12:10 PM"
+     },
+     "fd53e3cd-b168-478a-bc82-f8e2dd95e768": {
+      "opened": "12:10 PM"
+     },
+     "caf1c104-65e3-4342-8b78-7017d2797222": {
+      "opened": "12:10 PM"
+     },
+     "7c677594-6dc7-4099-95d3-70bfad4ba99e": {
+      "opened": "12:10 PM"
      }
     }
    },
@@ -10426,7 +10447,7 @@
      }
     }
    },
-   "checks": 44
+   "checks": 45
   }
  },
  "last_summary": "2026-12-21",
