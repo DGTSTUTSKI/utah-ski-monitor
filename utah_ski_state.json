@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:50:01",
-   "last_ok_text": "Dec 22 10:50 AM",
+   "last_ok": "2026-12-22T10:55:01",
+   "last_ok_text": "Dec 22 10:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -390,15 +390,17 @@
      },
      "3322": {
       "name": "Back Door",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3323": {
       "name": "Broadway",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3341": {
       "name": "Cathedral Cirque",
@@ -420,21 +422,24 @@
      },
      "3325": {
       "name": "Front Door",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3344": {
       "name": "Headwall Forest",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3326": {
       "name": "Liberty",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3346": {
       "name": "Middle Slope",
@@ -450,9 +455,10 @@
      },
      "3327": {
       "name": "Mine",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3313": {
       "name": "North Star",
@@ -498,9 +504,10 @@
      },
      "3336": {
       "name": "Shaft",
-      "status": "open",
-      "since": "2026-12-17T11:00:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3328": {
       "name": "SolBright",
@@ -516,15 +523,17 @@
      },
      "3317": {
       "name": "Summit Access East",
-      "status": "closed",
-      "since": "2026-12-22T09:10:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3281": {
       "name": "Summit Access West",
-      "status": "closed",
-      "since": "2026-12-22T08:30:16",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3318": {
       "name": "Timberline",
@@ -534,9 +543,10 @@
      },
      "3319": {
       "name": "Zip-A-Dee",
-      "status": "closed",
-      "since": "2026-12-22T09:10:01",
-      "seen": "2026-12-22"
+      "status": "expected",
+      "since": "2026-12-22T10:55:01",
+      "seen": "2026-12-22",
+      "label": "Pending Avalanche Mitigation"
      },
      "3329": {
       "name": "Black Bess",
@@ -672,8 +682,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:50:02",
-   "last_ok_text": "Dec 22 10:50 AM",
+   "last_ok": "2026-12-22T10:55:02",
+   "last_ok_text": "Dec 22 10:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1865,8 +1875,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:50:02",
-   "last_ok_text": "Dec 22 10:50 AM",
+   "last_ok": "2026-12-22T10:55:02",
+   "last_ok_text": "Dec 22 10:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2729,8 +2739,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:50:02",
-   "last_ok_text": "Dec 22 10:50 AM",
+   "last_ok": "2026-12-22T10:55:02",
+   "last_ok_text": "Dec 22 10:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9963,6 +9973,27 @@
      },
      "3328": {
       "closed": "10:30 AM"
+     },
+     "3322": {
+      "closed": "10:55 AM"
+     },
+     "3323": {
+      "closed": "10:55 AM"
+     },
+     "3325": {
+      "closed": "10:55 AM"
+     },
+     "3344": {
+      "closed": "10:55 AM"
+     },
+     "3326": {
+      "closed": "10:55 AM"
+     },
+     "3327": {
+      "closed": "10:55 AM"
+     },
+     "3336": {
+      "closed": "10:55 AM"
      }
     }
    },
@@ -10390,7 +10421,7 @@
      }
     }
    },
-   "checks": 29
+   "checks": 30
   }
  },
  "last_summary": "2026-12-21",
