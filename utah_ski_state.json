@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:35:00",
-   "last_ok_text": "Dec 22 10:35 AM",
+   "last_ok": "2026-12-22T10:40:01",
+   "last_ok_text": "Dec 22 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -672,8 +672,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:35:01",
-   "last_ok_text": "Dec 22 10:35 AM",
+   "last_ok": "2026-12-22T10:40:02",
+   "last_ok_text": "Dec 22 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1865,8 +1865,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:35:02",
-   "last_ok_text": "Dec 22 10:35 AM",
+   "last_ok": "2026-12-22T10:40:02",
+   "last_ok_text": "Dec 22 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2375,8 +2375,8 @@
      },
      "run-31": {
       "name": "High Main Street",
-      "status": "closed",
-      "since": "2026-12-21T08:30:04",
+      "status": "open",
+      "since": "2026-12-22T10:40:02",
       "seen": "2026-12-22"
      },
      "run-32": {
@@ -2729,8 +2729,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T10:35:02",
-   "last_ok_text": "Dec 22 10:35 AM",
+   "last_ok": "2026-12-22T10:40:02",
+   "last_ok_text": "Dec 22 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10355,6 +10355,9 @@
      },
      "run-118": {
       "opened": "9:20 AM"
+     },
+     "run-31": {
+      "opened": "10:40 AM"
      }
     }
    },
@@ -10387,7 +10390,7 @@
      }
     }
    },
-   "checks": 26
+   "checks": 27
   }
  },
  "last_summary": "2026-12-21",
