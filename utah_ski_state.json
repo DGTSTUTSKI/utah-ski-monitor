@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T08:50:01",
-   "last_ok_text": "Dec 22 8:50 AM",
+   "last_ok": "2026-12-22T08:55:01",
+   "last_ok_text": "Dec 22 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -678,8 +678,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T08:50:02",
-   "last_ok_text": "Dec 22 8:50 AM",
+   "last_ok": "2026-12-22T08:55:02",
+   "last_ok_text": "Dec 22 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1625,20 +1625,20 @@
      },
      "8447b329-7908-4a1b-9bbf-aa2bea80f004": {
       "name": "Path to Paradise",
-      "status": "closed",
-      "since": "2026-12-21T14:55:01",
+      "status": "open",
+      "since": "2026-12-22T08:55:02",
       "seen": "2026-12-22"
      },
      "6ef62523-1020-439e-85b7-4c8e40f1555e": {
       "name": "Junior's Powder Paradise",
-      "status": "closed",
-      "since": "2026-12-21T14:55:01",
+      "status": "open",
+      "since": "2026-12-22T08:55:02",
       "seen": "2026-12-22"
      },
      "d57502b0-7388-4a5d-99a0-793ad23e40b0": {
       "name": "Nash Flora Lode",
-      "status": "closed",
-      "since": "2026-12-21T15:00:02",
+      "status": "open",
+      "since": "2026-12-22T08:55:02",
       "seen": "2026-12-22"
      },
      "c1e40d1d-edca-47cd-87f1-5877e01d5abc": {
@@ -1775,8 +1775,8 @@
      },
      "98c881c2-a556-4e08-85ec-bcab5b156362": {
       "name": "Silver Dipper",
-      "status": "closed",
-      "since": "2026-12-21T15:00:02",
+      "status": "open",
+      "since": "2026-12-22T08:55:02",
       "seen": "2026-12-22"
      },
      "7b7521a9-f902-4cfe-ac67-bec950deb405": {
@@ -1835,8 +1835,8 @@
      },
      "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
       "name": "Upper White Diamonds",
-      "status": "closed",
-      "since": "2026-12-21T14:55:01",
+      "status": "open",
+      "since": "2026-12-22T08:55:02",
       "seen": "2026-12-22"
      },
      "1ec97bd8-183f-46bd-90f8-8d5f52339d98": {
@@ -1871,8 +1871,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T08:50:02",
-   "last_ok_text": "Dec 22 8:50 AM",
+   "last_ok": "2026-12-22T08:55:02",
+   "last_ok_text": "Dec 22 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2739,8 +2739,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-22T08:50:03",
-   "last_ok_text": "Dec 22 8:50 AM",
+   "last_ok": "2026-12-22T08:55:02",
+   "last_ok_text": "Dec 22 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -9985,6 +9985,23 @@
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "closed": "8:30 AM"
      }
+    },
+    "trails": {
+     "8447b329-7908-4a1b-9bbf-aa2bea80f004": {
+      "opened": "8:55 AM"
+     },
+     "6ef62523-1020-439e-85b7-4c8e40f1555e": {
+      "opened": "8:55 AM"
+     },
+     "d57502b0-7388-4a5d-99a0-793ad23e40b0": {
+      "opened": "8:55 AM"
+     },
+     "98c881c2-a556-4e08-85ec-bcab5b156362": {
+      "opened": "8:55 AM"
+     },
+     "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
+      "opened": "8:55 AM"
+     }
     }
    },
    "alta": {
@@ -10187,7 +10204,7 @@
      }
     }
    },
-   "checks": 5
+   "checks": 6
   }
  },
  "last_summary": "2026-12-21",
