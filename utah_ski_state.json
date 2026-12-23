@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:35:00",
-   "last_ok_text": "Dec 23 8:35 AM",
+   "last_ok": "2026-12-23T08:40:00",
+   "last_ok_text": "Dec 23 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -697,8 +697,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:35:01",
-   "last_ok_text": "Dec 23 8:35 AM",
+   "last_ok": "2026-12-23T08:40:02",
+   "last_ok_text": "Dec 23 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -808,8 +808,8 @@
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "name": "Mineral Basin",
-      "status": "open",
-      "since": "2026-12-16T11:56:16",
+      "status": "hold",
+      "since": "2026-12-23T08:40:02",
       "seen": "2026-12-23"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
@@ -826,8 +826,8 @@
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "name": "Snowbird/Alta Connection",
-      "status": "open",
-      "since": "2026-12-18T09:30:02",
+      "status": "hold",
+      "since": "2026-12-23T08:40:02",
       "seen": "2026-12-23"
      }
     },
@@ -1890,8 +1890,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:35:02",
-   "last_ok_text": "Dec 23 8:35 AM",
+   "last_ok": "2026-12-23T08:40:02",
+   "last_ok_text": "Dec 23 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2760,8 +2760,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:35:02",
-   "last_ok_text": "Dec 23 8:35 AM",
+   "last_ok": "2026-12-23T08:40:02",
+   "last_ok_text": "Dec 23 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10652,6 +10652,14 @@
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "closed": "8:30 AM"
      }
+    },
+    "gates": {
+     "d2272159-05b3-49ee-b076-c75d98324920": {
+      "closed": "8:40 AM"
+     },
+     "d1560c28-c08a-46d5-a980-8329c903601d": {
+      "closed": "8:40 AM"
+     }
     }
    },
    "alta": {
@@ -10855,7 +10863,7 @@
      }
     }
    },
-   "checks": 2
+   "checks": 3
   }
  },
  "last_summary": "2026-12-22",
