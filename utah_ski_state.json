@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T10:50:00",
-   "last_ok_text": "Dec 23 10:50 AM",
+   "last_ok": "2026-12-23T10:55:01",
+   "last_ok_text": "Dec 23 10:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -686,8 +686,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T10:50:02",
-   "last_ok_text": "Dec 23 10:50 AM",
+   "last_ok": "2026-12-23T10:55:02",
+   "last_ok_text": "Dec 23 10:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -705,8 +705,8 @@
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
       "name": "Peruvian Tunnel",
-      "status": "hold",
-      "since": "2026-12-23T09:00:01",
+      "status": "open",
+      "since": "2026-12-23T10:55:02",
       "seen": "2026-12-23"
      },
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
@@ -723,14 +723,14 @@
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "name": "Mineral Basin",
-      "status": "hold",
-      "since": "2026-12-23T09:00:01",
+      "status": "open",
+      "since": "2026-12-23T10:55:02",
       "seen": "2026-12-23"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
       "name": "Baldy",
-      "status": "hold",
-      "since": "2026-12-23T09:00:01",
+      "status": "open",
+      "since": "2026-12-23T10:55:02",
       "seen": "2026-12-23"
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
@@ -791,14 +791,14 @@
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
       "name": "High Baldy",
-      "status": "closed",
-      "since": "2026-12-23T08:50:02",
+      "status": "open",
+      "since": "2026-12-23T10:55:02",
       "seen": "2026-12-23"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "name": "Mineral Basin",
-      "status": "hold",
-      "since": "2026-12-23T08:40:02",
+      "status": "open",
+      "since": "2026-12-23T10:55:02",
       "seen": "2026-12-23"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
@@ -815,8 +815,8 @@
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "name": "Snowbird/Alta Connection",
-      "status": "hold",
-      "since": "2026-12-23T08:40:02",
+      "status": "open",
+      "since": "2026-12-23T10:55:02",
       "seen": "2026-12-23"
      }
     },
@@ -1879,8 +1879,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T10:50:02",
-   "last_ok_text": "Dec 23 10:50 AM",
+   "last_ok": "2026-12-23T10:55:02",
+   "last_ok_text": "Dec 23 10:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1918,8 +1918,8 @@
     "gates": {
      "gate-1": {
       "name": "Sugarloaf Pass",
-      "status": "closed",
-      "since": "2026-12-22T16:10:02",
+      "status": "open",
+      "since": "2026-12-23T10:55:02",
       "seen": "2026-12-23"
      },
      "gate-2": {
@@ -2744,8 +2744,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T10:50:02",
-   "last_ok_text": "Dec 23 10:50 AM",
+   "last_ok": "2026-12-23T10:55:02",
+   "last_ok_text": "Dec 23 10:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10643,12 +10643,18 @@
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
       "opened": "9:00 AM"
      },
-     "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {},
+     "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
+      "opened": "10:55 AM"
+     },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "opened": "9:00 AM"
      },
-     "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {},
-     "5118b2ec-f453-41ac-9217-35971a314258": {},
+     "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
+      "opened": "10:55 AM"
+     },
+     "5118b2ec-f453-41ac-9217-35971a314258": {
+      "opened": "10:55 AM"
+     },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
       "opened": "9:00 AM"
      },
@@ -10670,13 +10676,13 @@
     },
     "gates": {
      "d2272159-05b3-49ee-b076-c75d98324920": {
-      "closed": "8:40 AM"
+      "opened": "10:55 AM"
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
-      "closed": "8:40 AM"
+      "opened": "10:55 AM"
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
-      "closed": "8:50 AM"
+      "opened": "10:55 AM"
      }
     },
     "trails": {
@@ -10782,6 +10788,9 @@
      },
      "gate-4": {
       "opened": "9:20 AM"
+     },
+     "gate-1": {
+      "opened": "10:55 AM"
      }
     },
     "trails": {
@@ -11106,7 +11115,7 @@
      }
     }
    },
-   "checks": 29
+   "checks": 30
   }
  },
  "last_summary": "2026-12-22",
