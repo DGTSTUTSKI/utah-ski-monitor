@@ -5,28 +5,31 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T16:00:01",
-   "last_ok_text": "Dec 23 4:00 PM",
+   "last_ok": "2026-12-23T16:05:01",
+   "last_ok_text": "Dec 23 4:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "535": {
       "name": "Link",
-      "status": "open",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23"
+      "status": "expected",
+      "since": "2026-12-23T16:05:01",
+      "seen": "2026-12-23",
+      "label": "Scheduled"
      },
      "536": {
       "name": "Moonbeam Express",
-      "status": "open",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23"
+      "status": "expected",
+      "since": "2026-12-23T16:05:01",
+      "seen": "2026-12-23",
+      "label": "Scheduled"
      },
      "856": {
       "name": "Magic Carpet",
-      "status": "open",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23"
+      "status": "expected",
+      "since": "2026-12-23T16:05:01",
+      "seen": "2026-12-23",
+      "label": "Scheduled"
      },
      "1003": {
       "name": "Soli Parks Tow",
@@ -36,27 +39,31 @@
      },
      "538": {
       "name": "Eagle Express",
-      "status": "open",
-      "since": "2026-12-23T09:05:00",
-      "seen": "2026-12-23"
+      "status": "expected",
+      "since": "2026-12-23T16:05:01",
+      "seen": "2026-12-23",
+      "label": "Scheduled"
      },
      "539": {
       "name": "Powderhorn II",
-      "status": "open",
-      "since": "2026-12-23T09:05:00",
-      "seen": "2026-12-23"
+      "status": "expected",
+      "since": "2026-12-23T16:05:01",
+      "seen": "2026-12-23",
+      "label": "Scheduled"
      },
      "537": {
       "name": "Apex Express",
-      "status": "open",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23"
+      "status": "expected",
+      "since": "2026-12-23T16:05:01",
+      "seen": "2026-12-23",
+      "label": "Scheduled"
      },
      "540": {
       "name": "Sunrise",
-      "status": "open",
-      "since": "2026-12-23T09:05:00",
-      "seen": "2026-12-23"
+      "status": "expected",
+      "since": "2026-12-23T16:05:01",
+      "seen": "2026-12-23",
+      "label": "Scheduled"
      },
      "541": {
       "name": "Summit Express",
@@ -78,7 +85,8 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-23"
+      "seen": "2026-12-23",
+      "label": "Scheduled"
      },
      "237": {
       "name": "Evergreen Peak",
@@ -113,7 +121,8 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-23"
+      "seen": "2026-12-23",
+      "label": "Scheduled"
      },
      "238": {
       "name": "Solitude Canyon",
@@ -673,8 +682,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T16:00:01",
-   "last_ok_text": "Dec 23 4:00 PM",
+   "last_ok": "2026-12-23T16:05:01",
+   "last_ok_text": "Dec 23 4:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1866,8 +1875,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T16:00:02",
-   "last_ok_text": "Dec 23 4:00 PM",
+   "last_ok": "2026-12-23T16:05:02",
+   "last_ok_text": "Dec 23 4:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2730,15 +2739,17 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T16:00:02",
-   "last_ok_text": "Dec 23 4:00 PM",
-   "odd_statuses": [],
+   "last_ok": "2026-12-23T16:05:02",
+   "last_ok_text": "Dec 23 4:05 PM",
+   "odd_statuses": [
+    "(blank)"
+   ],
    "items": {
     "lifts": {
      "n:caterpillar": {
       "name": "Caterpillar",
-      "status": "open",
-      "since": "2026-12-23T09:05:02",
+      "status": "closed",
+      "since": "2026-12-23T16:05:02",
       "seen": "2026-12-23"
      },
      "n:crest 6": {
@@ -2755,8 +2766,8 @@
      },
      "n:great western express": {
       "name": "Great Western Express",
-      "status": "open",
-      "since": "2026-12-23T09:05:02",
+      "status": "closed",
+      "since": "2026-12-23T16:05:02",
       "seen": "2026-12-23"
      },
      "n:majestic": {
@@ -2767,14 +2778,14 @@
      },
      "n:milly express": {
       "name": "Milly Express",
-      "status": "open",
-      "since": "2026-12-23T09:05:02",
+      "status": "unknown",
+      "since": "2026-12-23T16:05:02",
       "seen": "2026-12-23"
      },
      "n:porcupine": {
       "name": "Porcupine",
-      "status": "open",
-      "since": "2026-12-23T09:05:02",
+      "status": "closed",
+      "since": "2026-12-23T16:05:02",
       "seen": "2026-12-23"
      },
      "n:snake creek": {
@@ -10529,25 +10540,32 @@
    "solitude": {
     "lifts": {
      "535": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "4:05 PM"
      },
      "536": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "4:05 PM"
      },
      "856": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "4:05 PM"
      },
      "537": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "4:05 PM"
      },
      "538": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "4:05 PM"
      },
      "539": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "4:05 PM"
      },
      "540": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "4:05 PM"
      },
      "541": {
       "opened": "1:10 PM",
@@ -11162,7 +11180,8 @@
    "brighton": {
     "lifts": {
      "n:caterpillar": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "4:05 PM"
      },
      "n:crest 6": {
       "opened": "9:05 AM"
@@ -11171,23 +11190,26 @@
       "opened": "9:05 AM"
      },
      "n:great western express": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "4:05 PM"
      },
      "n:majestic": {
       "opened": "9:05 AM"
      },
      "n:milly express": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "4:05 PM"
      },
      "n:porcupine": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "4:05 PM"
      },
      "n:snake creek": {
       "opened": "9:05 AM"
      }
     }
    },
-   "checks": 92
+   "checks": 93
   }
  },
  "last_summary": "2026-12-22",
