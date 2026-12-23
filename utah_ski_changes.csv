@@ -4158,3 +4158,98 @@
 2026-12-22 16:10:02,Alta,trails,Wildcat Bowl,open,closed,
 2026-12-22 16:10:02,Alta,trails,Westward Ho,open,closed,
 2026-12-22 16:10:02,Alta,trails,Blackjack/Snowbird Return,open,closed,
+2026-12-23 08:30:02,Solitude,lifts,Link,expected,open,
+2026-12-23 08:30:02,Solitude,lifts,Moonbeam Express,expected,open,
+2026-12-23 08:30:02,Solitude,lifts,Magic Carpet,expected,open,
+2026-12-23 08:30:02,Solitude,lifts,Apex Express,expected,open,
+2026-12-23 08:30:02,Solitude,gates,Solitude Canyon,open,expected,Scheduled
+2026-12-23 08:30:02,Solitude,trails,Concord,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Diamond Lane,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Paradise,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Paradise Lost,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Rhapsody,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Vertigo,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Back Door,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Broadway,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Corner Chute,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Dynamite,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Front Door,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Headwall Forest,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Liberty,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Mine,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Scree Slope,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Shaft,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Summit Access East,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Summit Access West,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:02,Solitude,trails,Zip-A-Dee,open,expected,Pending Avalanche Mitigation
+2026-12-23 08:30:03,Snowbird,lifts,Chickadee,open,expected,
+2026-12-23 08:30:03,Snowbird,lifts,Wilbere,open,expected,
+2026-12-23 08:30:03,Alta,lifts,Sunnyside,open,closed,
+2026-12-23 08:30:03,Alta,lifts,Collins,open,closed,
+2026-12-23 08:30:03,Alta,gates,High Traverse,open,expected,scheduled
+2026-12-23 08:30:03,Alta,gates,Main Street,closed,expected,scheduled
+2026-12-23 08:30:03,Alta,gates,EBT/East Baldy Traverse,closed,expected,scheduled
+2026-12-23 08:30:03,Alta,gates,Rock N' Roll,closed,expected,scheduled
+2026-12-23 08:30:03,Alta,gates,Catherine's Area,closed,expected,scheduled
+2026-12-23 08:30:03,Alta,gates,Supreme Bowl,closed,expected,scheduled
+2026-12-23 08:30:03,Alta,trails,Patsey Marley,open,closed,
+2026-12-23 08:30:03,Alta,trails,Crooked Mile,open,closed,
+2026-12-23 08:30:03,Alta,trails,Sugar Way,open,closed,
+2026-12-23 08:30:03,Alta,trails,Dipsy Doodle,open,closed,
+2026-12-23 08:30:03,Alta,trails,Sunnyside,open,closed,
+2026-12-23 08:30:03,Alta,trails,Blue Bell,open,closed,
+2026-12-23 08:30:03,Alta,trails,Home Run,open,closed,
+2026-12-23 08:30:03,Alta,trails,Race Hill,open,closed,
+2026-12-23 08:30:03,Alta,trails,Vail Ridge,open,closed,
+2026-12-23 08:30:03,Alta,trails,Over the River,open,closed,
+2026-12-23 08:30:03,Alta,trails,Rustler Four,open,closed,
+2026-12-23 08:30:03,Alta,trails,Devil's Way,open,closed,
+2026-12-23 08:30:03,Alta,trails,Collin's Face,open,closed,
+2026-12-23 08:30:03,Alta,trails,Race Course,open,closed,
+2026-12-23 08:30:03,Alta,trails,Mambo,open,closed,
+2026-12-23 08:30:03,Alta,trails,High Main Street,open,closed,
+2026-12-23 08:30:03,Alta,trails,Spring Valley,open,closed,
+2026-12-23 08:30:03,Alta,trails,Strawberry,open,closed,
+2026-12-23 08:30:03,Alta,trails,Sunspot,open,closed,
+2026-12-23 08:30:03,Alta,trails,Race Course Saddle,open,closed,
+2026-12-23 08:30:03,Alta,trails,Saddle Traverse,open,closed,
+2026-12-23 08:30:03,Alta,trails,Corkscrew,open,closed,
+2026-12-23 08:30:03,Alta,trails,Nina's,open,closed,
+2026-12-23 08:30:03,Alta,trails,Lower Rustler,open,closed,
+2026-12-23 08:30:03,Alta,trails,Meadow,open,closed,
+2026-12-23 08:30:03,Alta,trails,Lower Sunspot,open,closed,
+2026-12-23 08:30:03,Alta,trails,Gunsight,open,closed,
+2026-12-23 08:30:03,Alta,trails,High Greeley,open,closed,
+2026-12-23 08:30:03,Alta,trails,Greeley Bowl,open,closed,
+2026-12-23 08:30:03,Alta,trails,Greeley Hill,open,closed,
+2026-12-23 08:30:03,Alta,trails,High Traverse,open,closed,
+2026-12-23 08:30:03,Alta,trails,High Race Course,open,closed,
+2026-12-23 08:30:03,Alta,trails,High Sunspot,open,closed,
+2026-12-23 08:30:03,Alta,trails,Spruces,open,closed,
+2026-12-23 08:30:03,Alta,trails,Columbine,open,closed,
+2026-12-23 08:30:03,Alta,trails,Watson Line,open,closed,
+2026-12-23 08:30:03,Alta,trails,Annie's,open,closed,
+2026-12-23 08:30:03,Alta,trails,Jake's,open,closed,
+2026-12-23 08:30:03,Alta,trails,No Name,open,closed,
+2026-12-23 08:30:03,Alta,trails,Santa Claus,open,closed,
+2026-12-23 08:30:03,Alta,trails,Jitterbug,open,closed,
+2026-12-23 08:30:03,Alta,trails,Christmas Tree,open,closed,
+2026-12-23 08:30:03,Alta,trails,Stone Crusher,open,closed,
+2026-12-23 08:30:03,Alta,trails,Lone Pine,open,closed,
+2026-12-23 08:30:03,Alta,trails,Alf's High Rustler,open,closed,
+2026-12-23 08:30:03,Alta,trails,Regal Chute,open,closed,
+2026-12-23 08:30:03,Alta,trails,Hourglass Chute,open,closed,
+2026-12-23 08:30:03,Alta,trails,Eagle's Nest,open,closed,
+2026-12-23 08:30:03,Alta,trails,North Rustler,open,closed,
+2026-12-23 08:30:03,Alta,trails,High Nowhere,open,closed,
+2026-12-23 08:30:03,Alta,trails,180 Bend,open,closed,
+2026-12-23 08:30:03,Alta,trails,West Rustler,open,closed,
+2026-12-23 08:30:03,Alta,trails,Fred's Slot,open,closed,
+2026-12-23 08:30:03,Brighton,lifts,Caterpillar,closed,expected,Scheduled
+2026-12-23 08:30:03,Brighton,lifts,Crest 6,open,expected,Scheduled
+2026-12-23 08:30:03,Brighton,lifts,Explorer,open,expected,Scheduled
+2026-12-23 08:30:03,Brighton,lifts,Great Western Express,closed,expected,Scheduled
+2026-12-23 08:30:03,Brighton,lifts,Majestic,open,expected,Scheduled
+2026-12-23 08:30:03,Brighton,lifts,Milly Express,unknown,expected,Scheduled
+2026-12-23 08:30:03,Brighton,lifts,Porcupine,closed,expected,Scheduled
+2026-12-23 08:30:03,Brighton,lifts,Snake Creek,open,expected,Scheduled
