@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T09:55:01",
-   "last_ok_text": "Dec 23 9:55 AM",
+   "last_ok": "2026-12-23T10:00:00",
+   "last_ok_text": "Dec 23 10:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -686,8 +686,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T09:55:02",
-   "last_ok_text": "Dec 23 9:55 AM",
+   "last_ok": "2026-12-23T10:00:01",
+   "last_ok_text": "Dec 23 10:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1879,8 +1879,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T09:55:02",
-   "last_ok_text": "Dec 23 9:55 AM",
+   "last_ok": "2026-12-23T10:00:02",
+   "last_ok_text": "Dec 23 10:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2746,8 +2746,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T09:55:02",
-   "last_ok_text": "Dec 23 9:55 AM",
+   "last_ok": "2026-12-23T10:00:02",
+   "last_ok_text": "Dec 23 10:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2777,10 +2777,9 @@
      },
      "n:majestic": {
       "name": "Majestic",
-      "status": "hold",
-      "since": "2026-12-23T09:50:02",
-      "seen": "2026-12-23",
-      "label": "Delayed"
+      "status": "open",
+      "since": "2026-12-23T10:00:02",
+      "seen": "2026-12-23"
      },
      "n:milly express": {
       "name": "Milly Express",
@@ -11056,8 +11055,7 @@
       "opened": "9:05 AM"
      },
      "n:majestic": {
-      "opened": "9:05 AM",
-      "closed": "9:50 AM"
+      "opened": "9:05 AM"
      },
      "n:milly express": {
       "opened": "9:05 AM"
@@ -11070,7 +11068,7 @@
      }
     }
    },
-   "checks": 18
+   "checks": 19
   }
  },
  "last_summary": "2026-12-22",
