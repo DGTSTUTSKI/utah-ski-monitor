@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:50:00",
-   "last_ok_text": "Dec 23 8:50 AM",
+   "last_ok": "2026-12-23T08:55:01",
+   "last_ok_text": "Dec 23 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -46,7 +46,7 @@
       "status": "expected",
       "since": "2026-12-22T16:05:01",
       "seen": "2026-12-23",
-      "label": "Pending Avalanche Mitigation"
+      "label": "Scheduled"
      },
      "537": {
       "name": "Apex Express",
@@ -198,17 +198,15 @@
      },
      "3304": {
       "name": "Concord",
-      "status": "expected",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-23T08:55:01",
+      "seen": "2026-12-23"
      },
      "3305": {
       "name": "Diamond Lane",
-      "status": "expected",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-23T08:55:01",
+      "seen": "2026-12-23"
      },
      "3302": {
       "name": "Eagle Ridge",
@@ -284,17 +282,15 @@
      },
      "3307": {
       "name": "Paradise",
-      "status": "expected",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-23T08:55:01",
+      "seen": "2026-12-23"
      },
      "3308": {
       "name": "Paradise Lost",
-      "status": "expected",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-23T08:55:01",
+      "seen": "2026-12-23"
      },
      "3288": {
       "name": "Post Card",
@@ -304,10 +300,9 @@
      },
      "3296": {
       "name": "Rhapsody",
-      "status": "expected",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-23T08:55:01",
+      "seen": "2026-12-23"
      },
      "4347": {
       "name": "Rumble Lower",
@@ -377,10 +372,9 @@
      },
      "3309": {
       "name": "Vertigo",
-      "status": "expected",
-      "since": "2026-12-23T08:30:02",
-      "seen": "2026-12-23",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-23T08:55:01",
+      "seen": "2026-12-23"
      },
      "3283": {
       "name": "Wall Street",
@@ -697,8 +691,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:50:02",
-   "last_ok_text": "Dec 23 8:50 AM",
+   "last_ok": "2026-12-23T08:55:02",
+   "last_ok_text": "Dec 23 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1890,8 +1884,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:50:02",
-   "last_ok_text": "Dec 23 8:50 AM",
+   "last_ok": "2026-12-23T08:55:02",
+   "last_ok_text": "Dec 23 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2760,8 +2754,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:50:02",
-   "last_ok_text": "Dec 23 8:50 AM",
+   "last_ok": "2026-12-23T08:55:02",
+   "last_ok_text": "Dec 23 8:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10586,22 +10580,22 @@
     },
     "trails": {
      "3304": {
-      "closed": "8:30 AM"
+      "opened": "8:55 AM"
      },
      "3305": {
-      "closed": "8:30 AM"
+      "opened": "8:55 AM"
      },
      "3307": {
-      "closed": "8:30 AM"
+      "opened": "8:55 AM"
      },
      "3308": {
-      "closed": "8:30 AM"
+      "opened": "8:55 AM"
      },
      "3296": {
-      "closed": "8:30 AM"
+      "opened": "8:55 AM"
      },
      "3309": {
-      "closed": "8:30 AM"
+      "opened": "8:55 AM"
      },
      "3322": {
       "closed": "8:30 AM"
@@ -10866,7 +10860,7 @@
      }
     }
    },
-   "checks": 5
+   "checks": 6
   }
  },
  "last_summary": "2026-12-22",
