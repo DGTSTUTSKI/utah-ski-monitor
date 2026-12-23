@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T14:05:01",
-   "last_ok_text": "Dec 23 2:05 PM",
+   "last_ok": "2026-12-23T14:10:01",
+   "last_ok_text": "Dec 23 2:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T14:05:01",
-   "last_ok_text": "Dec 23 2:05 PM",
+   "last_ok": "2026-12-23T14:10:02",
+   "last_ok_text": "Dec 23 2:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1618,14 +1618,14 @@
      },
      "8447b329-7908-4a1b-9bbf-aa2bea80f004": {
       "name": "Path to Paradise",
-      "status": "closed",
-      "since": "2026-12-22T14:35:02",
+      "status": "open",
+      "since": "2026-12-23T14:10:02",
       "seen": "2026-12-23"
      },
      "6ef62523-1020-439e-85b7-4c8e40f1555e": {
       "name": "Junior's Powder Paradise",
-      "status": "closed",
-      "since": "2026-12-23T09:05:02",
+      "status": "open",
+      "since": "2026-12-23T14:10:02",
       "seen": "2026-12-23"
      },
      "d57502b0-7388-4a5d-99a0-793ad23e40b0": {
@@ -1768,8 +1768,8 @@
      },
      "98c881c2-a556-4e08-85ec-bcab5b156362": {
       "name": "Silver Dipper",
-      "status": "closed",
-      "since": "2026-12-23T09:05:02",
+      "status": "open",
+      "since": "2026-12-23T14:10:02",
       "seen": "2026-12-23"
      },
      "7b7521a9-f902-4cfe-ac67-bec950deb405": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T14:05:02",
-   "last_ok_text": "Dec 23 2:05 PM",
+   "last_ok": "2026-12-23T14:10:02",
+   "last_ok_text": "Dec 23 2:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2728,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T14:05:02",
-   "last_ok_text": "Dec 23 2:05 PM",
+   "last_ok": "2026-12-23T14:10:02",
+   "last_ok_text": "Dec 23 2:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10689,7 +10689,7 @@
       "opened": "11:00 AM"
      },
      "6ef62523-1020-439e-85b7-4c8e40f1555e": {
-      "closed": "9:05 AM"
+      "opened": "2:10 PM"
      },
      "d57502b0-7388-4a5d-99a0-793ad23e40b0": {
       "opened": "11:00 AM"
@@ -10731,7 +10731,7 @@
       "opened": "11:00 AM"
      },
      "98c881c2-a556-4e08-85ec-bcab5b156362": {
-      "closed": "9:05 AM"
+      "opened": "2:10 PM"
      },
      "fd128400-724a-49e9-a856-0554feafc862": {
       "closed": "9:05 AM"
@@ -10774,6 +10774,9 @@
      },
      "fad40676-1f5a-479e-851f-8bdad37f929a": {
       "opened": "1:20 PM"
+     },
+     "8447b329-7908-4a1b-9bbf-aa2bea80f004": {
+      "opened": "2:10 PM"
      }
     }
    },
@@ -11152,7 +11155,7 @@
      }
     }
    },
-   "checks": 69
+   "checks": 70
   }
  },
  "last_summary": "2026-12-22",
