@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T16:05:01",
-   "last_ok_text": "Dec 23 4:05 PM",
+   "last_ok": "2026-12-23T16:10:00",
+   "last_ok_text": "Dec 23 4:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -682,8 +682,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T16:05:01",
-   "last_ok_text": "Dec 23 4:05 PM",
+   "last_ok": "2026-12-23T16:10:01",
+   "last_ok_text": "Dec 23 4:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1053,8 +1053,8 @@
      },
      "416f9491-5691-4a90-96a5-7c1617400d45": {
       "name": "Low Saddle",
-      "status": "open",
-      "since": "2026-12-22T12:10:02",
+      "status": "closed",
+      "since": "2026-12-23T16:10:01",
       "seen": "2026-12-23"
      },
      "2e347471-3caf-43b9-9e52-e7a4b7dc6e1f": {
@@ -1149,8 +1149,8 @@
      },
      "caf1c104-65e3-4342-8b78-7017d2797222": {
       "name": "Thunder Bowl",
-      "status": "open",
-      "since": "2026-12-22T12:10:02",
+      "status": "closed",
+      "since": "2026-12-23T16:10:01",
       "seen": "2026-12-23"
      },
      "70f7d221-42e7-495f-8111-6196248db4c5": {
@@ -1875,8 +1875,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T16:05:02",
-   "last_ok_text": "Dec 23 4:05 PM",
+   "last_ok": "2026-12-23T16:10:01",
+   "last_ok_text": "Dec 23 4:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2739,8 +2739,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T16:05:02",
-   "last_ok_text": "Dec 23 4:05 PM",
+   "last_ok": "2026-12-23T16:10:02",
+   "last_ok_text": "Dec 23 4:10 PM",
    "odd_statuses": [
     "(blank)"
    ],
@@ -10801,6 +10801,12 @@
      },
      "8447b329-7908-4a1b-9bbf-aa2bea80f004": {
       "opened": "2:10 PM"
+     },
+     "416f9491-5691-4a90-96a5-7c1617400d45": {
+      "closed": "4:10 PM"
+     },
+     "caf1c104-65e3-4342-8b78-7017d2797222": {
+      "closed": "4:10 PM"
      }
     }
    },
@@ -11209,7 +11215,7 @@
      }
     }
    },
-   "checks": 93
+   "checks": 94
   }
  },
  "last_summary": "2026-12-22",
