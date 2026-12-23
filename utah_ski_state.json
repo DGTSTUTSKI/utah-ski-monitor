@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T11:10:01",
-   "last_ok_text": "Dec 23 11:10 AM",
+   "last_ok": "2026-12-23T11:15:01",
+   "last_ok_text": "Dec 23 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -686,8 +686,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T11:10:02",
-   "last_ok_text": "Dec 23 11:10 AM",
+   "last_ok": "2026-12-23T11:15:02",
+   "last_ok_text": "Dec 23 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1879,8 +1879,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T11:10:02",
-   "last_ok_text": "Dec 23 11:10 AM",
+   "last_ok": "2026-12-23T11:15:02",
+   "last_ok_text": "Dec 23 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1924,14 +1924,14 @@
      },
      "gate-2": {
       "name": "Keyhole",
-      "status": "closed",
-      "since": "2026-12-22T16:10:02",
+      "status": "open",
+      "since": "2026-12-23T11:15:02",
       "seen": "2026-12-23"
      },
      "gate-3": {
       "name": "White Cliffs",
-      "status": "closed",
-      "since": "2026-12-20T15:35:02",
+      "status": "open",
+      "since": "2026-12-23T11:15:02",
       "seen": "2026-12-23"
      },
      "gate-4": {
@@ -1949,11 +1949,10 @@
      },
      "area-14": {
       "name": "Main Street",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-23T08:30:03",
-      "seen": "2026-12-23",
-      "label": "scheduled"
+      "since": "2026-12-23T11:15:02",
+      "seen": "2026-12-23"
      },
      "area-2": {
       "name": "Ballroom",
@@ -2390,14 +2389,14 @@
      },
      "run-31": {
       "name": "High Main Street",
-      "status": "closed",
-      "since": "2026-12-23T08:30:03",
+      "status": "open",
+      "since": "2026-12-23T11:15:02",
       "seen": "2026-12-23"
      },
      "run-32": {
       "name": "Main Street",
-      "status": "closed",
-      "since": "2026-12-21T08:30:04",
+      "status": "open",
+      "since": "2026-12-23T11:15:02",
       "seen": "2026-12-23"
      },
      "run-33": {
@@ -2744,8 +2743,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T11:10:02",
-   "last_ok_text": "Dec 23 11:10 AM",
+   "last_ok": "2026-12-23T11:15:02",
+   "last_ok_text": "Dec 23 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10776,7 +10775,9 @@
      "area-13": {
       "opened": "9:20 AM"
      },
-     "area-14": {},
+     "area-14": {
+      "opened": "11:15 AM"
+     },
      "area-4": {
       "opened": "9:20 AM"
      },
@@ -10794,6 +10795,12 @@
      },
      "gate-1": {
       "opened": "10:55 AM"
+     },
+     "gate-2": {
+      "opened": "11:15 AM"
+     },
+     "gate-3": {
+      "opened": "11:15 AM"
      }
     },
     "trails": {
@@ -10843,7 +10850,7 @@
       "opened": "9:20 AM"
      },
      "run-31": {
-      "closed": "8:30 AM"
+      "opened": "11:15 AM"
      },
      "run-33": {
       "opened": "9:20 AM"
@@ -11087,6 +11094,9 @@
      },
      "run-64": {
       "opened": "10:25 AM"
+     },
+     "run-32": {
+      "opened": "11:15 AM"
      }
     }
    },
@@ -11118,7 +11128,7 @@
      }
     }
    },
-   "checks": 33
+   "checks": 34
   }
  },
  "last_summary": "2026-12-22",
