@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:45:01",
-   "last_ok_text": "Dec 23 8:45 AM",
+   "last_ok": "2026-12-23T08:50:00",
+   "last_ok_text": "Dec 23 8:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -697,8 +697,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:45:02",
-   "last_ok_text": "Dec 23 8:45 AM",
+   "last_ok": "2026-12-23T08:50:02",
+   "last_ok_text": "Dec 23 8:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -802,8 +802,8 @@
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
       "name": "High Baldy",
-      "status": "open",
-      "since": "2026-12-16T11:56:16",
+      "status": "closed",
+      "since": "2026-12-23T08:50:02",
       "seen": "2026-12-23"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
@@ -1890,8 +1890,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:45:02",
-   "last_ok_text": "Dec 23 8:45 AM",
+   "last_ok": "2026-12-23T08:50:02",
+   "last_ok_text": "Dec 23 8:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2760,8 +2760,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-23T08:45:03",
-   "last_ok_text": "Dec 23 8:45 AM",
+   "last_ok": "2026-12-23T08:50:02",
+   "last_ok_text": "Dec 23 8:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -10659,6 +10659,9 @@
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "closed": "8:40 AM"
+     },
+     "d7e05482-c761-432c-8865-325194f4323e": {
+      "closed": "8:50 AM"
      }
     }
    },
@@ -10863,7 +10866,7 @@
      }
     }
    },
-   "checks": 4
+   "checks": 5
   }
  },
  "last_summary": "2026-12-22",
