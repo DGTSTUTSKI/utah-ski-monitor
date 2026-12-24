@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T12:30:00",
-   "last_ok_text": "Dec 24 12:30 PM",
+   "last_ok": "2026-12-24T12:35:01",
+   "last_ok_text": "Dec 24 12:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T12:30:01",
-   "last_ok_text": "Dec 24 12:30 PM",
+   "last_ok": "2026-12-24T12:35:02",
+   "last_ok_text": "Dec 24 12:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1042,32 +1042,32 @@
      },
      "416f9491-5691-4a90-96a5-7c1617400d45": {
       "name": "Low Saddle",
-      "status": "closed",
-      "since": "2026-12-23T16:10:01",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "2e347471-3caf-43b9-9e52-e7a4b7dc6e1f": {
       "name": "Exit Gully",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "d3a79930-4331-455f-bc9b-c9a6a382df05": {
       "name": "High Saddle",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "3467a53e-42e6-48e2-bfdd-8830095b5431": {
       "name": "Mushroom Land",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "6edec3af-7d6f-486a-bd09-a5c74a29398a": {
       "name": "White Rabbit",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "e280645c-be96-4865-8caa-748f4064317f": {
@@ -1102,8 +1102,8 @@
      },
      "e5bca704-3bd2-46d6-9ec1-db40fbfe5c12": {
       "name": "Upper Tiger Tail",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "fd53e3cd-b168-478a-bc82-f8e2dd95e768": {
@@ -1126,8 +1126,8 @@
      },
      "aebab861-677f-4680-b945-a9e9c57d8914": {
       "name": "Red Lens Line",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "6d0cf6bc-d453-44f0-9f65-f4c182d3743f": {
@@ -1138,8 +1138,8 @@
      },
      "caf1c104-65e3-4342-8b78-7017d2797222": {
       "name": "Thunder Bowl",
-      "status": "closed",
-      "since": "2026-12-23T16:10:01",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "70f7d221-42e7-495f-8111-6196248db4c5": {
@@ -1852,8 +1852,8 @@
      },
      "3242a94a-3bb8-4886-ac0f-5be08beb363e": {
       "name": "The Fin",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      }
     }
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T12:30:02",
-   "last_ok_text": "Dec 24 12:30 PM",
+   "last_ok": "2026-12-24T12:35:02",
+   "last_ok_text": "Dec 24 12:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1903,20 +1903,20 @@
     "gates": {
      "gate-1": {
       "name": "Sugarloaf Pass",
-      "status": "closed",
-      "since": "2026-12-23T15:35:02",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "gate-2": {
       "name": "Keyhole",
-      "status": "closed",
-      "since": "2026-12-23T15:35:02",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "gate-3": {
       "name": "White Cliffs",
-      "status": "closed",
-      "since": "2026-12-23T15:35:02",
+      "status": "open",
+      "since": "2026-12-24T12:35:02",
       "seen": "2026-12-24"
      },
      "gate-4": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T12:30:02",
-   "last_ok_text": "Dec 24 12:30 PM",
+   "last_ok": "2026-12-24T12:35:03",
+   "last_ok_text": "Dec 24 12:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11313,6 +11313,33 @@
      },
      "e77bde19-7be4-4568-a925-ae2424921bc6": {
       "opened": "10:00 AM"
+     },
+     "416f9491-5691-4a90-96a5-7c1617400d45": {
+      "opened": "12:35 PM"
+     },
+     "2e347471-3caf-43b9-9e52-e7a4b7dc6e1f": {
+      "opened": "12:35 PM"
+     },
+     "d3a79930-4331-455f-bc9b-c9a6a382df05": {
+      "opened": "12:35 PM"
+     },
+     "3467a53e-42e6-48e2-bfdd-8830095b5431": {
+      "opened": "12:35 PM"
+     },
+     "6edec3af-7d6f-486a-bd09-a5c74a29398a": {
+      "opened": "12:35 PM"
+     },
+     "e5bca704-3bd2-46d6-9ec1-db40fbfe5c12": {
+      "opened": "12:35 PM"
+     },
+     "aebab861-677f-4680-b945-a9e9c57d8914": {
+      "opened": "12:35 PM"
+     },
+     "caf1c104-65e3-4342-8b78-7017d2797222": {
+      "opened": "12:35 PM"
+     },
+     "3242a94a-3bb8-4886-ac0f-5be08beb363e": {
+      "opened": "12:35 PM"
      }
     }
    },
@@ -11364,6 +11391,15 @@
      },
      "area-12": {
       "opened": "9:55 AM"
+     },
+     "gate-1": {
+      "opened": "12:35 PM"
+     },
+     "gate-2": {
+      "opened": "12:35 PM"
+     },
+     "gate-3": {
+      "opened": "12:35 PM"
      }
     },
     "trails": {
@@ -11727,7 +11763,7 @@
      }
     }
    },
-   "checks": 49
+   "checks": 50
   }
  },
  "last_summary": "2026-12-23",
