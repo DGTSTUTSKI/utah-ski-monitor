@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T09:30:01",
-   "last_ok_text": "Dec 24 9:30 AM",
+   "last_ok": "2026-12-24T09:35:01",
+   "last_ok_text": "Dec 24 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T09:30:02",
-   "last_ok_text": "Dec 24 9:30 AM",
+   "last_ok": "2026-12-24T09:35:02",
+   "last_ok_text": "Dec 24 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,11 +1864,9 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T09:30:03",
-   "last_ok_text": "Dec 24 9:30 AM",
-   "odd_statuses": [
-    "route-in-progress"
-   ],
+   "last_ok": "2026-12-24T09:35:02",
+   "last_ok_text": "Dec 24 9:35 AM",
+   "odd_statuses": [],
    "items": {
     "lifts": {
      "lift-2": {
@@ -1952,11 +1950,10 @@
      },
      "area-3": {
       "name": "Backside",
-      "status": "unknown",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-24T09:20:02",
-      "seen": "2026-12-24",
-      "label": "route-in-progress"
+      "since": "2026-12-24T09:35:02",
+      "seen": "2026-12-24"
      },
      "area-4": {
       "name": "EBT/East Baldy Traverse",
@@ -2311,32 +2308,32 @@
      },
      "run-73": {
       "name": "Glory Gulch",
-      "status": "closed",
-      "since": "2026-12-20T11:30:02",
+      "status": "open",
+      "since": "2026-12-24T09:35:02",
       "seen": "2026-12-24"
      },
      "run-74": {
       "name": "Running Dog Nose",
-      "status": "closed",
-      "since": "2026-12-20T11:30:02",
+      "status": "open",
+      "since": "2026-12-24T09:35:02",
       "seen": "2026-12-24"
      },
      "run-75": {
       "name": "Glory Hole",
-      "status": "closed",
-      "since": "2026-12-20T11:30:02",
+      "status": "open",
+      "since": "2026-12-24T09:35:02",
       "seen": "2026-12-24"
      },
      "run-76": {
       "name": "Yellow Trail",
-      "status": "closed",
-      "since": "2026-12-20T11:30:02",
+      "status": "open",
+      "since": "2026-12-24T09:35:02",
       "seen": "2026-12-24"
      },
      "run-77": {
       "name": "East Greeley",
-      "status": "closed",
-      "since": "2026-12-20T11:30:02",
+      "status": "open",
+      "since": "2026-12-24T09:35:02",
       "seen": "2026-12-24"
      },
      "run-106": {
@@ -2461,8 +2458,8 @@
      },
      "run-78": {
       "name": "Eddie's High Nowhere",
-      "status": "closed",
-      "since": "2026-12-20T11:30:02",
+      "status": "open",
+      "since": "2026-12-24T09:35:02",
       "seen": "2026-12-24"
      },
      "run-79": {
@@ -2737,8 +2734,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T09:30:03",
-   "last_ok_text": "Dec 24 9:30 AM",
+   "last_ok": "2026-12-24T09:35:02",
+   "last_ok_text": "Dec 24 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11325,7 +11322,9 @@
      "area-14": {
       "closed": "8:30 AM"
      },
-     "area-3": {},
+     "area-3": {
+      "opened": "9:35 AM"
+     },
      "area-4": {
       "closed": "8:30 AM"
      },
@@ -11594,6 +11593,24 @@
      },
      "run-65": {
       "opened": "9:20 AM"
+     },
+     "run-73": {
+      "opened": "9:35 AM"
+     },
+     "run-74": {
+      "opened": "9:35 AM"
+     },
+     "run-75": {
+      "opened": "9:35 AM"
+     },
+     "run-76": {
+      "opened": "9:35 AM"
+     },
+     "run-77": {
+      "opened": "9:35 AM"
+     },
+     "run-78": {
+      "opened": "9:35 AM"
      }
     }
    },
@@ -11625,7 +11642,7 @@
      }
     }
    },
-   "checks": 13
+   "checks": 14
   }
  },
  "last_summary": "2026-12-23",
