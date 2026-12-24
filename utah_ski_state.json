@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T12:50:00",
-   "last_ok_text": "Dec 24 12:50 PM",
+   "last_ok": "2026-12-24T12:55:01",
+   "last_ok_text": "Dec 24 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T12:50:01",
-   "last_ok_text": "Dec 24 12:50 PM",
+   "last_ok": "2026-12-24T12:55:02",
+   "last_ok_text": "Dec 24 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T12:50:02",
-   "last_ok_text": "Dec 24 12:50 PM",
+   "last_ok": "2026-12-24T12:55:02",
+   "last_ok_text": "Dec 24 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2283,8 +2283,8 @@
      },
      "run-70": {
       "name": "Cabin Hill",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-24T12:55:02",
       "seen": "2026-12-24"
      },
      "run-71": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T12:50:02",
-   "last_ok_text": "Dec 24 12:50 PM",
+   "last_ok": "2026-12-24T12:55:02",
+   "last_ok_text": "Dec 24 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11732,6 +11732,9 @@
      },
      "run-112": {
       "opened": "11:50 AM"
+     },
+     "run-70": {
+      "opened": "12:55 PM"
      }
     }
    },
@@ -11763,7 +11766,7 @@
      }
     }
    },
-   "checks": 53
+   "checks": 54
   }
  },
  "last_summary": "2026-12-23",
