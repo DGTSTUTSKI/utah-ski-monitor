@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T09:50:01",
-   "last_ok_text": "Dec 24 9:50 AM",
+   "last_ok": "2026-12-24T09:55:00",
+   "last_ok_text": "Dec 24 9:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T09:50:02",
-   "last_ok_text": "Dec 24 9:50 AM",
+   "last_ok": "2026-12-24T09:55:01",
+   "last_ok_text": "Dec 24 9:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -826,8 +826,8 @@
      },
      "8c497b27-17d4-41bf-a168-65cb4662f86c": {
       "name": "Alimony Chutes",
-      "status": "closed",
-      "since": "2026-12-21T15:00:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:01",
       "seen": "2026-12-24"
      },
      "e77bde19-7be4-4568-a925-ae2424921bc6": {
@@ -1594,26 +1594,26 @@
      },
      "348edcf7-3c34-4ee3-aae0-cb2f65302b44": {
       "name": "Richie's Run",
-      "status": "closed",
-      "since": "2026-12-21T15:00:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:01",
       "seen": "2026-12-24"
      },
      "d719ea95-fd9b-4774-846f-be7bb1f59ccf": {
       "name": "The Endoras",
-      "status": "closed",
-      "since": "2026-12-21T15:00:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:01",
       "seen": "2026-12-24"
      },
      "d4955363-6b85-4833-814a-6fd0dd4a409f": {
       "name": "Bookmark Gully",
-      "status": "closed",
-      "since": "2026-12-21T14:55:01",
+      "status": "open",
+      "since": "2026-12-24T09:55:01",
       "seen": "2026-12-24"
      },
      "9e3441fe-ab5d-4a8f-8f9e-812549ddfda5": {
       "name": "Bookends Bowl",
-      "status": "closed",
-      "since": "2026-12-21T15:00:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:01",
       "seen": "2026-12-24"
      },
      "8447b329-7908-4a1b-9bbf-aa2bea80f004": {
@@ -1816,20 +1816,20 @@
      },
      "fd128400-724a-49e9-a856-0554feafc862": {
       "name": "Lower White Diamonds",
-      "status": "closed",
-      "since": "2026-12-23T09:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:01",
       "seen": "2026-12-24"
      },
      "e3692af5-985c-4b0c-9033-009648bba9e4": {
       "name": "Bookends Traverse",
-      "status": "closed",
-      "since": "2026-12-21T15:00:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:01",
       "seen": "2026-12-24"
      },
      "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
       "name": "Upper White Diamonds",
-      "status": "closed",
-      "since": "2026-12-23T09:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:01",
       "seen": "2026-12-24"
      },
      "1ec97bd8-183f-46bd-90f8-8d5f52339d98": {
@@ -1864,9 +1864,11 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T09:50:02",
-   "last_ok_text": "Dec 24 9:50 AM",
-   "odd_statuses": [],
+   "last_ok": "2026-12-24T09:55:02",
+   "last_ok_text": "Dec 24 9:55 AM",
+   "odd_statuses": [
+    "route-in-progress"
+   ],
    "items": {
     "lifts": {
      "lift-2": {
@@ -1942,11 +1944,11 @@
      },
      "area-2": {
       "name": "Ballroom",
-      "status": "expected",
+      "status": "unknown",
       "kind": "area",
-      "since": "2026-12-24T09:20:02",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24",
-      "label": "scheduled"
+      "label": "route-in-progress"
      },
      "area-3": {
       "name": "Backside",
@@ -1957,11 +1959,10 @@
      },
      "area-4": {
       "name": "EBT/East Baldy Traverse",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-24T08:30:09",
-      "seen": "2026-12-24",
-      "label": "scheduled"
+      "since": "2026-12-24T09:55:02",
+      "seen": "2026-12-24"
      },
      "area-5": {
       "name": "Devil's Castle",
@@ -1979,27 +1980,24 @@
      },
      "area-8": {
       "name": "Rock N' Roll",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-24T08:30:09",
-      "seen": "2026-12-24",
-      "label": "scheduled"
+      "since": "2026-12-24T09:55:02",
+      "seen": "2026-12-24"
      },
      "area-9": {
       "name": "Catherine's Area",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-24T08:30:09",
-      "seen": "2026-12-24",
-      "label": "scheduled"
+      "since": "2026-12-24T09:55:02",
+      "seen": "2026-12-24"
      },
      "area-10": {
       "name": "Supreme Bowl",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-24T08:30:09",
-      "seen": "2026-12-24",
-      "label": "scheduled"
+      "since": "2026-12-24T09:55:02",
+      "seen": "2026-12-24"
      },
      "area-11": {
       "name": "East Castle",
@@ -2010,11 +2008,10 @@
      },
      "area-12": {
       "name": "Summer Road",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-22T08:30:17",
-      "seen": "2026-12-24",
-      "label": "scheduled"
+      "since": "2026-12-24T09:55:02",
+      "seen": "2026-12-24"
      }
     },
     "trails": {
@@ -2080,8 +2077,8 @@
      },
      "run-52": {
       "name": "Summer Road",
-      "status": "closed",
-      "since": "2026-12-21T15:00:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-11": {
@@ -2116,8 +2113,8 @@
      },
      "run-16": {
       "name": "Rock N' Roll",
-      "status": "closed",
-      "since": "2026-12-24T08:30:09",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-17": {
@@ -2134,74 +2131,74 @@
      },
      "run-53": {
       "name": "Catherine's Outrun",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-54": {
       "name": "Last Chance",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-55": {
       "name": "Snowshoe Hill",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-56": {
       "name": "Sunset",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-57": {
       "name": "So Long",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-58": {
       "name": "Sidewinder",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-59": {
       "name": "Back Forty",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-60": {
       "name": "Spiney Chutes",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-61": {
       "name": "Piney Glade",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-62": {
       "name": "Supreme Challenge",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-63": {
       "name": "Hammer Head",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-64": {
       "name": "Aviary",
-      "status": "closed",
-      "since": "2026-12-23T15:05:02",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-65": {
@@ -2260,8 +2257,8 @@
      },
      "run-24": {
       "name": "East Baldy Traverse (EBT)",
-      "status": "closed",
-      "since": "2026-12-24T08:30:09",
+      "status": "open",
+      "since": "2026-12-24T09:55:02",
       "seen": "2026-12-24"
      },
      "run-25": {
@@ -2734,8 +2731,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-24T09:50:02",
-   "last_ok_text": "Dec 24 9:50 AM",
+   "last_ok": "2026-12-24T09:55:02",
+   "last_ok_text": "Dec 24 9:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11292,6 +11289,32 @@
      "89bdf53e-d028-4374-be08-197d78d47011": {
       "opened": "8:55 AM"
      }
+    },
+    "trails": {
+     "8c497b27-17d4-41bf-a168-65cb4662f86c": {
+      "opened": "9:55 AM"
+     },
+     "348edcf7-3c34-4ee3-aae0-cb2f65302b44": {
+      "opened": "9:55 AM"
+     },
+     "d719ea95-fd9b-4774-846f-be7bb1f59ccf": {
+      "opened": "9:55 AM"
+     },
+     "d4955363-6b85-4833-814a-6fd0dd4a409f": {
+      "opened": "9:55 AM"
+     },
+     "9e3441fe-ab5d-4a8f-8f9e-812549ddfda5": {
+      "opened": "9:55 AM"
+     },
+     "fd128400-724a-49e9-a856-0554feafc862": {
+      "opened": "9:55 AM"
+     },
+     "e3692af5-985c-4b0c-9033-009648bba9e4": {
+      "opened": "9:55 AM"
+     },
+     "1f507b8b-2bd0-49ca-9aa9-e52c0b576304": {
+      "opened": "9:55 AM"
+     }
     }
    },
    "alta": {
@@ -11326,14 +11349,21 @@
       "opened": "9:35 AM"
      },
      "area-4": {
-      "closed": "8:30 AM"
+      "opened": "9:55 AM"
      },
      "area-8": {
-      "closed": "8:30 AM"
+      "opened": "9:55 AM"
      },
-     "area-9": {},
-     "area-10": {},
-     "area-2": {}
+     "area-9": {
+      "opened": "9:55 AM"
+     },
+     "area-10": {
+      "opened": "9:55 AM"
+     },
+     "area-2": {},
+     "area-12": {
+      "opened": "9:55 AM"
+     }
     },
     "trails": {
      "run-1": {
@@ -11367,7 +11397,7 @@
       "opened": "9:20 AM"
      },
      "run-16": {
-      "closed": "8:30 AM"
+      "opened": "9:55 AM"
      },
      "run-19": {
       "opened": "9:20 AM"
@@ -11385,7 +11415,7 @@
       "opened": "9:20 AM"
      },
      "run-24": {
-      "closed": "8:30 AM"
+      "opened": "9:55 AM"
      },
      "run-25": {
       "opened": "9:20 AM"
@@ -11611,6 +11641,45 @@
      },
      "run-78": {
       "opened": "9:35 AM"
+     },
+     "run-52": {
+      "opened": "9:55 AM"
+     },
+     "run-53": {
+      "opened": "9:55 AM"
+     },
+     "run-54": {
+      "opened": "9:55 AM"
+     },
+     "run-55": {
+      "opened": "9:55 AM"
+     },
+     "run-56": {
+      "opened": "9:55 AM"
+     },
+     "run-57": {
+      "opened": "9:55 AM"
+     },
+     "run-58": {
+      "opened": "9:55 AM"
+     },
+     "run-59": {
+      "opened": "9:55 AM"
+     },
+     "run-60": {
+      "opened": "9:55 AM"
+     },
+     "run-61": {
+      "opened": "9:55 AM"
+     },
+     "run-62": {
+      "opened": "9:55 AM"
+     },
+     "run-63": {
+      "opened": "9:55 AM"
+     },
+     "run-64": {
+      "opened": "9:55 AM"
      }
     }
    },
@@ -11642,7 +11711,7 @@
      }
     }
    },
-   "checks": 17
+   "checks": 18
   }
  },
  "last_summary": "2026-12-23",
