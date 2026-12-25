@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T08:35:00",
-   "last_ok_text": "Dec 25 8:35 AM",
+   "last_ok": "2026-12-25T08:40:01",
+   "last_ok_text": "Dec 25 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -689,8 +689,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T08:35:01",
-   "last_ok_text": "Dec 25 8:35 AM",
+   "last_ok": "2026-12-25T08:40:02",
+   "last_ok_text": "Dec 25 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1882,8 +1882,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T08:35:02",
-   "last_ok_text": "Dec 25 8:35 AM",
+   "last_ok": "2026-12-25T08:40:02",
+   "last_ok_text": "Dec 25 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2753,8 +2753,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T08:35:02",
-   "last_ok_text": "Dec 25 8:35 AM",
+   "last_ok": "2026-12-25T08:40:02",
+   "last_ok_text": "Dec 25 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2781,10 +2781,10 @@
      },
      "n:great western express": {
       "name": "Great Western Express",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
+      "status": "hold",
+      "since": "2026-12-25T08:40:02",
       "seen": "2026-12-25",
-      "label": "Scheduled"
+      "label": "Delayed"
      },
      "n:majestic": {
       "name": "Majestic",
@@ -12173,7 +12173,7 @@
      }
     }
    },
-   "checks": 2
+   "checks": 3
   }
  },
  "last_summary": "2026-12-24",
