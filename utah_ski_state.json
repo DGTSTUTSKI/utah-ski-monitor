@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T16:05:01",
-   "last_ok_text": "Dec 25 4:05 PM",
+   "last_ok": "2026-12-25T16:10:00",
+   "last_ok_text": "Dec 25 4:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -684,8 +684,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T16:05:01",
-   "last_ok_text": "Dec 25 4:05 PM",
+   "last_ok": "2026-12-25T16:10:01",
+   "last_ok_text": "Dec 25 4:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1877,8 +1877,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T16:05:01",
-   "last_ok_text": "Dec 25 4:05 PM",
+   "last_ok": "2026-12-25T16:10:01",
+   "last_ok_text": "Dec 25 4:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2740,8 +2740,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T16:05:02",
-   "last_ok_text": "Dec 25 4:05 PM",
+   "last_ok": "2026-12-25T16:10:01",
+   "last_ok_text": "Dec 25 4:10 PM",
    "odd_statuses": [
     "(blank)"
    ],
@@ -12490,7 +12490,7 @@
      }
     }
    },
-   "checks": 93
+   "checks": 94
   }
  },
  "last_summary": "2026-12-24",
