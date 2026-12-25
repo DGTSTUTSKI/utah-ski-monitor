@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T10:25:00",
-   "last_ok_text": "Dec 25 10:25 AM",
+   "last_ok": "2026-12-25T10:30:00",
+   "last_ok_text": "Dec 25 10:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -576,17 +576,15 @@
      },
      "3286": {
       "name": "Honeycomb Return",
-      "status": "expected",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-25T10:30:00",
+      "seen": "2026-12-25"
      },
      "3306": {
       "name": "Memorial Chutes",
-      "status": "expected",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-25T10:30:00",
+      "seen": "2026-12-25"
      },
      "3300": {
       "name": "Navarone",
@@ -602,10 +600,9 @@
      },
      "3334": {
       "name": "Prince of Wales",
-      "status": "expected",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-25T10:30:00",
+      "seen": "2026-12-25"
      },
      "3301": {
       "name": "Queen Bess",
@@ -615,17 +612,15 @@
      },
      "3337": {
       "name": "Voltaire",
-      "status": "expected",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-25T10:30:00",
+      "seen": "2026-12-25"
      },
      "3338": {
       "name": "Woodlawn",
-      "status": "expected",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-25T10:30:00",
+      "seen": "2026-12-25"
      },
      "3339": {
       "name": "Barrett's Glade",
@@ -677,15 +672,15 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T10:25:01",
-   "last_ok_text": "Dec 25 10:25 AM",
+   "last_ok": "2026-12-25T10:30:01",
+   "last_ok_text": "Dec 25 10:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
       "name": "Aerial Tram",
-      "status": "hold",
-      "since": "2026-12-25T09:05:02",
+      "status": "open",
+      "since": "2026-12-25T10:30:01",
       "seen": "2026-12-25"
      },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
@@ -1870,8 +1865,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T10:25:01",
-   "last_ok_text": "Dec 25 10:25 AM",
+   "last_ok": "2026-12-25T10:30:02",
+   "last_ok_text": "Dec 25 10:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2733,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T10:25:02",
-   "last_ok_text": "Dec 25 10:25 AM",
+   "last_ok": "2026-12-25T10:30:02",
+   "last_ok_text": "Dec 25 10:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11907,11 +11902,21 @@
      "3332": {
       "opened": "10:25 AM"
      },
-     "3286": {},
-     "3306": {},
-     "3334": {},
-     "3337": {},
-     "3338": {}
+     "3286": {
+      "opened": "10:30 AM"
+     },
+     "3306": {
+      "opened": "10:30 AM"
+     },
+     "3334": {
+      "opened": "10:30 AM"
+     },
+     "3337": {
+      "opened": "10:30 AM"
+     },
+     "3338": {
+      "opened": "10:30 AM"
+     }
     }
    },
    "snowbird": {
@@ -11922,7 +11927,9 @@
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "opened": "9:05 AM"
      },
-     "8f527037-58c4-4f80-abe1-b69d02c32b5f": {},
+     "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
+      "opened": "10:30 AM"
+     },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
       "opened": "9:05 AM"
      },
@@ -12364,7 +12371,7 @@
      }
     }
    },
-   "checks": 24
+   "checks": 25
   }
  },
  "last_summary": "2026-12-24",
