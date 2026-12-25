@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T10:20:00",
-   "last_ok_text": "Dec 25 10:20 AM",
+   "last_ok": "2026-12-25T10:25:00",
+   "last_ok_text": "Dec 25 10:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -66,10 +66,9 @@
      },
      "542": {
       "name": "Honeycomb Return",
-      "status": "expected",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-25T10:25:00",
+      "seen": "2026-12-25"
      }
     },
     "gates": {
@@ -103,11 +102,10 @@
      },
      "234": {
       "name": "Honeycomb Canyon",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "since": "2026-12-25T10:25:00",
+      "seen": "2026-12-25"
      },
      "239": {
       "name": "Moonbeam Area",
@@ -542,17 +540,15 @@
      },
      "3329": {
       "name": "Black Bess",
-      "status": "expected",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-25T10:25:00",
+      "seen": "2026-12-25"
      },
      "3330": {
       "name": "Black Forest",
-      "status": "expected",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-25T10:25:00",
+      "seen": "2026-12-25"
      },
      "3331": {
       "name": "Boundary Chutes",
@@ -562,10 +558,9 @@
      },
      "3332": {
       "name": "Buckeye Junior",
-      "status": "expected",
-      "since": "2026-12-25T08:30:01",
-      "seen": "2026-12-25",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2026-12-25T10:25:00",
+      "seen": "2026-12-25"
      },
      "3342": {
       "name": "Crystal Point",
@@ -682,8 +677,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T10:20:01",
-   "last_ok_text": "Dec 25 10:20 AM",
+   "last_ok": "2026-12-25T10:25:01",
+   "last_ok_text": "Dec 25 10:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1875,8 +1870,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T10:20:01",
-   "last_ok_text": "Dec 25 10:20 AM",
+   "last_ok": "2026-12-25T10:25:01",
+   "last_ok_text": "Dec 25 10:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2738,8 +2733,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T10:20:01",
-   "last_ok_text": "Dec 25 10:20 AM",
+   "last_ok": "2026-12-25T10:25:02",
+   "last_ok_text": "Dec 25 10:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11877,7 +11872,9 @@
      "537": {
       "opened": "8:30 AM"
      },
-     "542": {},
+     "542": {
+      "opened": "10:25 AM"
+     },
      "538": {
       "opened": "9:05 AM"
      },
@@ -11892,16 +11889,24 @@
      }
     },
     "gates": {
-     "234": {}
+     "234": {
+      "opened": "10:25 AM"
+     }
     },
     "trails": {
      "5555": {
       "opened": "8:30 AM"
      },
      "3341": {},
-     "3329": {},
-     "3330": {},
-     "3332": {},
+     "3329": {
+      "opened": "10:25 AM"
+     },
+     "3330": {
+      "opened": "10:25 AM"
+     },
+     "3332": {
+      "opened": "10:25 AM"
+     },
      "3286": {},
      "3306": {},
      "3334": {},
@@ -12359,7 +12364,7 @@
      }
     }
    },
-   "checks": 23
+   "checks": 24
   }
  },
  "last_summary": "2026-12-24",

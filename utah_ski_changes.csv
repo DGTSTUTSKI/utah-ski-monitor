@@ -5140,3 +5140,8 @@
 2026-12-25 09:25:01,Snowbird,lifts,Baldy,hold,open,
 2026-12-25 09:25:02,Alta,gates,Sugarloaf Pass,closed,open,
 2026-12-25 10:10:02,Brighton,lifts,Great Western Express,open,hold,Delayed
+2026-12-25 10:25:00,Solitude,lifts,Honeycomb Return,expected,open,
+2026-12-25 10:25:00,Solitude,gates,Honeycomb Canyon,expected,open,
+2026-12-25 10:25:00,Solitude,trails,Black Bess,expected,open,
+2026-12-25 10:25:00,Solitude,trails,Black Forest,expected,open,
+2026-12-25 10:25:00,Solitude,trails,Buckeye Junior,expected,open,
