@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T11:25:01",
-   "last_ok_text": "Dec 25 11:25 AM",
+   "last_ok": "2026-12-25T11:30:01",
+   "last_ok_text": "Dec 25 11:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -672,8 +672,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T11:25:02",
-   "last_ok_text": "Dec 25 11:25 AM",
+   "last_ok": "2026-12-25T11:30:02",
+   "last_ok_text": "Dec 25 11:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1865,8 +1865,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T11:25:02",
-   "last_ok_text": "Dec 25 11:25 AM",
+   "last_ok": "2026-12-25T11:30:03",
+   "last_ok_text": "Dec 25 11:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2728,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T11:25:02",
-   "last_ok_text": "Dec 25 11:25 AM",
+   "last_ok": "2026-12-25T11:30:03",
+   "last_ok_text": "Dec 25 11:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2753,10 +2753,9 @@
      },
      "n:great western express": {
       "name": "Great Western Express",
-      "status": "hold",
-      "since": "2026-12-25T10:10:02",
-      "seen": "2026-12-25",
-      "label": "Delayed"
+      "status": "open",
+      "since": "2026-12-25T11:30:03",
+      "seen": "2026-12-25"
      },
      "n:majestic": {
       "name": "Majestic",
@@ -12372,8 +12371,7 @@
       "opened": "9:05 AM"
      },
      "n:great western express": {
-      "opened": "9:05 AM",
-      "closed": "10:10 AM"
+      "opened": "9:05 AM"
      },
      "n:majestic": {
       "opened": "9:05 AM"
@@ -12389,7 +12387,7 @@
      }
     }
    },
-   "checks": 36
+   "checks": 37
   }
  },
  "last_summary": "2026-12-24",
