@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T09:00:01",
-   "last_ok_text": "Dec 25 9:00 AM",
+   "last_ok": "2026-12-25T09:05:01",
+   "last_ok_text": "Dec 25 9:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -36,17 +36,15 @@
      },
      "538": {
       "name": "Eagle Express",
-      "status": "expected",
-      "since": "2026-12-24T16:05:00",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:01",
+      "seen": "2026-12-25"
      },
      "539": {
       "name": "Powderhorn II",
-      "status": "expected",
-      "since": "2026-12-24T16:05:00",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:01",
+      "seen": "2026-12-25"
      },
      "537": {
       "name": "Apex Express",
@@ -56,17 +54,15 @@
      },
      "540": {
       "name": "Sunrise",
-      "status": "expected",
-      "since": "2026-12-24T16:05:00",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:01",
+      "seen": "2026-12-25"
      },
      "541": {
       "name": "Summit Express",
-      "status": "expected",
-      "since": "2026-12-24T15:35:01",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:01",
+      "seen": "2026-12-25"
      },
      "542": {
       "name": "Honeycomb Return",
@@ -82,8 +78,7 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "seen": "2026-12-25"
      },
      "237": {
       "name": "Evergreen Peak",
@@ -112,23 +107,21 @@
       "kind": "area",
       "since": "2026-12-25T08:30:01",
       "seen": "2026-12-25",
-      "label": "Scheduled"
+      "label": "Pending Avalanche Mitigation"
      },
      "239": {
       "name": "Moonbeam Area",
       "status": "open",
       "kind": "area",
       "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "seen": "2026-12-25"
      },
      "238": {
       "name": "Solitude Canyon",
       "status": "open",
       "kind": "area",
       "since": "2026-12-23T13:10:01",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "seen": "2026-12-25"
      }
     },
     "trails": {
@@ -689,93 +682,93 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T09:00:01",
-   "last_ok_text": "Dec 25 9:00 AM",
+   "last_ok": "2026-12-25T09:05:02",
+   "last_ok_text": "Dec 25 9:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
       "name": "Aerial Tram",
-      "status": "expected",
-      "since": "2026-12-24T15:50:02",
+      "status": "hold",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
       "name": "Peruvian",
-      "status": "expected",
-      "since": "2026-12-24T16:05:01",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
       "name": "Peruvian Tunnel",
-      "status": "expected",
-      "since": "2026-12-24T15:35:01",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
       "name": "Chickadee",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "name": "Little Cloud",
-      "status": "expected",
-      "since": "2026-12-24T15:50:02",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "name": "Mineral Basin",
-      "status": "expected",
-      "since": "2026-12-24T15:35:01",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
       "name": "Baldy",
-      "status": "expected",
-      "since": "2026-12-24T15:35:01",
+      "status": "hold",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
       "name": "Chickadee Conveyor",
-      "status": "expected",
-      "since": "2026-12-24T16:05:01",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "30edfb36-1bf4-48ed-9faf-2abe98574eea": {
       "name": "Gad 2",
-      "status": "expected",
-      "since": "2026-12-24T16:05:01",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "d17c601d-a1e2-4abb-bf7b-e1039a9dbc6a": {
       "name": "Gadzoom",
-      "status": "expected",
-      "since": "2026-12-24T16:05:01",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "04a1146f-8081-4315-9b02-ead256044986": {
       "name": "Mid-Gad",
-      "status": "expected",
-      "since": "2026-12-24T16:05:01",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "name": "Wilbere",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "9de32fe5-668d-41ff-92c4-457057eab804": {
       "name": "Baby Thunder",
-      "status": "expected",
-      "since": "2026-12-24T15:50:02",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      },
      "89bdf53e-d028-4374-be08-197d78d47011": {
       "name": "Baby Thunder Conveyor",
-      "status": "expected",
-      "since": "2026-12-24T15:50:02",
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
       "seen": "2026-12-25"
      }
     },
@@ -1882,8 +1875,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T09:00:02",
-   "last_ok_text": "Dec 25 9:00 AM",
+   "last_ok": "2026-12-25T09:05:02",
+   "last_ok_text": "Dec 25 9:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2752,66 +2745,58 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T09:00:02",
-   "last_ok_text": "Dec 25 9:00 AM",
+   "last_ok": "2026-12-25T09:05:02",
+   "last_ok_text": "Dec 25 9:05 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "n:caterpillar": {
       "name": "Caterpillar",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
+      "seen": "2026-12-25"
      },
      "n:crest 6": {
       "name": "Crest 6",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
+      "seen": "2026-12-25"
      },
      "n:explorer": {
       "name": "Explorer",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
+      "seen": "2026-12-25"
      },
      "n:great western express": {
       "name": "Great Western Express",
-      "status": "hold",
-      "since": "2026-12-25T08:40:02",
-      "seen": "2026-12-25",
-      "label": "Delayed"
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
+      "seen": "2026-12-25"
      },
      "n:majestic": {
       "name": "Majestic",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
+      "seen": "2026-12-25"
      },
      "n:milly express": {
       "name": "Milly Express",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
+      "seen": "2026-12-25"
      },
      "n:porcupine": {
       "name": "Porcupine",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
+      "seen": "2026-12-25"
      },
      "n:snake creek": {
       "name": "Snake Creek",
-      "status": "expected",
-      "since": "2026-12-25T08:30:02",
-      "seen": "2026-12-25",
-      "label": "Scheduled"
+      "status": "open",
+      "since": "2026-12-25T09:05:02",
+      "seen": "2026-12-25"
      }
     },
     "gates": {},
@@ -11898,7 +11883,19 @@
      "537": {
       "opened": "8:30 AM"
      },
-     "542": {}
+     "542": {},
+     "538": {
+      "opened": "9:05 AM"
+     },
+     "539": {
+      "opened": "9:05 AM"
+     },
+     "540": {
+      "opened": "9:05 AM"
+     },
+     "541": {
+      "opened": "9:05 AM"
+     }
     },
     "gates": {
      "234": {}
@@ -11921,10 +11918,42 @@
    "snowbird": {
     "lifts": {
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
      },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
+     },
+     "8f527037-58c4-4f80-abe1-b69d02c32b5f": {},
+     "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
+      "opened": "9:05 AM"
+     },
+     "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
+      "opened": "9:05 AM"
+     },
+     "85f8f19f-e003-4e04-a119-b076aa642f7d": {
+      "opened": "9:05 AM"
+     },
+     "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
+      "opened": "9:05 AM"
+     },
+     "5118b2ec-f453-41ac-9217-35971a314258": {},
+     "15b5ea33-10d6-490d-af0c-f13b0c858206": {
+      "opened": "9:05 AM"
+     },
+     "30edfb36-1bf4-48ed-9faf-2abe98574eea": {
+      "opened": "9:05 AM"
+     },
+     "d17c601d-a1e2-4abb-bf7b-e1039a9dbc6a": {
+      "opened": "9:05 AM"
+     },
+     "04a1146f-8081-4315-9b02-ead256044986": {
+      "opened": "9:05 AM"
+     },
+     "9de32fe5-668d-41ff-92c4-457057eab804": {
+      "opened": "9:05 AM"
+     },
+     "89bdf53e-d028-4374-be08-197d78d47011": {
+      "opened": "9:05 AM"
      }
     }
    },
@@ -12154,25 +12183,33 @@
    },
    "brighton": {
     "lifts": {
-     "n:caterpillar": {},
+     "n:caterpillar": {
+      "opened": "9:05 AM"
+     },
      "n:crest 6": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
      },
      "n:explorer": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
      },
-     "n:great western express": {},
+     "n:great western express": {
+      "opened": "9:05 AM"
+     },
      "n:majestic": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
      },
-     "n:milly express": {},
-     "n:porcupine": {},
+     "n:milly express": {
+      "opened": "9:05 AM"
+     },
+     "n:porcupine": {
+      "opened": "9:05 AM"
+     },
      "n:snake creek": {
-      "closed": "8:30 AM"
+      "opened": "9:05 AM"
      }
     }
    },
-   "checks": 7
+   "checks": 8
   }
  },
  "last_summary": "2026-12-24",
