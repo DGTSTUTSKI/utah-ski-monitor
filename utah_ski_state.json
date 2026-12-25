@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T12:40:01",
-   "last_ok_text": "Dec 25 12:40 PM",
+   "last_ok": "2026-12-25T12:45:01",
+   "last_ok_text": "Dec 25 12:45 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -42,8 +42,8 @@
      },
      "539": {
       "name": "Powderhorn II",
-      "status": "open",
-      "since": "2026-12-25T09:05:01",
+      "status": "hold",
+      "since": "2026-12-25T12:45:01",
       "seen": "2026-12-25"
      },
      "537": {
@@ -672,8 +672,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T12:40:02",
-   "last_ok_text": "Dec 25 12:40 PM",
+   "last_ok": "2026-12-25T12:45:02",
+   "last_ok_text": "Dec 25 12:45 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1865,8 +1865,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T12:40:02",
-   "last_ok_text": "Dec 25 12:40 PM",
+   "last_ok": "2026-12-25T12:45:02",
+   "last_ok_text": "Dec 25 12:45 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2728,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-25T12:40:02",
-   "last_ok_text": "Dec 25 12:40 PM",
+   "last_ok": "2026-12-25T12:45:02",
+   "last_ok_text": "Dec 25 12:45 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11873,7 +11873,8 @@
       "opened": "9:05 AM"
      },
      "539": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "12:45 PM"
      },
      "540": {
       "opened": "9:05 AM"
@@ -12387,7 +12388,7 @@
      }
     }
    },
-   "checks": 51
+   "checks": 52
   }
  },
  "last_summary": "2026-12-24",
