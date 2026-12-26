@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T08:30:03",
-   "last_ok_text": "Dec 26 8:30 AM",
+   "last_ok": "2026-12-26T08:35:01",
+   "last_ok_text": "Dec 26 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -680,8 +680,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T08:30:04",
-   "last_ok_text": "Dec 26 8:30 AM",
+   "last_ok": "2026-12-26T08:35:01",
+   "last_ok_text": "Dec 26 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1873,8 +1873,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T08:30:04",
-   "last_ok_text": "Dec 26 8:30 AM",
+   "last_ok": "2026-12-26T08:35:01",
+   "last_ok_text": "Dec 26 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2745,8 +2745,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T08:30:04",
-   "last_ok_text": "Dec 26 8:30 AM",
+   "last_ok": "2026-12-26T08:35:02",
+   "last_ok_text": "Dec 26 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12324,7 +12324,7 @@
      "n:snake creek": {}
     }
    },
-   "checks": 1
+   "checks": 2
   }
  },
  "last_summary": "2026-12-25",
