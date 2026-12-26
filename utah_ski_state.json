@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:30:01",
-   "last_ok_text": "Dec 26 9:30 AM",
+   "last_ok": "2026-12-26T09:35:01",
+   "last_ok_text": "Dec 26 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:30:01",
-   "last_ok_text": "Dec 26 9:30 AM",
+   "last_ok": "2026-12-26T09:35:01",
+   "last_ok_text": "Dec 26 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1072,14 +1072,14 @@
      },
      "e280645c-be96-4865-8caa-748f4064317f": {
       "name": "Defiance Ledge",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-26T09:35:01",
       "seen": "2026-12-26"
      },
      "1826bf84-1503-4917-b001-f1a55088cc9e": {
       "name": "Figure 8 Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-26T09:35:01",
       "seen": "2026-12-26"
      },
      "b410a496-1ce8-44b8-8363-446cf634c637": {
@@ -1120,8 +1120,8 @@
      },
      "44928707-d264-434c-b5f5-d6ceee2aa2bf": {
       "name": "Boundary Bowl",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-26T09:35:01",
       "seen": "2026-12-26"
      },
      "aebab861-677f-4680-b945-a9e9c57d8914": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:30:02",
-   "last_ok_text": "Dec 26 9:30 AM",
+   "last_ok": "2026-12-26T09:35:02",
+   "last_ok_text": "Dec 26 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2729,8 +2729,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:30:02",
-   "last_ok_text": "Dec 26 9:30 AM",
+   "last_ok": "2026-12-26T09:35:02",
+   "last_ok_text": "Dec 26 9:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12137,6 +12137,17 @@
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "closed": "9:00 AM"
      }
+    },
+    "trails": {
+     "e280645c-be96-4865-8caa-748f4064317f": {
+      "opened": "9:35 AM"
+     },
+     "1826bf84-1503-4917-b001-f1a55088cc9e": {
+      "opened": "9:35 AM"
+     },
+     "44928707-d264-434c-b5f5-d6ceee2aa2bf": {
+      "opened": "9:35 AM"
+     }
     }
    },
    "alta": {
@@ -12519,7 +12530,7 @@
      }
     }
    },
-   "checks": 13
+   "checks": 14
   }
  },
  "last_summary": "2026-12-25",
