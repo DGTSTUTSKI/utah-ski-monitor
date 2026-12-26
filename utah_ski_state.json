@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:35:01",
-   "last_ok_text": "Dec 26 9:35 AM",
+   "last_ok": "2026-12-26T09:40:01",
+   "last_ok_text": "Dec 26 9:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -551,8 +551,8 @@
      },
      "3331": {
       "name": "Boundary Chutes",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-26T09:40:01",
       "seen": "2026-12-26"
      },
      "3332": {
@@ -563,8 +563,8 @@
      },
      "3342": {
       "name": "Crystal Point",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-26T09:40:01",
       "seen": "2026-12-26"
      },
      "3310": {
@@ -593,8 +593,8 @@
      },
      "3347": {
       "name": "No Man's Land",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-26T09:40:01",
       "seen": "2026-12-26"
      },
      "3334": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:35:01",
-   "last_ok_text": "Dec 26 9:35 AM",
+   "last_ok": "2026-12-26T09:40:01",
+   "last_ok_text": "Dec 26 9:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1090,8 +1090,8 @@
      },
      "1dc8f90e-84fe-4664-ac09-4dbb7c6e37e2": {
       "name": "Temptation Chutes",
-      "status": "closed",
-      "since": "2026-12-11T09:53:07",
+      "status": "open",
+      "since": "2026-12-26T09:40:01",
       "seen": "2026-12-26"
      },
      "1cbaaa7d-a146-4bde-b903-40b4ee553e3c": {
@@ -1120,8 +1120,8 @@
      },
      "44928707-d264-434c-b5f5-d6ceee2aa2bf": {
       "name": "Boundary Bowl",
-      "status": "open",
-      "since": "2026-12-26T09:35:01",
+      "status": "closed",
+      "since": "2026-12-26T09:40:01",
       "seen": "2026-12-26"
      },
      "aebab861-677f-4680-b945-a9e9c57d8914": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:35:02",
-   "last_ok_text": "Dec 26 9:35 AM",
+   "last_ok": "2026-12-26T09:40:02",
+   "last_ok_text": "Dec 26 9:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2729,8 +2729,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:35:02",
-   "last_ok_text": "Dec 26 9:35 AM",
+   "last_ok": "2026-12-26T09:40:02",
+   "last_ok_text": "Dec 26 9:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12088,6 +12088,15 @@
     "trails": {
      "3335": {
       "closed": "8:30 AM"
+     },
+     "3331": {
+      "opened": "9:40 AM"
+     },
+     "3342": {
+      "opened": "9:40 AM"
+     },
+     "3347": {
+      "opened": "9:40 AM"
      }
     }
    },
@@ -12146,7 +12155,11 @@
       "opened": "9:35 AM"
      },
      "44928707-d264-434c-b5f5-d6ceee2aa2bf": {
-      "opened": "9:35 AM"
+      "opened": "9:35 AM",
+      "closed": "9:40 AM"
+     },
+     "1dc8f90e-84fe-4664-ac09-4dbb7c6e37e2": {
+      "opened": "9:40 AM"
      }
     }
    },
@@ -12530,7 +12543,7 @@
      }
     }
    },
-   "checks": 14
+   "checks": 15
   }
  },
  "last_summary": "2026-12-25",
