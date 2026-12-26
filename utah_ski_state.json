@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T12:50:00",
-   "last_ok_text": "Dec 26 12:50 PM",
+   "last_ok": "2026-12-26T12:55:00",
+   "last_ok_text": "Dec 26 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T12:50:02",
-   "last_ok_text": "Dec 26 12:50 PM",
+   "last_ok": "2026-12-26T12:55:01",
+   "last_ok_text": "Dec 26 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T12:50:02",
-   "last_ok_text": "Dec 26 12:50 PM",
+   "last_ok": "2026-12-26T12:55:02",
+   "last_ok_text": "Dec 26 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T12:50:02",
-   "last_ok_text": "Dec 26 12:50 PM",
+   "last_ok": "2026-12-26T12:55:02",
+   "last_ok_text": "Dec 26 12:55 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2989,14 +2989,14 @@
      },
      "n:ss traverse": {
       "name": "SS Traverse",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-26T12:55:02",
       "seen": "2026-12-26"
      },
      "n:short shot": {
       "name": "Short Shot",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-26T12:55:02",
       "seen": "2026-12-26"
      },
      "n:jbs": {
@@ -3031,14 +3031,14 @@
      },
      "n:little milly": {
       "name": "Little Milly",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-26T12:55:02",
       "seen": "2026-12-26"
      },
      "n:backbone": {
       "name": "Backbone",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-26T12:55:02",
       "seen": "2026-12-26"
      },
      "n:backdoor": {
@@ -3049,8 +3049,8 @@
      },
      "n:devil's dip": {
       "name": "Devil's Dip",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-26T12:55:02",
       "seen": "2026-12-26"
      },
      "n:wee willow": {
@@ -3127,8 +3127,8 @@
      },
      "n:chute 2": {
       "name": "Chute 2",
-      "status": "closed",
-      "since": "2026-12-11T09:53:08",
+      "status": "open",
+      "since": "2026-12-26T12:55:02",
       "seen": "2026-12-26"
      },
      "n:waterfall": {
@@ -12600,9 +12600,29 @@
      "n:snake creek": {
       "opened": "9:05 AM"
      }
+    },
+    "trails": {
+     "n:ss traverse": {
+      "opened": "12:55 PM"
+     },
+     "n:short shot": {
+      "opened": "12:55 PM"
+     },
+     "n:little milly": {
+      "opened": "12:55 PM"
+     },
+     "n:backbone": {
+      "opened": "12:55 PM"
+     },
+     "n:devil's dip": {
+      "opened": "12:55 PM"
+     },
+     "n:chute 2": {
+      "opened": "12:55 PM"
+     }
     }
    },
-   "checks": 54
+   "checks": 55
   }
  },
  "last_summary": "2026-12-25",
