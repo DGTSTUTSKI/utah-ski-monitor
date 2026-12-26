@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T08:55:01",
-   "last_ok_text": "Dec 26 8:55 AM",
+   "last_ok": "2026-12-26T09:00:00",
+   "last_ok_text": "Dec 26 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -680,8 +680,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T08:55:01",
-   "last_ok_text": "Dec 26 8:55 AM",
+   "last_ok": "2026-12-26T09:00:01",
+   "last_ok_text": "Dec 26 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -791,8 +791,8 @@
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "name": "Mineral Basin",
-      "status": "open",
-      "since": "2026-12-23T10:55:02",
+      "status": "hold",
+      "since": "2026-12-26T09:00:01",
       "seen": "2026-12-26"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
@@ -809,8 +809,8 @@
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "name": "Snowbird/Alta Connection",
-      "status": "open",
-      "since": "2026-12-23T10:55:02",
+      "status": "hold",
+      "since": "2026-12-26T09:00:01",
       "seen": "2026-12-26"
      }
     },
@@ -1873,8 +1873,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T08:55:01",
-   "last_ok_text": "Dec 26 8:55 AM",
+   "last_ok": "2026-12-26T09:00:01",
+   "last_ok_text": "Dec 26 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2745,8 +2745,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T08:55:02",
-   "last_ok_text": "Dec 26 8:55 AM",
+   "last_ok": "2026-12-26T09:00:01",
+   "last_ok_text": "Dec 26 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12136,6 +12136,14 @@
      "89bdf53e-d028-4374-be08-197d78d47011": {
       "opened": "8:55 AM"
      }
+    },
+    "gates": {
+     "d2272159-05b3-49ee-b076-c75d98324920": {
+      "closed": "9:00 AM"
+     },
+     "d1560c28-c08a-46d5-a980-8329c903601d": {
+      "closed": "9:00 AM"
+     }
     }
    },
    "alta": {
@@ -12352,7 +12360,7 @@
      "n:snake creek": {}
     }
    },
-   "checks": 6
+   "checks": 7
   }
  },
  "last_summary": "2026-12-25",
