@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:20:01",
-   "last_ok_text": "Dec 26 9:20 AM",
+   "last_ok": "2026-12-26T09:25:00",
+   "last_ok_text": "Dec 26 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:20:01",
-   "last_ok_text": "Dec 26 9:20 AM",
+   "last_ok": "2026-12-26T09:25:00",
+   "last_ok_text": "Dec 26 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -684,8 +684,8 @@
      },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
       "name": "Peruvian",
-      "status": "hold",
-      "since": "2026-12-26T08:55:01",
+      "status": "open",
+      "since": "2026-12-26T09:25:00",
       "seen": "2026-12-26"
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:20:02",
-   "last_ok_text": "Dec 26 9:20 AM",
+   "last_ok": "2026-12-26T09:25:01",
+   "last_ok_text": "Dec 26 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2729,8 +2729,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:20:02",
-   "last_ok_text": "Dec 26 9:20 AM",
+   "last_ok": "2026-12-26T09:25:01",
+   "last_ok_text": "Dec 26 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12102,7 +12102,9 @@
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
       "opened": "8:55 AM"
      },
-     "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {},
+     "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
+      "opened": "9:25 AM"
+     },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {},
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "opened": "8:55 AM"
@@ -12517,7 +12519,7 @@
      }
     }
    },
-   "checks": 11
+   "checks": 12
   }
  },
  "last_summary": "2026-12-25",
