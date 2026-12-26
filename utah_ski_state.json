@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T13:00:01",
-   "last_ok_text": "Dec 26 1:00 PM",
+   "last_ok": "2026-12-26T13:05:00",
+   "last_ok_text": "Dec 26 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T13:00:02",
-   "last_ok_text": "Dec 26 1:00 PM",
+   "last_ok": "2026-12-26T13:05:01",
+   "last_ok_text": "Dec 26 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T13:00:02",
-   "last_ok_text": "Dec 26 1:00 PM",
+   "last_ok": "2026-12-26T13:05:02",
+   "last_ok_text": "Dec 26 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1955,9 +1955,9 @@
      },
      "area-4": {
       "name": "EBT/East Baldy Traverse",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-26T09:20:02",
+      "since": "2026-12-26T13:05:02",
       "seen": "2026-12-26"
      },
      "area-5": {
@@ -2253,8 +2253,8 @@
      },
      "run-24": {
       "name": "East Baldy Traverse (EBT)",
-      "status": "open",
-      "since": "2026-12-26T09:20:02",
+      "status": "closed",
+      "since": "2026-12-26T13:05:02",
       "seen": "2026-12-26"
      },
      "run-25": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T13:00:02",
-   "last_ok_text": "Dec 26 1:00 PM",
+   "last_ok": "2026-12-26T13:05:02",
+   "last_ok_text": "Dec 26 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12209,7 +12209,8 @@
       "opened": "9:45 AM"
      },
      "area-4": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "1:05 PM"
      },
      "area-8": {
       "opened": "9:20 AM"
@@ -12271,7 +12272,8 @@
       "opened": "9:20 AM"
      },
      "run-24": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "1:05 PM"
      },
      "run-119": {
       "opened": "9:20 AM"
@@ -12622,7 +12624,7 @@
      }
     }
    },
-   "checks": 56
+   "checks": 57
   }
  },
  "last_summary": "2026-12-25",
