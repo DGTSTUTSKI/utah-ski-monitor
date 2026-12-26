@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:40:01",
-   "last_ok_text": "Dec 26 9:40 AM",
+   "last_ok": "2026-12-26T09:45:01",
+   "last_ok_text": "Dec 26 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:40:01",
-   "last_ok_text": "Dec 26 9:40 AM",
+   "last_ok": "2026-12-26T09:45:01",
+   "last_ok_text": "Dec 26 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -690,8 +690,8 @@
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
       "name": "Peruvian Tunnel",
-      "status": "hold",
-      "since": "2026-12-26T08:55:01",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
@@ -708,14 +708,14 @@
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "name": "Mineral Basin",
-      "status": "hold",
-      "since": "2026-12-26T08:55:01",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
       "name": "Baldy",
-      "status": "hold",
-      "since": "2026-12-26T08:55:01",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
@@ -782,8 +782,8 @@
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "name": "Mineral Basin",
-      "status": "hold",
-      "since": "2026-12-26T09:00:01",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
@@ -800,8 +800,8 @@
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "name": "Snowbird/Alta Connection",
-      "status": "hold",
-      "since": "2026-12-26T09:00:01",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      }
     },
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:40:02",
-   "last_ok_text": "Dec 26 9:40 AM",
+   "last_ok": "2026-12-26T09:45:01",
+   "last_ok_text": "Dec 26 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1949,11 +1949,10 @@
      },
      "area-3": {
       "name": "Backside",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-26T08:30:04",
-      "seen": "2026-12-26",
-      "label": "scheduled"
+      "since": "2026-12-26T09:45:01",
+      "seen": "2026-12-26"
      },
      "area-4": {
       "name": "EBT/East Baldy Traverse",
@@ -2303,32 +2302,32 @@
      },
      "run-73": {
       "name": "Glory Gulch",
-      "status": "closed",
-      "since": "2026-12-25T08:30:02",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "run-74": {
       "name": "Running Dog Nose",
-      "status": "closed",
-      "since": "2026-12-25T08:30:02",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "run-75": {
       "name": "Glory Hole",
-      "status": "closed",
-      "since": "2026-12-25T08:30:02",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "run-76": {
       "name": "Yellow Trail",
-      "status": "closed",
-      "since": "2026-12-25T08:30:02",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "run-77": {
       "name": "East Greeley",
-      "status": "closed",
-      "since": "2026-12-25T08:30:02",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "run-106": {
@@ -2453,8 +2452,8 @@
      },
      "run-78": {
       "name": "Eddie's High Nowhere",
-      "status": "closed",
-      "since": "2026-12-25T08:30:02",
+      "status": "open",
+      "since": "2026-12-26T09:45:01",
       "seen": "2026-12-26"
      },
      "run-79": {
@@ -2729,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:40:02",
-   "last_ok_text": "Dec 26 9:40 AM",
+   "last_ok": "2026-12-26T09:45:02",
+   "last_ok_text": "Dec 26 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12114,12 +12113,18 @@
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
       "opened": "9:25 AM"
      },
-     "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {},
+     "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
+      "opened": "9:45 AM"
+     },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "opened": "8:55 AM"
      },
-     "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {},
-     "5118b2ec-f453-41ac-9217-35971a314258": {},
+     "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
+      "opened": "9:45 AM"
+     },
+     "5118b2ec-f453-41ac-9217-35971a314258": {
+      "opened": "9:45 AM"
+     },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
       "opened": "8:55 AM"
      },
@@ -12141,10 +12146,10 @@
     },
     "gates": {
      "d2272159-05b3-49ee-b076-c75d98324920": {
-      "closed": "9:00 AM"
+      "opened": "9:45 AM"
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
-      "closed": "9:00 AM"
+      "opened": "9:45 AM"
      }
     },
     "trails": {
@@ -12189,7 +12194,9 @@
       "closed": "8:30 AM"
      },
      "area-2": {},
-     "area-3": {},
+     "area-3": {
+      "opened": "9:45 AM"
+     },
      "area-4": {
       "opened": "9:20 AM"
      },
@@ -12512,6 +12519,24 @@
      },
      "run-118": {
       "opened": "9:20 AM"
+     },
+     "run-73": {
+      "opened": "9:45 AM"
+     },
+     "run-74": {
+      "opened": "9:45 AM"
+     },
+     "run-75": {
+      "opened": "9:45 AM"
+     },
+     "run-76": {
+      "opened": "9:45 AM"
+     },
+     "run-77": {
+      "opened": "9:45 AM"
+     },
+     "run-78": {
+      "opened": "9:45 AM"
      }
     }
    },
@@ -12543,7 +12568,7 @@
      }
     }
    },
-   "checks": 15
+   "checks": 16
   }
  },
  "last_summary": "2026-12-25",
