@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:45:01",
-   "last_ok_text": "Dec 26 9:45 AM",
+   "last_ok": "2026-12-26T09:50:01",
+   "last_ok_text": "Dec 26 9:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:45:01",
-   "last_ok_text": "Dec 26 9:45 AM",
+   "last_ok": "2026-12-26T09:50:01",
+   "last_ok_text": "Dec 26 9:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:45:01",
-   "last_ok_text": "Dec 26 9:45 AM",
+   "last_ok": "2026-12-26T09:50:02",
+   "last_ok_text": "Dec 26 9:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1903,8 +1903,8 @@
     "gates": {
      "gate-1": {
       "name": "Sugarloaf Pass",
-      "status": "closed",
-      "since": "2026-12-25T15:35:01",
+      "status": "open",
+      "since": "2026-12-26T09:50:02",
       "seen": "2026-12-26"
      },
      "gate-2": {
@@ -2728,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T09:45:02",
-   "last_ok_text": "Dec 26 9:45 AM",
+   "last_ok": "2026-12-26T09:50:02",
+   "last_ok_text": "Dec 26 9:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12220,6 +12220,9 @@
      },
      "gate-4": {
       "opened": "9:20 AM"
+     },
+     "gate-1": {
+      "opened": "9:50 AM"
      }
     },
     "trails": {
@@ -12568,7 +12571,7 @@
      }
     }
    },
-   "checks": 16
+   "checks": 17
   }
  },
  "last_summary": "2026-12-25",
