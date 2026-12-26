@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T12:35:00",
-   "last_ok_text": "Dec 26 12:35 PM",
+   "last_ok": "2026-12-26T12:40:00",
+   "last_ok_text": "Dec 26 12:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T12:35:01",
-   "last_ok_text": "Dec 26 12:35 PM",
+   "last_ok": "2026-12-26T12:40:02",
+   "last_ok_text": "Dec 26 12:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T12:35:02",
-   "last_ok_text": "Dec 26 12:35 PM",
+   "last_ok": "2026-12-26T12:40:02",
+   "last_ok_text": "Dec 26 12:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1941,9 +1941,9 @@
      },
      "area-2": {
       "name": "Ballroom",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-26T10:20:01",
+      "since": "2026-12-26T12:40:02",
       "seen": "2026-12-26"
      },
      "area-3": {
@@ -2619,32 +2619,32 @@
      },
      "run-107": {
       "name": "Ballroom",
-      "status": "open",
-      "since": "2026-12-26T10:20:01",
+      "status": "closed",
+      "since": "2026-12-26T12:40:02",
       "seen": "2026-12-26"
      },
      "run-108": {
       "name": "Harold's",
-      "status": "open",
-      "since": "2026-12-26T10:20:01",
+      "status": "closed",
+      "since": "2026-12-26T12:40:02",
       "seen": "2026-12-26"
      },
      "run-109": {
       "name": "Shoulder Traverse",
-      "status": "open",
-      "since": "2026-12-26T10:20:01",
+      "status": "closed",
+      "since": "2026-12-26T12:40:02",
       "seen": "2026-12-26"
      },
      "run-111": {
       "name": "Baldy Shoulder",
-      "status": "open",
-      "since": "2026-12-26T10:20:01",
+      "status": "closed",
+      "since": "2026-12-26T12:40:02",
       "seen": "2026-12-26"
      },
      "run-112": {
       "name": "Tombstone",
-      "status": "open",
-      "since": "2026-12-26T10:20:01",
+      "status": "closed",
+      "since": "2026-12-26T12:40:02",
       "seen": "2026-12-26"
      },
      "run-43": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-26T12:35:02",
-   "last_ok_text": "Dec 26 12:35 PM",
+   "last_ok": "2026-12-26T12:40:02",
+   "last_ok_text": "Dec 26 12:40 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12202,7 +12202,8 @@
       "opened": "10:20 AM"
      },
      "area-2": {
-      "opened": "10:20 AM"
+      "opened": "10:20 AM",
+      "closed": "12:40 PM"
      },
      "area-3": {
       "opened": "9:45 AM"
@@ -12552,19 +12553,24 @@
       "opened": "9:45 AM"
      },
      "run-107": {
-      "opened": "10:20 AM"
+      "opened": "10:20 AM",
+      "closed": "12:40 PM"
      },
      "run-108": {
-      "opened": "10:20 AM"
+      "opened": "10:20 AM",
+      "closed": "12:40 PM"
      },
      "run-109": {
-      "opened": "10:20 AM"
+      "opened": "10:20 AM",
+      "closed": "12:40 PM"
      },
      "run-111": {
-      "opened": "10:20 AM"
+      "opened": "10:20 AM",
+      "closed": "12:40 PM"
      },
      "run-112": {
-      "opened": "10:20 AM"
+      "opened": "10:20 AM",
+      "closed": "12:40 PM"
      }
     }
    },
@@ -12596,7 +12602,7 @@
      }
     }
    },
-   "checks": 51
+   "checks": 52
   }
  },
  "last_summary": "2026-12-25",
