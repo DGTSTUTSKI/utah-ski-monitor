@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T09:20:00",
-   "last_ok_text": "Dec 27 9:20 AM",
+   "last_ok": "2026-12-27T09:25:00",
+   "last_ok_text": "Dec 27 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -551,8 +551,8 @@
      },
      "3331": {
       "name": "Boundary Chutes",
-      "status": "open",
-      "since": "2026-12-26T09:40:01",
+      "status": "closed",
+      "since": "2026-12-27T09:25:00",
       "seen": "2026-12-27"
      },
      "3332": {
@@ -563,8 +563,8 @@
      },
      "3342": {
       "name": "Crystal Point",
-      "status": "open",
-      "since": "2026-12-26T09:40:01",
+      "status": "closed",
+      "since": "2026-12-27T09:25:00",
       "seen": "2026-12-27"
      },
      "3310": {
@@ -593,14 +593,14 @@
      },
      "3347": {
       "name": "No Man's Land",
-      "status": "open",
-      "since": "2026-12-26T09:40:01",
+      "status": "closed",
+      "since": "2026-12-27T09:25:00",
       "seen": "2026-12-27"
      },
      "3334": {
       "name": "Prince of Wales",
-      "status": "open",
-      "since": "2026-12-25T10:30:00",
+      "status": "closed",
+      "since": "2026-12-27T09:25:00",
       "seen": "2026-12-27"
      },
      "3301": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T09:20:01",
-   "last_ok_text": "Dec 27 9:20 AM",
+   "last_ok": "2026-12-27T09:25:01",
+   "last_ok_text": "Dec 27 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T09:20:01",
-   "last_ok_text": "Dec 27 9:20 AM",
+   "last_ok": "2026-12-27T09:25:01",
+   "last_ok_text": "Dec 27 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2730,8 +2730,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T09:20:01",
-   "last_ok_text": "Dec 27 9:20 AM",
+   "last_ok": "2026-12-27T09:25:01",
+   "last_ok_text": "Dec 27 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12010,6 +12010,18 @@
      },
      "3337": {
       "closed": "9:15 AM"
+     },
+     "3331": {
+      "closed": "9:25 AM"
+     },
+     "3342": {
+      "closed": "9:25 AM"
+     },
+     "3347": {
+      "closed": "9:25 AM"
+     },
+     "3334": {
+      "closed": "9:25 AM"
      }
     }
    },
@@ -12434,7 +12446,7 @@
      }
     }
    },
-   "checks": 11
+   "checks": 12
   }
  },
  "last_summary": "2026-12-26",
