@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T15:00:01",
-   "last_ok_text": "Dec 27 3:00 PM",
+   "last_ok": "2026-12-27T15:05:01",
+   "last_ok_text": "Dec 27 3:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -98,14 +98,16 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-27T09:00:01",
-      "seen": "2026-12-27"
+      "seen": "2026-12-27",
+      "label": "Scheduled"
      },
      "234": {
       "name": "Honeycomb Canyon",
       "status": "open",
       "kind": "area",
       "since": "2026-12-25T10:25:00",
-      "seen": "2026-12-27"
+      "seen": "2026-12-27",
+      "label": "Scheduled"
      },
      "239": {
       "name": "Moonbeam Area",
@@ -671,8 +673,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T15:00:02",
-   "last_ok_text": "Dec 27 3:00 PM",
+   "last_ok": "2026-12-27T15:05:02",
+   "last_ok_text": "Dec 27 3:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1866,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T15:00:02",
-   "last_ok_text": "Dec 27 3:00 PM",
+   "last_ok": "2026-12-27T15:05:02",
+   "last_ok_text": "Dec 27 3:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2729,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T15:00:02",
-   "last_ok_text": "Dec 27 3:00 PM",
+   "last_ok": "2026-12-27T15:05:02",
+   "last_ok_text": "Dec 27 3:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12488,7 +12490,7 @@
      }
     }
    },
-   "checks": 80
+   "checks": 81
   }
  },
  "last_summary": "2026-12-26",
