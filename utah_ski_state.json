@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T08:55:01",
-   "last_ok_text": "Dec 27 8:55 AM",
+   "last_ok": "2026-12-27T09:00:01",
+   "last_ok_text": "Dec 27 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -101,10 +101,11 @@
      },
      "236": {
       "name": "Highway to Heaven",
-      "status": "closed",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-27"
+      "since": "2026-12-27T09:00:01",
+      "seen": "2026-12-27",
+      "label": "Scheduled"
      },
      "234": {
       "name": "Honeycomb Canyon",
@@ -656,8 +657,8 @@
      },
      "3375": {
       "name": "Highway to Heaven",
-      "status": "closed",
-      "since": "2026-12-11T09:53:06",
+      "status": "open",
+      "since": "2026-12-27T09:00:01",
       "seen": "2026-12-27"
      },
      "3340": {
@@ -680,8 +681,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T08:55:01",
-   "last_ok_text": "Dec 27 8:55 AM",
+   "last_ok": "2026-12-27T09:00:01",
+   "last_ok_text": "Dec 27 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1873,8 +1874,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T08:55:02",
-   "last_ok_text": "Dec 27 8:55 AM",
+   "last_ok": "2026-12-27T09:00:02",
+   "last_ok_text": "Dec 27 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2745,8 +2746,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T08:55:02",
-   "last_ok_text": "Dec 27 8:55 AM",
+   "last_ok": "2026-12-27T09:00:02",
+   "last_ok_text": "Dec 27 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12003,6 +12004,16 @@
      "537": {
       "opened": "8:30 AM"
      }
+    },
+    "gates": {
+     "236": {
+      "opened": "9:00 AM"
+     }
+    },
+    "trails": {
+     "3375": {
+      "opened": "9:00 AM"
+     }
     }
    },
    "snowbird": {
@@ -12252,7 +12263,7 @@
      "n:snake creek": {}
     }
    },
-   "checks": 6
+   "checks": 7
   }
  },
  "last_summary": "2026-12-26",
