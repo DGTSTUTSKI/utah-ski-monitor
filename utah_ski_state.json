@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T10:25:01",
-   "last_ok_text": "Dec 27 10:25 AM",
+   "last_ok": "2026-12-27T10:30:00",
+   "last_ok_text": "Dec 27 10:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T10:25:01",
-   "last_ok_text": "Dec 27 10:25 AM",
+   "last_ok": "2026-12-27T10:30:01",
+   "last_ok_text": "Dec 27 10:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T10:25:02",
-   "last_ok_text": "Dec 27 10:25 AM",
+   "last_ok": "2026-12-27T10:30:01",
+   "last_ok_text": "Dec 27 10:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1934,19 +1934,17 @@
      },
      "area-14": {
       "name": "Main Street",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-27T08:30:17",
-      "seen": "2026-12-27",
-      "label": "scheduled"
+      "since": "2026-12-27T10:30:01",
+      "seen": "2026-12-27"
      },
      "area-2": {
       "name": "Ballroom",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-27T08:30:17",
-      "seen": "2026-12-27",
-      "label": "scheduled"
+      "since": "2026-12-27T10:30:01",
+      "seen": "2026-12-27"
      },
      "area-3": {
       "name": "Backside",
@@ -2375,14 +2373,14 @@
      },
      "run-31": {
       "name": "High Main Street",
-      "status": "closed",
-      "since": "2026-12-26T13:25:02",
+      "status": "open",
+      "since": "2026-12-27T10:30:01",
       "seen": "2026-12-27"
      },
      "run-32": {
       "name": "Main Street",
-      "status": "closed",
-      "since": "2026-12-26T13:25:02",
+      "status": "open",
+      "since": "2026-12-27T10:30:01",
       "seen": "2026-12-27"
      },
      "run-33": {
@@ -2621,32 +2619,32 @@
      },
      "run-107": {
       "name": "Ballroom",
-      "status": "closed",
-      "since": "2026-12-26T12:40:02",
+      "status": "open",
+      "since": "2026-12-27T10:30:01",
       "seen": "2026-12-27"
      },
      "run-108": {
       "name": "Harold's",
-      "status": "closed",
-      "since": "2026-12-26T12:40:02",
+      "status": "open",
+      "since": "2026-12-27T10:30:01",
       "seen": "2026-12-27"
      },
      "run-109": {
       "name": "Shoulder Traverse",
-      "status": "closed",
-      "since": "2026-12-26T12:40:02",
+      "status": "open",
+      "since": "2026-12-27T10:30:01",
       "seen": "2026-12-27"
      },
      "run-111": {
       "name": "Baldy Shoulder",
-      "status": "closed",
-      "since": "2026-12-26T12:40:02",
+      "status": "open",
+      "since": "2026-12-27T10:30:01",
       "seen": "2026-12-27"
      },
      "run-112": {
       "name": "Tombstone",
-      "status": "closed",
-      "since": "2026-12-26T12:40:02",
+      "status": "open",
+      "since": "2026-12-27T10:30:01",
       "seen": "2026-12-27"
      },
      "run-43": {
@@ -2729,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T10:25:02",
-   "last_ok_text": "Dec 27 10:25 AM",
+   "last_ok": "2026-12-27T10:30:01",
+   "last_ok_text": "Dec 27 10:30 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12092,8 +12090,12 @@
      "area-13": {
       "opened": "9:20 AM"
      },
-     "area-14": {},
-     "area-2": {},
+     "area-14": {
+      "opened": "10:30 AM"
+     },
+     "area-2": {
+      "opened": "10:30 AM"
+     },
      "area-3": {
       "opened": "9:45 AM"
      },
@@ -12434,6 +12436,27 @@
      },
      "run-78": {
       "opened": "9:45 AM"
+     },
+     "run-31": {
+      "opened": "10:30 AM"
+     },
+     "run-32": {
+      "opened": "10:30 AM"
+     },
+     "run-107": {
+      "opened": "10:30 AM"
+     },
+     "run-108": {
+      "opened": "10:30 AM"
+     },
+     "run-109": {
+      "opened": "10:30 AM"
+     },
+     "run-111": {
+      "opened": "10:30 AM"
+     },
+     "run-112": {
+      "opened": "10:30 AM"
      }
     }
    },
@@ -12465,7 +12488,7 @@
      }
     }
    },
-   "checks": 24
+   "checks": 25
   }
  },
  "last_summary": "2026-12-26",
