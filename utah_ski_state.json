@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T09:10:01",
-   "last_ok_text": "Dec 27 9:10 AM",
+   "last_ok": "2026-12-27T09:15:00",
+   "last_ok_text": "Dec 27 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -539,8 +539,8 @@
      },
      "3329": {
       "name": "Black Bess",
-      "status": "open",
-      "since": "2026-12-25T10:25:00",
+      "status": "closed",
+      "since": "2026-12-27T09:15:00",
       "seen": "2026-12-27"
      },
      "3330": {
@@ -611,8 +611,8 @@
      },
      "3337": {
       "name": "Voltaire",
-      "status": "open",
-      "since": "2026-12-25T10:30:00",
+      "status": "closed",
+      "since": "2026-12-27T09:15:00",
       "seen": "2026-12-27"
      },
      "3338": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T09:10:01",
-   "last_ok_text": "Dec 27 9:10 AM",
+   "last_ok": "2026-12-27T09:15:01",
+   "last_ok_text": "Dec 27 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T09:10:01",
-   "last_ok_text": "Dec 27 9:10 AM",
+   "last_ok": "2026-12-27T09:15:01",
+   "last_ok_text": "Dec 27 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2736,8 +2736,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-27T09:10:02",
-   "last_ok_text": "Dec 27 9:10 AM",
+   "last_ok": "2026-12-27T09:15:01",
+   "last_ok_text": "Dec 27 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12010,6 +12010,12 @@
     "trails": {
      "3375": {
       "opened": "9:00 AM"
+     },
+     "3329": {
+      "closed": "9:15 AM"
+     },
+     "3337": {
+      "closed": "9:15 AM"
      }
     }
    },
@@ -12276,7 +12282,7 @@
      }
     }
    },
-   "checks": 9
+   "checks": 10
   }
  },
  "last_summary": "2026-12-26",
