@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T11:15:00",
-   "last_ok_text": "Dec 28 11:15 AM",
+   "last_ok": "2026-12-28T11:20:01",
+   "last_ok_text": "Dec 28 11:20 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -599,8 +599,8 @@
      },
      "3334": {
       "name": "Prince of Wales",
-      "status": "closed",
-      "since": "2026-12-27T09:25:00",
+      "status": "open",
+      "since": "2026-12-28T11:20:01",
       "seen": "2026-12-28"
      },
      "3301": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T11:15:01",
-   "last_ok_text": "Dec 28 11:15 AM",
+   "last_ok": "2026-12-28T11:20:02",
+   "last_ok_text": "Dec 28 11:20 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T11:15:02",
-   "last_ok_text": "Dec 28 11:15 AM",
+   "last_ok": "2026-12-28T11:20:02",
+   "last_ok_text": "Dec 28 11:20 AM",
    "odd_statuses": [
     "route-in-progress"
    ],
@@ -2730,8 +2730,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T11:15:02",
-   "last_ok_text": "Dec 28 11:15 AM",
+   "last_ok": "2026-12-28T11:20:03",
+   "last_ok_text": "Dec 28 11:20 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11936,6 +11936,9 @@
      },
      "3337": {
       "opened": "11:15 AM"
+     },
+     "3334": {
+      "opened": "11:20 AM"
      }
     }
    },
@@ -12431,7 +12434,7 @@
      }
     }
    },
-   "checks": 34
+   "checks": 35
   }
  },
  "last_summary": "2026-12-27",
