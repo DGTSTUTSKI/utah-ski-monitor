@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T12:20:01",
-   "last_ok_text": "Dec 28 12:20 PM",
+   "last_ok": "2026-12-28T12:25:00",
+   "last_ok_text": "Dec 28 12:25 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -551,8 +551,8 @@
      },
      "3331": {
       "name": "Boundary Chutes",
-      "status": "closed",
-      "since": "2026-12-27T09:25:00",
+      "status": "open",
+      "since": "2026-12-28T12:25:00",
       "seen": "2026-12-28"
      },
      "3332": {
@@ -563,8 +563,8 @@
      },
      "3342": {
       "name": "Crystal Point",
-      "status": "closed",
-      "since": "2026-12-27T09:25:00",
+      "status": "open",
+      "since": "2026-12-28T12:25:00",
       "seen": "2026-12-28"
      },
      "3310": {
@@ -593,8 +593,8 @@
      },
      "3347": {
       "name": "No Man's Land",
-      "status": "closed",
-      "since": "2026-12-27T09:25:00",
+      "status": "open",
+      "since": "2026-12-28T12:25:00",
       "seen": "2026-12-28"
      },
      "3334": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T12:20:02",
-   "last_ok_text": "Dec 28 12:20 PM",
+   "last_ok": "2026-12-28T12:25:01",
+   "last_ok_text": "Dec 28 12:25 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T12:20:02",
-   "last_ok_text": "Dec 28 12:20 PM",
+   "last_ok": "2026-12-28T12:25:02",
+   "last_ok_text": "Dec 28 12:25 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T12:20:02",
-   "last_ok_text": "Dec 28 12:20 PM",
+   "last_ok": "2026-12-28T12:25:02",
+   "last_ok_text": "Dec 28 12:25 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11936,6 +11936,15 @@
      },
      "3334": {
       "opened": "11:20 AM"
+     },
+     "3331": {
+      "opened": "12:25 PM"
+     },
+     "3342": {
+      "opened": "12:25 PM"
+     },
+     "3347": {
+      "opened": "12:25 PM"
      }
     }
    },
@@ -12448,7 +12457,7 @@
      }
     }
    },
-   "checks": 47
+   "checks": 48
   }
  },
  "last_summary": "2026-12-27",
