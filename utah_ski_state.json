@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T11:10:00",
-   "last_ok_text": "Dec 28 11:10 AM",
+   "last_ok": "2026-12-28T11:15:00",
+   "last_ok_text": "Dec 28 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -66,8 +66,8 @@
      },
      "542": {
       "name": "Honeycomb Return",
-      "status": "hold",
-      "since": "2026-12-28T09:05:01",
+      "status": "open",
+      "since": "2026-12-28T11:15:00",
       "seen": "2026-12-28"
      }
     },
@@ -102,9 +102,9 @@
      },
      "234": {
       "name": "Honeycomb Canyon",
-      "status": "hold",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-28T09:05:01",
+      "since": "2026-12-28T11:15:00",
       "seen": "2026-12-28"
      },
      "239": {
@@ -545,8 +545,8 @@
      },
      "3330": {
       "name": "Black Forest",
-      "status": "hold",
-      "since": "2026-12-28T09:05:01",
+      "status": "open",
+      "since": "2026-12-28T11:15:00",
       "seen": "2026-12-28"
      },
      "3331": {
@@ -557,8 +557,8 @@
      },
      "3332": {
       "name": "Buckeye Junior",
-      "status": "hold",
-      "since": "2026-12-28T09:05:01",
+      "status": "open",
+      "since": "2026-12-28T11:15:00",
       "seen": "2026-12-28"
      },
      "3342": {
@@ -575,14 +575,14 @@
      },
      "3286": {
       "name": "Honeycomb Return",
-      "status": "hold",
-      "since": "2026-12-28T09:05:01",
+      "status": "open",
+      "since": "2026-12-28T11:15:00",
       "seen": "2026-12-28"
      },
      "3306": {
       "name": "Memorial Chutes",
-      "status": "hold",
-      "since": "2026-12-28T09:05:01",
+      "status": "open",
+      "since": "2026-12-28T11:15:00",
       "seen": "2026-12-28"
      },
      "3300": {
@@ -611,14 +611,14 @@
      },
      "3337": {
       "name": "Voltaire",
-      "status": "closed",
-      "since": "2026-12-27T09:15:00",
+      "status": "open",
+      "since": "2026-12-28T11:15:00",
       "seen": "2026-12-28"
      },
      "3338": {
       "name": "Woodlawn",
-      "status": "hold",
-      "since": "2026-12-28T09:05:01",
+      "status": "open",
+      "since": "2026-12-28T11:15:00",
       "seen": "2026-12-28"
      },
      "3339": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T11:10:01",
-   "last_ok_text": "Dec 28 11:10 AM",
+   "last_ok": "2026-12-28T11:15:01",
+   "last_ok_text": "Dec 28 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T11:10:02",
-   "last_ok_text": "Dec 28 11:10 AM",
+   "last_ok": "2026-12-28T11:15:02",
+   "last_ok_text": "Dec 28 11:15 AM",
    "odd_statuses": [
     "route-in-progress"
    ],
@@ -2730,8 +2730,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-28T11:10:02",
-   "last_ok_text": "Dec 28 11:10 AM",
+   "last_ok": "2026-12-28T11:15:02",
+   "last_ok_text": "Dec 28 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -11909,28 +11909,33 @@
      "541": {
       "opened": "9:05 AM"
      },
-     "542": {}
+     "542": {
+      "opened": "11:15 AM"
+     }
     },
     "gates": {
      "234": {
-      "closed": "9:05 AM"
+      "opened": "11:15 AM"
      }
     },
     "trails": {
      "3330": {
-      "closed": "9:05 AM"
+      "opened": "11:15 AM"
      },
      "3332": {
-      "closed": "9:05 AM"
+      "opened": "11:15 AM"
      },
      "3286": {
-      "closed": "9:05 AM"
+      "opened": "11:15 AM"
      },
      "3306": {
-      "closed": "9:05 AM"
+      "opened": "11:15 AM"
      },
      "3338": {
-      "closed": "9:05 AM"
+      "opened": "11:15 AM"
+     },
+     "3337": {
+      "opened": "11:15 AM"
      }
     }
    },
@@ -12426,7 +12431,7 @@
      }
     }
    },
-   "checks": 33
+   "checks": 34
   }
  },
  "last_summary": "2026-12-27",
