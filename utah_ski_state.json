@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-29T15:00:01",
-   "last_ok_text": "Dec 29 3:00 PM",
+   "last_ok": "2026-12-29T15:05:00",
+   "last_ok_text": "Dec 29 3:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -98,14 +98,16 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-27T09:00:01",
-      "seen": "2026-12-29"
+      "seen": "2026-12-29",
+      "label": "Scheduled"
      },
      "234": {
       "name": "Honeycomb Canyon",
       "status": "open",
       "kind": "area",
       "since": "2026-12-28T11:15:00",
-      "seen": "2026-12-29"
+      "seen": "2026-12-29",
+      "label": "Scheduled"
      },
      "239": {
       "name": "Moonbeam Area",
@@ -671,8 +673,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-29T15:00:02",
-   "last_ok_text": "Dec 29 3:00 PM",
+   "last_ok": "2026-12-29T15:05:01",
+   "last_ok_text": "Dec 29 3:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1866,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-29T15:00:02",
-   "last_ok_text": "Dec 29 3:00 PM",
+   "last_ok": "2026-12-29T15:05:02",
+   "last_ok_text": "Dec 29 3:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1962,9 +1964,9 @@
      },
      "area-5": {
       "name": "Devil's Castle",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-29T09:15:03",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "area-6": {
@@ -1983,9 +1985,9 @@
      },
      "area-9": {
       "name": "Catherine's Area",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-29T09:15:03",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "area-10": {
@@ -2128,32 +2130,32 @@
      },
      "run-53": {
       "name": "Catherine's Outrun",
-      "status": "open",
-      "since": "2026-12-29T09:15:03",
+      "status": "closed",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "run-54": {
       "name": "Last Chance",
-      "status": "open",
-      "since": "2026-12-29T09:15:03",
+      "status": "closed",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "run-55": {
       "name": "Snowshoe Hill",
-      "status": "open",
-      "since": "2026-12-29T09:15:03",
+      "status": "closed",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "run-56": {
       "name": "Sunset",
-      "status": "open",
-      "since": "2026-12-29T09:15:03",
+      "status": "closed",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "run-57": {
       "name": "So Long",
-      "status": "open",
-      "since": "2026-12-29T09:15:03",
+      "status": "closed",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "run-58": {
@@ -2218,8 +2220,8 @@
      },
      "run-68": {
       "name": "Devil's Castle",
-      "status": "open",
-      "since": "2026-12-29T09:15:03",
+      "status": "closed",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "run-19": {
@@ -2278,20 +2280,20 @@
      },
      "run-69": {
       "name": "Cecret Chutes",
-      "status": "open",
-      "since": "2026-12-29T09:15:03",
+      "status": "closed",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "run-70": {
       "name": "Cabin Hill",
-      "status": "open",
-      "since": "2026-12-29T09:15:03",
+      "status": "closed",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "run-71": {
       "name": "Cecret Saddle",
-      "status": "open",
-      "since": "2026-12-29T09:15:03",
+      "status": "closed",
+      "since": "2026-12-29T15:05:02",
       "seen": "2026-12-29"
      },
      "run-72": {
@@ -2728,8 +2730,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-29T15:00:02",
-   "last_ok_text": "Dec 29 3:00 PM",
+   "last_ok": "2026-12-29T15:05:02",
+   "last_ok_text": "Dec 29 3:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12142,7 +12144,8 @@
       "opened": "9:15 AM"
      },
      "area-9": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "area-10": {},
      "area-12": {
@@ -12164,7 +12167,8 @@
       "opened": "9:15 AM"
      },
      "area-5": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      }
     },
     "trails": {
@@ -12361,19 +12365,24 @@
       "opened": "9:15 AM"
      },
      "run-53": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "run-54": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "run-55": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "run-56": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "run-57": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "run-65": {
       "opened": "9:15 AM"
@@ -12383,7 +12392,8 @@
       "closed": "2:50 PM"
      },
      "run-68": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "run-19": {
       "opened": "9:15 AM"
@@ -12413,13 +12423,16 @@
       "opened": "9:15 AM"
      },
      "run-69": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "run-70": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "run-71": {
-      "opened": "9:15 AM"
+      "opened": "9:15 AM",
+      "closed": "3:05 PM"
      },
      "run-72": {
       "opened": "9:15 AM"
@@ -12523,7 +12536,7 @@
      }
     }
    },
-   "checks": 80
+   "checks": 81
   }
  },
  "last_summary": "2026-12-28",
