@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T12:00:00",
-   "last_ok_text": "Dec 30 12:00 PM",
+   "last_ok": "2026-12-30T12:05:01",
+   "last_ok_text": "Dec 30 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,15 +671,15 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T12:00:01",
-   "last_ok_text": "Dec 30 12:00 PM",
+   "last_ok": "2026-12-30T12:05:02",
+   "last_ok_text": "Dec 30 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
       "name": "Aerial Tram",
-      "status": "open",
-      "since": "2026-12-30T10:30:01",
+      "status": "hold",
+      "since": "2026-12-30T12:05:02",
       "seen": "2026-12-30"
      },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T12:00:01",
-   "last_ok_text": "Dec 30 12:00 PM",
+   "last_ok": "2026-12-30T12:05:02",
+   "last_ok_text": "Dec 30 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T12:00:01",
-   "last_ok_text": "Dec 30 12:00 PM",
+   "last_ok": "2026-12-30T12:05:02",
+   "last_ok_text": "Dec 30 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12098,7 +12098,8 @@
       "opened": "8:50 AM"
      },
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
-      "opened": "10:30 AM"
+      "opened": "10:30 AM",
+      "closed": "12:05 PM"
      },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
       "opened": "8:50 AM"
@@ -12711,7 +12712,7 @@
      }
     }
    },
-   "checks": 43
+   "checks": 44
   }
  },
  "last_summary": "2026-12-29",
