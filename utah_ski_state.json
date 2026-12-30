@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T13:00:00",
-   "last_ok_text": "Dec 30 1:00 PM",
+   "last_ok": "2026-12-30T13:05:01",
+   "last_ok_text": "Dec 30 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -60,15 +60,17 @@
      },
      "541": {
       "name": "Summit Express",
-      "status": "hold",
-      "since": "2026-12-30T10:25:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "542": {
       "name": "Honeycomb Return",
-      "status": "open",
-      "since": "2026-12-30T09:05:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      }
     },
     "gates": {
@@ -102,9 +104,9 @@
      },
      "234": {
       "name": "Honeycomb Canyon",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-28T11:15:00",
+      "since": "2026-12-30T13:05:01",
       "seen": "2026-12-30"
      },
      "239": {
@@ -383,57 +385,66 @@
      },
      "3276": {
       "name": "Alta Bird",
-      "status": "open",
-      "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3322": {
       "name": "Back Door",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3323": {
       "name": "Broadway",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3341": {
       "name": "Cathedral Cirque",
-      "status": "open",
-      "since": "2026-12-25T14:05:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3333": {
       "name": "Corner Chute",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3324": {
       "name": "Dynamite",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3325": {
       "name": "Front Door",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3344": {
       "name": "Headwall Forest",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3326": {
       "name": "Liberty",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3346": {
       "name": "Middle Slope",
@@ -449,27 +460,31 @@
      },
      "3327": {
       "name": "Mine",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3313": {
       "name": "North Star",
-      "status": "open",
-      "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3312": {
       "name": "Parachute",
       "status": "closed",
       "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-30"
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3314": {
       "name": "Polaris",
-      "status": "open",
-      "since": "2026-12-17T11:05:01",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3303": {
       "name": "Powderhorn Cirque",
@@ -479,9 +494,10 @@
      },
      "3321": {
       "name": "Roller Coaster",
-      "status": "open",
-      "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3335": {
       "name": "Scree Slope",
@@ -491,51 +507,59 @@
      },
      "3315": {
       "name": "Sensation",
-      "status": "open",
-      "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3336": {
       "name": "Shaft",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3328": {
       "name": "SolBright",
       "status": "closed",
       "since": "2026-12-30T11:30:00",
-      "seen": "2026-12-30"
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3316": {
       "name": "South Star",
-      "status": "open",
-      "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3317": {
       "name": "Summit Access East",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3281": {
       "name": "Summit Access West",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3318": {
       "name": "Timberline",
-      "status": "open",
-      "since": "2026-12-11T09:53:06",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3319": {
       "name": "Zip-A-Dee",
-      "status": "open",
-      "since": "2026-12-23T12:35:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3329": {
       "name": "Black Bess",
@@ -545,27 +569,31 @@
      },
      "3330": {
       "name": "Black Forest",
-      "status": "open",
-      "since": "2026-12-28T11:15:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3331": {
       "name": "Boundary Chutes",
-      "status": "open",
-      "since": "2026-12-28T12:25:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3332": {
       "name": "Buckeye Junior",
-      "status": "open",
-      "since": "2026-12-28T11:15:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3342": {
       "name": "Crystal Point",
-      "status": "open",
-      "since": "2026-12-28T12:25:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3310": {
       "name": "Here Be Dragons",
@@ -575,15 +603,17 @@
      },
      "3286": {
       "name": "Honeycomb Return",
-      "status": "open",
-      "since": "2026-12-28T11:15:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed for Season"
      },
      "3306": {
       "name": "Memorial Chutes",
-      "status": "open",
-      "since": "2026-12-28T11:15:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed for Season"
      },
      "3300": {
       "name": "Navarone",
@@ -593,15 +623,17 @@
      },
      "3347": {
       "name": "No Man's Land",
-      "status": "open",
-      "since": "2026-12-28T12:25:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3334": {
       "name": "Prince of Wales",
-      "status": "open",
-      "since": "2026-12-28T11:20:01",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3301": {
       "name": "Queen Bess",
@@ -611,15 +643,17 @@
      },
      "3337": {
       "name": "Voltaire",
-      "status": "open",
-      "since": "2026-12-28T11:15:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3338": {
       "name": "Woodlawn",
-      "status": "open",
-      "since": "2026-12-28T11:15:00",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3339": {
       "name": "Barrett's Glade",
@@ -647,9 +681,10 @@
      },
      "3375": {
       "name": "Highway to Heaven",
-      "status": "open",
-      "since": "2026-12-27T09:00:01",
-      "seen": "2026-12-30"
+      "status": "closed",
+      "since": "2026-12-30T13:05:01",
+      "seen": "2026-12-30",
+      "label": "Closed (opens tomorrow)"
      },
      "3340": {
       "name": "Black Bess Chutes",
@@ -671,8 +706,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T13:00:01",
-   "last_ok_text": "Dec 30 1:00 PM",
+   "last_ok": "2026-12-30T13:05:02",
+   "last_ok_text": "Dec 30 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1899,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T13:00:02",
-   "last_ok_text": "Dec 30 1:00 PM",
+   "last_ok": "2026-12-30T13:05:02",
+   "last_ok_text": "Dec 30 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2762,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T13:00:02",
-   "last_ok_text": "Dec 30 1:00 PM",
+   "last_ok": "2026-12-30T13:05:02",
+   "last_ok_text": "Dec 30 1:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12080,12 +12115,111 @@
       "closed": "10:25 AM"
      },
      "542": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "1:05 PM"
      }
     },
     "trails": {
      "3328": {
       "closed": "11:30 AM"
+     },
+     "3276": {
+      "closed": "1:05 PM"
+     },
+     "3322": {
+      "closed": "1:05 PM"
+     },
+     "3323": {
+      "closed": "1:05 PM"
+     },
+     "3341": {
+      "closed": "1:05 PM"
+     },
+     "3333": {
+      "closed": "1:05 PM"
+     },
+     "3324": {
+      "closed": "1:05 PM"
+     },
+     "3325": {
+      "closed": "1:05 PM"
+     },
+     "3344": {
+      "closed": "1:05 PM"
+     },
+     "3326": {
+      "closed": "1:05 PM"
+     },
+     "3327": {
+      "closed": "1:05 PM"
+     },
+     "3313": {
+      "closed": "1:05 PM"
+     },
+     "3314": {
+      "closed": "1:05 PM"
+     },
+     "3321": {
+      "closed": "1:05 PM"
+     },
+     "3315": {
+      "closed": "1:05 PM"
+     },
+     "3336": {
+      "closed": "1:05 PM"
+     },
+     "3316": {
+      "closed": "1:05 PM"
+     },
+     "3317": {
+      "closed": "1:05 PM"
+     },
+     "3281": {
+      "closed": "1:05 PM"
+     },
+     "3318": {
+      "closed": "1:05 PM"
+     },
+     "3319": {
+      "closed": "1:05 PM"
+     },
+     "3330": {
+      "closed": "1:05 PM"
+     },
+     "3331": {
+      "closed": "1:05 PM"
+     },
+     "3332": {
+      "closed": "1:05 PM"
+     },
+     "3342": {
+      "closed": "1:05 PM"
+     },
+     "3286": {
+      "closed": "1:05 PM"
+     },
+     "3306": {
+      "closed": "1:05 PM"
+     },
+     "3347": {
+      "closed": "1:05 PM"
+     },
+     "3334": {
+      "closed": "1:05 PM"
+     },
+     "3337": {
+      "closed": "1:05 PM"
+     },
+     "3338": {
+      "closed": "1:05 PM"
+     },
+     "3375": {
+      "closed": "1:05 PM"
+     }
+    },
+    "gates": {
+     "234": {
+      "closed": "1:05 PM"
      }
     }
    },
@@ -12713,7 +12847,7 @@
      }
     }
    },
-   "checks": 55
+   "checks": 56
   }
  },
  "last_summary": "2026-12-29",
