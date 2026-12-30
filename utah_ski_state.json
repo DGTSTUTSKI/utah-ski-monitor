@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T15:45:00",
-   "last_ok_text": "Dec 30 3:45 PM",
+   "last_ok": "2026-12-30T15:50:01",
+   "last_ok_text": "Dec 30 3:50 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -707,8 +707,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T15:45:01",
-   "last_ok_text": "Dec 30 3:45 PM",
+   "last_ok": "2026-12-30T15:50:02",
+   "last_ok_text": "Dec 30 3:50 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -738,8 +738,8 @@
      },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "name": "Little Cloud",
-      "status": "open",
-      "since": "2026-12-30T13:35:02",
+      "status": "expected",
+      "since": "2026-12-30T15:50:02",
       "seen": "2026-12-30"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
@@ -786,14 +786,14 @@
      },
      "9de32fe5-668d-41ff-92c4-457057eab804": {
       "name": "Baby Thunder",
-      "status": "open",
-      "since": "2026-12-30T08:50:01",
+      "status": "expected",
+      "since": "2026-12-30T15:50:02",
       "seen": "2026-12-30"
      },
      "89bdf53e-d028-4374-be08-197d78d47011": {
       "name": "Baby Thunder Conveyor",
-      "status": "open",
-      "since": "2026-12-30T08:50:01",
+      "status": "expected",
+      "since": "2026-12-30T15:50:02",
       "seen": "2026-12-30"
      }
     },
@@ -1900,8 +1900,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T15:45:02",
-   "last_ok_text": "Dec 30 3:45 PM",
+   "last_ok": "2026-12-30T15:50:02",
+   "last_ok_text": "Dec 30 3:50 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2763,8 +2763,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T15:45:02",
-   "last_ok_text": "Dec 30 3:45 PM",
+   "last_ok": "2026-12-30T15:50:02",
+   "last_ok_text": "Dec 30 3:50 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12244,7 +12244,8 @@
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {},
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
-      "opened": "8:50 AM"
+      "opened": "8:50 AM",
+      "closed": "3:50 PM"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {},
      "5118b2ec-f453-41ac-9217-35971a314258": {},
@@ -12261,10 +12262,12 @@
       "opened": "8:50 AM"
      },
      "9de32fe5-668d-41ff-92c4-457057eab804": {
-      "opened": "8:50 AM"
+      "opened": "8:50 AM",
+      "closed": "3:50 PM"
      },
      "89bdf53e-d028-4374-be08-197d78d47011": {
-      "opened": "8:50 AM"
+      "opened": "8:50 AM",
+      "closed": "3:50 PM"
      }
     },
     "gates": {
@@ -12912,7 +12915,7 @@
      }
     }
    },
-   "checks": 88
+   "checks": 89
   }
  },
  "last_summary": "2026-12-29",
