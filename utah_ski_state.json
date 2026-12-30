@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T15:30:00",
-   "last_ok_text": "Dec 30 3:30 PM",
+   "last_ok": "2026-12-30T15:35:01",
+   "last_ok_text": "Dec 30 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -121,7 +121,8 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-23T13:10:01",
-      "seen": "2026-12-30"
+      "seen": "2026-12-30",
+      "label": "Scheduled"
      }
     },
     "trails": {
@@ -706,8 +707,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T15:30:01",
-   "last_ok_text": "Dec 30 3:30 PM",
+   "last_ok": "2026-12-30T15:35:02",
+   "last_ok_text": "Dec 30 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1899,8 +1900,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T15:30:02",
-   "last_ok_text": "Dec 30 3:30 PM",
+   "last_ok": "2026-12-30T15:35:02",
+   "last_ok_text": "Dec 30 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2762,8 +2763,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T15:30:02",
-   "last_ok_text": "Dec 30 3:30 PM",
+   "last_ok": "2026-12-30T15:35:02",
+   "last_ok_text": "Dec 30 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12911,7 +12912,7 @@
      }
     }
    },
-   "checks": 85
+   "checks": 86
   }
  },
  "last_summary": "2026-12-29",
