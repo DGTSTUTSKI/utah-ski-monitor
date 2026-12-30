@@ -6721,3 +6721,7 @@
 2026-12-30 08:30:05,Brighton,lifts,Milly Express,open,expected,Scheduled
 2026-12-30 08:30:05,Brighton,lifts,Porcupine,open,expected,Scheduled
 2026-12-30 08:30:05,Brighton,lifts,Snake Creek,open,expected,Scheduled
+2026-12-30 08:40:02,Snowbird,gates,High Baldy,open,closed,
+2026-12-30 08:40:02,Snowbird,gates,Mineral Basin,open,hold,
+2026-12-30 08:40:02,Snowbird,gates,Road to Provo,open,closed,
+2026-12-30 08:40:02,Snowbird,gates,Snowbird/Alta Connection,open,hold,

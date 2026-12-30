@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T08:35:00",
-   "last_ok_text": "Dec 30 8:35 AM",
+   "last_ok": "2026-12-30T08:40:01",
+   "last_ok_text": "Dec 30 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -681,8 +681,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T08:35:01",
-   "last_ok_text": "Dec 30 8:35 AM",
+   "last_ok": "2026-12-30T08:40:02",
+   "last_ok_text": "Dec 30 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -786,14 +786,14 @@
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
       "name": "High Baldy",
-      "status": "open",
-      "since": "2026-12-23T10:55:02",
+      "status": "closed",
+      "since": "2026-12-30T08:40:02",
       "seen": "2026-12-30"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "name": "Mineral Basin",
-      "status": "open",
-      "since": "2026-12-26T09:45:01",
+      "status": "hold",
+      "since": "2026-12-30T08:40:02",
       "seen": "2026-12-30"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
@@ -804,14 +804,14 @@
      },
      "33c50988-831d-4f57-9454-02117fdcaf7e": {
       "name": "Road to Provo",
-      "status": "open",
-      "since": "2026-12-29T09:00:01",
+      "status": "closed",
+      "since": "2026-12-30T08:40:02",
       "seen": "2026-12-30"
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "name": "Snowbird/Alta Connection",
-      "status": "open",
-      "since": "2026-12-26T09:45:01",
+      "status": "hold",
+      "since": "2026-12-30T08:40:02",
       "seen": "2026-12-30"
      }
     },
@@ -1874,8 +1874,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T08:35:01",
-   "last_ok_text": "Dec 30 8:35 AM",
+   "last_ok": "2026-12-30T08:40:02",
+   "last_ok_text": "Dec 30 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2741,8 +2741,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T08:35:01",
-   "last_ok_text": "Dec 30 8:35 AM",
+   "last_ok": "2026-12-30T08:40:03",
+   "last_ok_text": "Dec 30 8:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12098,6 +12098,20 @@
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "closed": "8:30 AM"
      }
+    },
+    "gates": {
+     "d7e05482-c761-432c-8865-325194f4323e": {
+      "closed": "8:40 AM"
+     },
+     "d2272159-05b3-49ee-b076-c75d98324920": {
+      "closed": "8:40 AM"
+     },
+     "33c50988-831d-4f57-9454-02117fdcaf7e": {
+      "closed": "8:40 AM"
+     },
+     "d1560c28-c08a-46d5-a980-8329c903601d": {
+      "closed": "8:40 AM"
+     }
     }
    },
    "alta": {
@@ -12323,7 +12337,7 @@
      }
     }
    },
-   "checks": 2
+   "checks": 3
   }
  },
  "last_summary": "2026-12-29",
