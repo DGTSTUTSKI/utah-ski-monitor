@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T10:20:00",
-   "last_ok_text": "Dec 30 10:20 AM",
+   "last_ok": "2026-12-30T10:25:00",
+   "last_ok_text": "Dec 30 10:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -60,8 +60,8 @@
      },
      "541": {
       "name": "Summit Express",
-      "status": "open",
-      "since": "2026-12-30T09:05:00",
+      "status": "hold",
+      "since": "2026-12-30T10:25:00",
       "seen": "2026-12-30"
      },
      "542": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T10:20:01",
-   "last_ok_text": "Dec 30 10:20 AM",
+   "last_ok": "2026-12-30T10:25:01",
+   "last_ok_text": "Dec 30 10:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T10:20:01",
-   "last_ok_text": "Dec 30 10:20 AM",
+   "last_ok": "2026-12-30T10:25:01",
+   "last_ok_text": "Dec 30 10:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T10:20:02",
-   "last_ok_text": "Dec 30 10:20 AM",
+   "last_ok": "2026-12-30T10:25:02",
+   "last_ok_text": "Dec 30 10:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12076,7 +12076,8 @@
       "opened": "9:05 AM"
      },
      "541": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "10:25 AM"
      },
      "542": {
       "opened": "9:05 AM"
@@ -12702,7 +12703,7 @@
      }
     }
    },
-   "checks": 23
+   "checks": 24
   }
  },
  "last_summary": "2026-12-29",
