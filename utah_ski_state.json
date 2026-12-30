@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T13:05:01",
-   "last_ok_text": "Dec 30 1:05 PM",
+   "last_ok": "2026-12-30T13:10:00",
+   "last_ok_text": "Dec 30 1:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -97,9 +97,9 @@
      },
      "236": {
       "name": "Highway to Heaven",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-27T09:00:01",
+      "since": "2026-12-30T13:10:00",
       "seen": "2026-12-30"
      },
      "234": {
@@ -706,8 +706,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T13:05:02",
-   "last_ok_text": "Dec 30 1:05 PM",
+   "last_ok": "2026-12-30T13:10:01",
+   "last_ok_text": "Dec 30 1:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1899,8 +1899,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T13:05:02",
-   "last_ok_text": "Dec 30 1:05 PM",
+   "last_ok": "2026-12-30T13:10:02",
+   "last_ok_text": "Dec 30 1:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2762,8 +2762,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-30T13:05:02",
-   "last_ok_text": "Dec 30 1:05 PM",
+   "last_ok": "2026-12-30T13:10:02",
+   "last_ok_text": "Dec 30 1:10 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12220,6 +12220,9 @@
     "gates": {
      "234": {
       "closed": "1:05 PM"
+     },
+     "236": {
+      "closed": "1:10 PM"
      }
     }
    },
@@ -12847,7 +12850,7 @@
      }
     }
    },
-   "checks": 56
+   "checks": 57
   }
  },
  "last_summary": "2026-12-29",
