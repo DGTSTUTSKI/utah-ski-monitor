@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T08:55:01",
-   "last_ok_text": "Dec 31 8:55 AM",
+   "last_ok": "2026-12-31T09:00:01",
+   "last_ok_text": "Dec 31 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -679,93 +679,93 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T08:55:01",
-   "last_ok_text": "Dec 31 8:55 AM",
+   "last_ok": "2026-12-31T09:00:02",
+   "last_ok_text": "Dec 31 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
      "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
       "name": "Aerial Tram",
-      "status": "expected",
-      "since": "2026-12-30T15:30:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
       "name": "Peruvian",
-      "status": "expected",
-      "since": "2026-12-30T16:05:02",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
       "name": "Peruvian Tunnel",
-      "status": "expected",
-      "since": "2026-12-30T15:30:01",
+      "status": "hold",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
       "name": "Chickadee",
-      "status": "expected",
-      "since": "2026-12-31T08:30:16",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "name": "Little Cloud",
-      "status": "expected",
-      "since": "2026-12-30T15:50:02",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "name": "Mineral Basin",
-      "status": "expected",
-      "since": "2026-12-30T15:30:01",
+      "status": "hold",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
       "name": "Baldy",
-      "status": "expected",
-      "since": "2026-12-30T15:30:01",
+      "status": "hold",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
       "name": "Chickadee Conveyor",
-      "status": "expected",
-      "since": "2026-12-30T16:05:02",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "30edfb36-1bf4-48ed-9faf-2abe98574eea": {
       "name": "Gad 2",
-      "status": "expected",
-      "since": "2026-12-30T16:05:02",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "d17c601d-a1e2-4abb-bf7b-e1039a9dbc6a": {
       "name": "Gadzoom",
-      "status": "expected",
-      "since": "2026-12-30T16:05:02",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "04a1146f-8081-4315-9b02-ead256044986": {
       "name": "Mid-Gad",
-      "status": "expected",
-      "since": "2026-12-30T16:05:02",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
       "name": "Wilbere",
-      "status": "expected",
-      "since": "2026-12-31T08:30:16",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "9de32fe5-668d-41ff-92c4-457057eab804": {
       "name": "Baby Thunder",
-      "status": "expected",
-      "since": "2026-12-30T15:50:02",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "89bdf53e-d028-4374-be08-197d78d47011": {
       "name": "Baby Thunder Conveyor",
-      "status": "expected",
-      "since": "2026-12-30T15:50:02",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      }
     },
@@ -1740,38 +1740,38 @@
      },
      "c5c69418-fdb2-4c93-9f98-f66f4a04a8c7": {
       "name": "Center of Gravity",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "437c1b09-3f95-471e-98b2-cc7a758a06e4": {
       "name": "Fields of Glory",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "b3d92ddd-c731-4844-b27f-cec1baa62e38": {
       "name": "West Baldy",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "bf2eca0d-dc74-4543-b27f-cba4caf36647": {
       "name": "High Baldy Traverse",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "900b9a99-b46b-4226-a72b-db65445ce9f2": {
       "name": "Keyhole Chute",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "25f3d53f-3c93-400f-9cf7-b684173230f7": {
       "name": "Venus Line",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "98c881c2-a556-4e08-85ec-bcab5b156362": {
@@ -1782,8 +1782,8 @@
      },
      "7b7521a9-f902-4cfe-ac67-bec950deb405": {
       "name": "Thanks for the Memories",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "70f76da6-edd6-4389-9bba-d07b0a963457": {
@@ -1794,14 +1794,14 @@
      },
      "70e67bd0-bceb-4eb9-b90c-501f4a7815ba": {
       "name": "The Keyhole",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "f3eccc10-6682-438a-8a67-8873526a8fa4": {
       "name": "Gun Towers",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T09:00:02",
       "seen": "2026-12-31"
      },
      "a877bdf7-2ce9-4ae8-a759-f94925a3d5a3": {
@@ -1872,8 +1872,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T08:55:02",
-   "last_ok_text": "Dec 31 8:55 AM",
+   "last_ok": "2026-12-31T09:00:02",
+   "last_ok_text": "Dec 31 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2738,8 +2738,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T08:55:02",
-   "last_ok_text": "Dec 31 8:55 AM",
+   "last_ok": "2026-12-31T09:00:02",
+   "last_ok_text": "Dec 31 9:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12382,10 +12382,40 @@
    "snowbird": {
     "lifts": {
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
-      "closed": "8:30 AM"
+      "opened": "9:00 AM"
      },
      "ccc390ca-faf7-4111-8e99-3dc17f32404c": {
-      "closed": "8:30 AM"
+      "opened": "9:00 AM"
+     },
+     "8f527037-58c4-4f80-abe1-b69d02c32b5f": {
+      "opened": "9:00 AM"
+     },
+     "f20a42cb-f1df-4b7f-bcf7-a4fb73cb40db": {
+      "opened": "9:00 AM"
+     },
+     "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {},
+     "85f8f19f-e003-4e04-a119-b076aa642f7d": {
+      "opened": "9:00 AM"
+     },
+     "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {},
+     "5118b2ec-f453-41ac-9217-35971a314258": {},
+     "15b5ea33-10d6-490d-af0c-f13b0c858206": {
+      "opened": "9:00 AM"
+     },
+     "30edfb36-1bf4-48ed-9faf-2abe98574eea": {
+      "opened": "9:00 AM"
+     },
+     "d17c601d-a1e2-4abb-bf7b-e1039a9dbc6a": {
+      "opened": "9:00 AM"
+     },
+     "04a1146f-8081-4315-9b02-ead256044986": {
+      "opened": "9:00 AM"
+     },
+     "9de32fe5-668d-41ff-92c4-457057eab804": {
+      "opened": "9:00 AM"
+     },
+     "89bdf53e-d028-4374-be08-197d78d47011": {
+      "opened": "9:00 AM"
      }
     },
     "trails": {
@@ -12406,6 +12436,33 @@
      },
      "caf1c104-65e3-4342-8b78-7017d2797222": {
       "closed": "8:30 AM"
+     },
+     "c5c69418-fdb2-4c93-9f98-f66f4a04a8c7": {
+      "opened": "9:00 AM"
+     },
+     "437c1b09-3f95-471e-98b2-cc7a758a06e4": {
+      "opened": "9:00 AM"
+     },
+     "b3d92ddd-c731-4844-b27f-cec1baa62e38": {
+      "opened": "9:00 AM"
+     },
+     "bf2eca0d-dc74-4543-b27f-cba4caf36647": {
+      "opened": "9:00 AM"
+     },
+     "900b9a99-b46b-4226-a72b-db65445ce9f2": {
+      "opened": "9:00 AM"
+     },
+     "25f3d53f-3c93-400f-9cf7-b684173230f7": {
+      "opened": "9:00 AM"
+     },
+     "7b7521a9-f902-4cfe-ac67-bec950deb405": {
+      "opened": "9:00 AM"
+     },
+     "70e67bd0-bceb-4eb9-b90c-501f4a7815ba": {
+      "opened": "9:00 AM"
+     },
+     "f3eccc10-6682-438a-8a67-8873526a8fa4": {
+      "opened": "9:00 AM"
      }
     }
    },
@@ -12551,7 +12608,7 @@
      }
     }
    },
-   "checks": 6
+   "checks": 7
   }
  },
  "last_summary": "2026-12-30",
