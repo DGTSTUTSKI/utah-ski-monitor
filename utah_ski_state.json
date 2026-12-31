@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T14:00:00",
-   "last_ok_text": "Dec 31 2:00 PM",
+   "last_ok": "2026-12-31T14:05:01",
+   "last_ok_text": "Dec 31 2:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -389,50 +389,50 @@
      },
      "3322": {
       "name": "Back Door",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3323": {
       "name": "Broadway",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3341": {
       "name": "Cathedral Cirque",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3333": {
       "name": "Corner Chute",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3324": {
       "name": "Dynamite",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3325": {
       "name": "Front Door",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3344": {
       "name": "Headwall Forest",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3326": {
       "name": "Liberty",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3346": {
@@ -449,8 +449,8 @@
      },
      "3327": {
       "name": "Mine",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3313": {
@@ -461,8 +461,8 @@
      },
      "3312": {
       "name": "Parachute",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3314": {
@@ -497,8 +497,8 @@
      },
      "3336": {
       "name": "Shaft",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T14:05:01",
       "seen": "2026-12-31"
      },
      "3328": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T14:00:01",
-   "last_ok_text": "Dec 31 2:00 PM",
+   "last_ok": "2026-12-31T14:05:02",
+   "last_ok_text": "Dec 31 2:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T14:00:02",
-   "last_ok_text": "Dec 31 2:00 PM",
+   "last_ok": "2026-12-31T14:05:02",
+   "last_ok_text": "Dec 31 2:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T14:00:02",
-   "last_ok_text": "Dec 31 2:00 PM",
+   "last_ok": "2026-12-31T14:05:03",
+   "last_ok_text": "Dec 31 2:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12263,37 +12263,47 @@
       "opened": "8:30 AM"
      },
      "3322": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3323": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3341": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3333": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3324": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3325": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3344": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3326": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3327": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3313": {
       "opened": "8:30 AM"
      },
      "3312": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3314": {
       "opened": "8:30 AM"
@@ -12305,7 +12315,8 @@
       "opened": "8:30 AM"
      },
      "3336": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "2:05 PM"
      },
      "3328": {
       "opened": "8:30 AM",
@@ -12902,7 +12913,7 @@
      }
     }
    },
-   "checks": 68
+   "checks": 69
   }
  },
  "last_summary": "2026-12-30",
