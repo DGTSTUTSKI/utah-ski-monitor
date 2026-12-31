@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:40:01",
-   "last_ok_text": "Dec 31 9:40 AM",
+   "last_ok": "2026-12-31T09:45:01",
+   "last_ok_text": "Dec 31 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -539,8 +539,8 @@
      },
      "3329": {
       "name": "Black Bess",
-      "status": "closed",
-      "since": "2026-12-27T09:15:00",
+      "status": "hold",
+      "since": "2026-12-31T09:45:01",
       "seen": "2026-12-31"
      },
      "3330": {
@@ -599,8 +599,8 @@
      },
      "3334": {
       "name": "Prince of Wales",
-      "status": "closed",
-      "since": "2026-12-31T08:35:01",
+      "status": "hold",
+      "since": "2026-12-31T09:45:01",
       "seen": "2026-12-31"
      },
      "3301": {
@@ -611,8 +611,8 @@
      },
      "3337": {
       "name": "Voltaire",
-      "status": "closed",
-      "since": "2026-12-31T08:35:01",
+      "status": "hold",
+      "since": "2026-12-31T09:45:01",
       "seen": "2026-12-31"
      },
      "3338": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:40:01",
-   "last_ok_text": "Dec 31 9:40 AM",
+   "last_ok": "2026-12-31T09:45:02",
+   "last_ok_text": "Dec 31 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:40:02",
-   "last_ok_text": "Dec 31 9:40 AM",
+   "last_ok": "2026-12-31T09:45:02",
+   "last_ok_text": "Dec 31 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:40:02",
-   "last_ok_text": "Dec 31 9:40 AM",
+   "last_ok": "2026-12-31T09:45:02",
+   "last_ok_text": "Dec 31 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12366,7 +12366,8 @@
      },
      "3320": {
       "closed": "8:35 AM"
-     }
+     },
+     "3329": {}
     }
    },
    "snowbird": {
@@ -12822,7 +12823,7 @@
      }
     }
    },
-   "checks": 15
+   "checks": 16
   }
  },
  "last_summary": "2026-12-30",
