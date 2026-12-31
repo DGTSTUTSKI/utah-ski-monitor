@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:50:01",
-   "last_ok_text": "Dec 31 9:50 AM",
+   "last_ok": "2026-12-31T09:55:01",
+   "last_ok_text": "Dec 31 9:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -60,14 +60,14 @@
      },
      "541": {
       "name": "Summit Express",
-      "status": "hold",
-      "since": "2026-12-31T09:05:01",
+      "status": "open",
+      "since": "2026-12-31T09:55:01",
       "seen": "2026-12-31"
      },
      "542": {
       "name": "Honeycomb Return",
-      "status": "hold",
-      "since": "2026-12-31T09:05:01",
+      "status": "open",
+      "since": "2026-12-31T09:55:01",
       "seen": "2026-12-31"
      }
     },
@@ -102,9 +102,9 @@
      },
      "234": {
       "name": "Honeycomb Canyon",
-      "status": "closed",
+      "status": "open",
       "kind": "area",
-      "since": "2026-12-30T13:05:01",
+      "since": "2026-12-31T09:55:01",
       "seen": "2026-12-31"
      },
      "239": {
@@ -617,8 +617,8 @@
      },
      "3338": {
       "name": "Woodlawn",
-      "status": "hold",
-      "since": "2026-12-31T09:25:01",
+      "status": "open",
+      "since": "2026-12-31T09:55:01",
       "seen": "2026-12-31"
      },
      "3339": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:50:02",
-   "last_ok_text": "Dec 31 9:50 AM",
+   "last_ok": "2026-12-31T09:55:02",
+   "last_ok_text": "Dec 31 9:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -776,14 +776,14 @@
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
       "name": "High Baldy",
-      "status": "closed",
-      "since": "2026-12-30T08:40:02",
+      "status": "open",
+      "since": "2026-12-31T09:55:02",
       "seen": "2026-12-31"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "name": "Mineral Basin",
-      "status": "closed",
-      "since": "2026-12-30T13:40:01",
+      "status": "open",
+      "since": "2026-12-31T09:55:02",
       "seen": "2026-12-31"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
@@ -800,8 +800,8 @@
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "name": "Snowbird/Alta Connection",
-      "status": "closed",
-      "since": "2026-12-30T13:40:01",
+      "status": "open",
+      "since": "2026-12-31T09:55:02",
       "seen": "2026-12-31"
      }
     },
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:50:02",
-   "last_ok_text": "Dec 31 9:50 AM",
+   "last_ok": "2026-12-31T09:55:02",
+   "last_ok_text": "Dec 31 9:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:50:02",
-   "last_ok_text": "Dec 31 9:50 AM",
+   "last_ok": "2026-12-31T09:55:02",
+   "last_ok_text": "Dec 31 9:55 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12240,8 +12240,12 @@
      "537": {
       "opened": "8:30 AM"
      },
-     "541": {},
-     "542": {},
+     "541": {
+      "opened": "9:55 AM"
+     },
+     "542": {
+      "opened": "9:55 AM"
+     },
      "538": {
       "opened": "9:05 AM"
      },
@@ -12354,8 +12358,7 @@
       "closed": "8:35 AM"
      },
      "3338": {
-      "opened": "8:30 AM",
-      "closed": "8:35 AM"
+      "opened": "8:30 AM"
      },
      "3375": {
       "opened": "8:30 AM",
@@ -12365,6 +12368,11 @@
       "closed": "8:35 AM"
      },
      "3329": {}
+    },
+    "gates": {
+     "234": {
+      "opened": "9:55 AM"
+     }
     }
    },
    "snowbird": {
@@ -12457,6 +12465,17 @@
      },
      "f3eccc10-6682-438a-8a67-8873526a8fa4": {
       "opened": "9:00 AM"
+     }
+    },
+    "gates": {
+     "d7e05482-c761-432c-8865-325194f4323e": {
+      "opened": "9:55 AM"
+     },
+     "d2272159-05b3-49ee-b076-c75d98324920": {
+      "opened": "9:55 AM"
+     },
+     "d1560c28-c08a-46d5-a980-8329c903601d": {
+      "opened": "9:55 AM"
      }
     }
    },
@@ -12826,7 +12845,7 @@
      }
     }
    },
-   "checks": 17
+   "checks": 18
   }
  },
  "last_summary": "2026-12-30",
