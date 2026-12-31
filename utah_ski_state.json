@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T10:45:01",
-   "last_ok_text": "Dec 31 10:45 AM",
+   "last_ok": "2026-12-31T10:50:01",
+   "last_ok_text": "Dec 31 10:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T10:45:01",
-   "last_ok_text": "Dec 31 10:45 AM",
+   "last_ok": "2026-12-31T10:50:02",
+   "last_ok_text": "Dec 31 10:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -862,8 +862,8 @@
      },
      "e1986194-4ad4-4ffb-a54d-dc81d73f47af": {
       "name": "Bassanova",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T10:50:02",
       "seen": "2026-12-31"
      },
      "c0af5649-33cd-43b2-bc4f-a68ac04575d6": {
@@ -1642,8 +1642,8 @@
      },
      "cc420337-1ab0-4ed3-aa3f-c64cf44cc73b": {
       "name": "High Stakes",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2026-12-31T10:50:02",
       "seen": "2026-12-31"
      },
      "2fedeb68-992e-4311-873d-99c10054fb99": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T10:45:02",
-   "last_ok_text": "Dec 31 10:45 AM",
+   "last_ok": "2026-12-31T10:50:02",
+   "last_ok_text": "Dec 31 10:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1903,8 +1903,8 @@
     "gates": {
      "gate-1": {
       "name": "Sugarloaf Pass",
-      "status": "closed",
-      "since": "2026-12-29T16:05:02",
+      "status": "open",
+      "since": "2026-12-31T10:50:02",
       "seen": "2026-12-31"
      },
      "gate-2": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T10:45:02",
-   "last_ok_text": "Dec 31 10:45 AM",
+   "last_ok": "2026-12-31T10:50:02",
+   "last_ok_text": "Dec 31 10:50 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12504,6 +12504,12 @@
      },
      "44bbb55b-4b7d-4534-b258-6edf91c36832": {
       "opened": "10:45 AM"
+     },
+     "e1986194-4ad4-4ffb-a54d-dc81d73f47af": {
+      "opened": "10:50 AM"
+     },
+     "cc420337-1ab0-4ed3-aa3f-c64cf44cc73b": {
+      "opened": "10:50 AM"
      }
     },
     "gates": {
@@ -12557,6 +12563,9 @@
      },
      "gate-3": {
       "opened": "9:20 AM"
+     },
+     "gate-1": {
+      "opened": "10:50 AM"
      }
     },
     "trails": {
@@ -12883,7 +12892,7 @@
      }
     }
    },
-   "checks": 28
+   "checks": 29
   }
  },
  "last_summary": "2026-12-30",
