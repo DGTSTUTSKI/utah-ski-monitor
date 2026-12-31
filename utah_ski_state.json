@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:20:01",
-   "last_ok_text": "Dec 31 9:20 AM",
+   "last_ok": "2026-12-31T09:25:01",
+   "last_ok_text": "Dec 31 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -545,8 +545,8 @@
      },
      "3330": {
       "name": "Black Forest",
-      "status": "closed",
-      "since": "2026-12-31T08:35:01",
+      "status": "hold",
+      "since": "2026-12-31T09:25:01",
       "seen": "2026-12-31"
      },
      "3331": {
@@ -557,8 +557,8 @@
      },
      "3332": {
       "name": "Buckeye Junior",
-      "status": "closed",
-      "since": "2026-12-31T08:35:01",
+      "status": "hold",
+      "since": "2026-12-31T09:25:01",
       "seen": "2026-12-31"
      },
      "3342": {
@@ -581,8 +581,8 @@
      },
      "3306": {
       "name": "Memorial Chutes",
-      "status": "closed",
-      "since": "2026-12-31T08:35:01",
+      "status": "hold",
+      "since": "2026-12-31T09:25:01",
       "seen": "2026-12-31"
      },
      "3300": {
@@ -617,8 +617,8 @@
      },
      "3338": {
       "name": "Woodlawn",
-      "status": "closed",
-      "since": "2026-12-31T08:35:01",
+      "status": "hold",
+      "since": "2026-12-31T09:25:01",
       "seen": "2026-12-31"
      },
      "3339": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:20:02",
-   "last_ok_text": "Dec 31 9:20 AM",
+   "last_ok": "2026-12-31T09:25:02",
+   "last_ok_text": "Dec 31 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:20:02",
-   "last_ok_text": "Dec 31 9:20 AM",
+   "last_ok": "2026-12-31T09:25:02",
+   "last_ok_text": "Dec 31 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T09:20:02",
-   "last_ok_text": "Dec 31 9:20 AM",
+   "last_ok": "2026-12-31T09:25:02",
+   "last_ok_text": "Dec 31 9:25 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12822,7 +12822,7 @@
      }
     }
    },
-   "checks": 11
+   "checks": 12
   }
  },
  "last_summary": "2026-12-30",
