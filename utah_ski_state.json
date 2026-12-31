@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T08:30:15",
-   "last_ok_text": "Dec 31 8:30 AM",
+   "last_ok": "2026-12-31T08:35:01",
+   "last_ok_text": "Dec 31 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -511,8 +511,8 @@
      },
      "3328": {
       "name": "SolBright",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3316": {
@@ -553,26 +553,26 @@
      },
      "3330": {
       "name": "Black Forest",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3331": {
       "name": "Boundary Chutes",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3332": {
       "name": "Buckeye Junior",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3342": {
       "name": "Crystal Point",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3310": {
@@ -583,14 +583,14 @@
      },
      "3286": {
       "name": "Honeycomb Return",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3306": {
       "name": "Memorial Chutes",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3300": {
@@ -601,14 +601,14 @@
      },
      "3347": {
       "name": "No Man's Land",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3334": {
       "name": "Prince of Wales",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3301": {
@@ -619,14 +619,14 @@
      },
      "3337": {
       "name": "Voltaire",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3338": {
       "name": "Woodlawn",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3339": {
@@ -643,8 +643,8 @@
      },
      "3320": {
       "name": "Evening Star",
-      "status": "open",
-      "since": "2026-12-26T09:55:01",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3374": {
@@ -655,8 +655,8 @@
      },
      "3375": {
       "name": "Highway to Heaven",
-      "status": "open",
-      "since": "2026-12-31T08:30:15",
+      "status": "closed",
+      "since": "2026-12-31T08:35:01",
       "seen": "2026-12-31"
      },
      "3340": {
@@ -679,8 +679,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T08:30:16",
-   "last_ok_text": "Dec 31 8:30 AM",
+   "last_ok": "2026-12-31T08:35:01",
+   "last_ok_text": "Dec 31 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1872,8 +1872,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T08:30:16",
-   "last_ok_text": "Dec 31 8:30 AM",
+   "last_ok": "2026-12-31T08:35:02",
+   "last_ok_text": "Dec 31 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2738,8 +2738,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T08:30:16",
-   "last_ok_text": "Dec 31 8:30 AM",
+   "last_ok": "2026-12-31T08:35:02",
+   "last_ok_text": "Dec 31 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12312,7 +12312,8 @@
       "opened": "8:30 AM"
      },
      "3328": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3316": {
       "opened": "8:30 AM"
@@ -12330,37 +12331,51 @@
       "opened": "8:30 AM"
      },
      "3330": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3331": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3332": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3342": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3286": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3306": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3347": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3334": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3337": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3338": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
      },
      "3375": {
-      "opened": "8:30 AM"
+      "opened": "8:30 AM",
+      "closed": "8:35 AM"
+     },
+     "3320": {
+      "closed": "8:35 AM"
      }
     }
    },
@@ -12536,7 +12551,7 @@
      }
     }
    },
-   "checks": 1
+   "checks": 2
   }
  },
  "last_summary": "2026-12-30",
