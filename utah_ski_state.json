@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T10:10:01",
-   "last_ok_text": "Dec 31 10:10 AM",
+   "last_ok": "2026-12-31T10:15:00",
+   "last_ok_text": "Dec 31 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -539,8 +539,8 @@
      },
      "3329": {
       "name": "Black Bess",
-      "status": "hold",
-      "since": "2026-12-31T09:45:01",
+      "status": "open",
+      "since": "2026-12-31T10:15:00",
       "seen": "2026-12-31"
      },
      "3330": {
@@ -599,8 +599,8 @@
      },
      "3334": {
       "name": "Prince of Wales",
-      "status": "hold",
-      "since": "2026-12-31T09:45:01",
+      "status": "open",
+      "since": "2026-12-31T10:15:00",
       "seen": "2026-12-31"
      },
      "3301": {
@@ -611,8 +611,8 @@
      },
      "3337": {
       "name": "Voltaire",
-      "status": "hold",
-      "since": "2026-12-31T09:45:01",
+      "status": "open",
+      "since": "2026-12-31T10:15:00",
       "seen": "2026-12-31"
      },
      "3338": {
@@ -671,8 +671,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T10:10:02",
-   "last_ok_text": "Dec 31 10:10 AM",
+   "last_ok": "2026-12-31T10:15:01",
+   "last_ok_text": "Dec 31 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1864,8 +1864,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T10:10:02",
-   "last_ok_text": "Dec 31 10:10 AM",
+   "last_ok": "2026-12-31T10:15:02",
+   "last_ok_text": "Dec 31 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2727,8 +2727,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T10:10:02",
-   "last_ok_text": "Dec 31 10:10 AM",
+   "last_ok": "2026-12-31T10:15:02",
+   "last_ok_text": "Dec 31 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12350,12 +12350,10 @@
       "closed": "8:35 AM"
      },
      "3334": {
-      "opened": "8:30 AM",
-      "closed": "8:35 AM"
+      "opened": "8:30 AM"
      },
      "3337": {
-      "opened": "8:30 AM",
-      "closed": "8:35 AM"
+      "opened": "8:30 AM"
      },
      "3338": {
       "opened": "8:30 AM"
@@ -12367,7 +12365,9 @@
      "3320": {
       "closed": "8:35 AM"
      },
-     "3329": {}
+     "3329": {
+      "opened": "10:15 AM"
+     }
     },
     "gates": {
      "234": {
@@ -12845,7 +12845,7 @@
      }
     }
    },
-   "checks": 21
+   "checks": 22
   }
  },
  "last_summary": "2026-12-30",
