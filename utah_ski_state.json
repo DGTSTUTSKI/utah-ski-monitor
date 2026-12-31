@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T15:30:01",
-   "last_ok_text": "Dec 31 3:30 PM",
+   "last_ok": "2026-12-31T15:35:00",
+   "last_ok_text": "Dec 31 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -119,7 +119,8 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-23T13:10:01",
-      "seen": "2026-12-31"
+      "seen": "2026-12-31",
+      "label": "Scheduled"
      }
     },
     "trails": {
@@ -671,8 +672,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T15:30:02",
-   "last_ok_text": "Dec 31 3:30 PM",
+   "last_ok": "2026-12-31T15:35:01",
+   "last_ok_text": "Dec 31 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -690,8 +691,8 @@
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
       "name": "Peruvian Tunnel",
-      "status": "open",
-      "since": "2026-12-31T09:50:02",
+      "status": "expected",
+      "since": "2026-12-31T15:35:01",
       "seen": "2026-12-31"
      },
      "40cf3fc5-e802-4508-9153-03778dec1e2c": {
@@ -708,14 +709,14 @@
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
       "name": "Mineral Basin",
-      "status": "open",
-      "since": "2026-12-31T09:50:02",
+      "status": "expected",
+      "since": "2026-12-31T15:35:01",
       "seen": "2026-12-31"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
       "name": "Baldy",
-      "status": "open",
-      "since": "2026-12-31T09:50:02",
+      "status": "expected",
+      "since": "2026-12-31T15:35:01",
       "seen": "2026-12-31"
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
@@ -1864,8 +1865,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T15:30:02",
-   "last_ok_text": "Dec 31 3:30 PM",
+   "last_ok": "2026-12-31T15:35:02",
+   "last_ok_text": "Dec 31 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1877,8 +1878,8 @@
      },
      "lift-3": {
       "name": "Supreme",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "lift-4": {
@@ -1903,20 +1904,20 @@
     "gates": {
      "gate-1": {
       "name": "Sugarloaf Pass",
-      "status": "open",
-      "since": "2026-12-31T10:50:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "gate-2": {
       "name": "Keyhole",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "gate-3": {
       "name": "White Cliffs",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "gate-4": {
@@ -2004,9 +2005,9 @@
      },
      "area-12": {
       "name": "Summer Road",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2026-12-31T09:20:02",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      }
     },
@@ -2073,38 +2074,38 @@
      },
      "run-52": {
       "name": "Summer Road",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "run-11": {
       "name": "Challenger",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "run-12": {
       "name": "No. 9 Express",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "run-13": {
       "name": "Sleepy Hollow",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "run-14": {
       "name": "Upper Big Dipper",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "run-15": {
       "name": "Big Dipper",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "run-16": {
@@ -2115,14 +2116,14 @@
      },
      "run-17": {
       "name": "3 Bears",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "run-18": {
       "name": "Vicky's",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "run-53": {
@@ -2199,8 +2200,8 @@
      },
      "run-65": {
       "name": "Upper Sleepy Hollow",
-      "status": "open",
-      "since": "2026-12-31T09:20:02",
+      "status": "closed",
+      "since": "2026-12-31T15:35:02",
       "seen": "2026-12-31"
      },
      "run-66": {
@@ -2727,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2026-12-31T15:30:02",
-   "last_ok_text": "Dec 31 3:30 PM",
+   "last_ok": "2026-12-31T15:35:02",
+   "last_ok_text": "Dec 31 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12411,16 +12412,19 @@
       "opened": "9:00 AM"
      },
      "f832fc30-9e09-4472-a323-4e4af8a5e1ef": {
-      "opened": "9:50 AM"
+      "opened": "9:50 AM",
+      "closed": "3:35 PM"
      },
      "85f8f19f-e003-4e04-a119-b076aa642f7d": {
       "opened": "9:00 AM"
      },
      "d923ba5d-8ae1-4f30-9236-c38fc81e3c83": {
-      "opened": "9:50 AM"
+      "opened": "9:50 AM",
+      "closed": "3:35 PM"
      },
      "5118b2ec-f453-41ac-9217-35971a314258": {
-      "opened": "9:50 AM"
+      "opened": "9:50 AM",
+      "closed": "3:35 PM"
      },
      "15b5ea33-10d6-490d-af0c-f13b0c858206": {
       "opened": "9:00 AM"
@@ -12554,7 +12558,8 @@
       "opened": "9:20 AM"
      },
      "lift-3": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "lift-4": {
       "opened": "9:20 AM"
@@ -12579,16 +12584,20 @@
       "closed": "3:05 PM"
      },
      "area-12": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "gate-2": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "gate-3": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "gate-1": {
-      "opened": "10:50 AM"
+      "opened": "10:50 AM",
+      "closed": "3:35 PM"
      }
     },
     "trails": {
@@ -12623,7 +12632,8 @@
       "opened": "9:20 AM"
      },
      "run-52": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-28": {
       "opened": "9:20 AM"
@@ -12680,25 +12690,32 @@
       "opened": "9:20 AM"
      },
      "run-11": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-12": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-13": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-14": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-15": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-17": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-18": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-53": {
       "opened": "9:20 AM",
@@ -12749,7 +12766,8 @@
       "closed": "3:05 PM"
      },
      "run-65": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "3:35 PM"
      },
      "run-19": {
       "opened": "9:20 AM"
@@ -12927,7 +12945,7 @@
      }
     }
    },
-   "checks": 86
+   "checks": 87
   }
  },
  "last_summary": "2026-12-30",
