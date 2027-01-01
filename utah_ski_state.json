@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:35:01",
-   "last_ok_text": "Jan 01 10:35 AM",
+   "last_ok": "2027-01-01T10:40:01",
+   "last_ok_text": "Jan 01 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -683,8 +683,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:35:02",
-   "last_ok_text": "Jan 01 10:35 AM",
+   "last_ok": "2027-01-01T10:40:02",
+   "last_ok_text": "Jan 01 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -776,8 +776,8 @@
     "gates": {
      "160f2c72-42ab-45c4-ba6e-ee6bca9fb3bd": {
       "name": "Cirque Traverse",
-      "status": "open",
-      "since": "2027-01-01T10:10:02",
+      "status": "closed",
+      "since": "2027-01-01T10:40:02",
       "seen": "2027-01-01"
      },
      "5d2dfb0d-1977-49c6-a078-ddf353f246ba": {
@@ -1876,8 +1876,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:35:02",
-   "last_ok_text": "Jan 01 10:35 AM",
+   "last_ok": "2027-01-01T10:40:03",
+   "last_ok_text": "Jan 01 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2739,8 +2739,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:35:02",
-   "last_ok_text": "Jan 01 10:35 AM",
+   "last_ok": "2027-01-01T10:40:03",
+   "last_ok_text": "Jan 01 10:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12505,7 +12505,8 @@
     },
     "gates": {
      "160f2c72-42ab-45c4-ba6e-ee6bca9fb3bd": {
-      "opened": "10:10 AM"
+      "opened": "10:10 AM",
+      "closed": "10:40 AM"
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
       "opened": "10:10 AM"
@@ -12966,7 +12967,7 @@
      }
     }
    },
-   "checks": 26
+   "checks": 27
   }
  },
  "last_summary": "2026-12-31",
