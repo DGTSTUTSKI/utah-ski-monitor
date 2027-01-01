@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:35:00",
-   "last_ok_text": "Jan 01 9:35 AM",
+   "last_ok": "2027-01-01T09:40:01",
+   "last_ok_text": "Jan 01 9:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -540,10 +540,9 @@
      },
      "3281": {
       "name": "Summit Access West",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2027-01-01T09:40:01",
+      "seen": "2027-01-01"
      },
      "3318": {
       "name": "Timberline",
@@ -692,8 +691,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:35:02",
-   "last_ok_text": "Jan 01 9:35 AM",
+   "last_ok": "2027-01-01T09:40:02",
+   "last_ok_text": "Jan 01 9:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1885,8 +1884,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:35:02",
-   "last_ok_text": "Jan 01 9:35 AM",
+   "last_ok": "2027-01-01T09:40:02",
+   "last_ok_text": "Jan 01 9:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1898,8 +1897,8 @@
      },
      "lift-3": {
       "name": "Supreme",
-      "status": "closed",
-      "since": "2026-12-31T15:35:02",
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
       "seen": "2027-01-01"
      },
      "lift-4": {
@@ -2103,32 +2102,32 @@
      },
      "run-11": {
       "name": "Challenger",
-      "status": "closed",
-      "since": "2026-12-31T15:35:02",
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
       "seen": "2027-01-01"
      },
      "run-12": {
       "name": "No. 9 Express",
-      "status": "closed",
-      "since": "2026-12-31T15:35:02",
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
       "seen": "2027-01-01"
      },
      "run-13": {
       "name": "Sleepy Hollow",
-      "status": "closed",
-      "since": "2026-12-31T15:35:02",
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
       "seen": "2027-01-01"
      },
      "run-14": {
       "name": "Upper Big Dipper",
-      "status": "closed",
-      "since": "2026-12-31T15:35:02",
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
       "seen": "2027-01-01"
      },
      "run-15": {
       "name": "Big Dipper",
-      "status": "closed",
-      "since": "2026-12-31T15:35:02",
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
       "seen": "2027-01-01"
      },
      "run-16": {
@@ -2139,14 +2138,14 @@
      },
      "run-17": {
       "name": "3 Bears",
-      "status": "closed",
-      "since": "2026-12-31T15:35:02",
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
       "seen": "2027-01-01"
      },
      "run-18": {
       "name": "Vicky's",
-      "status": "closed",
-      "since": "2026-12-31T15:35:02",
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
       "seen": "2027-01-01"
      },
      "run-53": {
@@ -2223,8 +2222,8 @@
      },
      "run-65": {
       "name": "Upper Sleepy Hollow",
-      "status": "closed",
-      "since": "2026-12-31T15:35:02",
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
       "seen": "2027-01-01"
      },
      "run-66": {
@@ -2751,8 +2750,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:35:02",
-   "last_ok_text": "Jan 01 9:35 AM",
+   "last_ok": "2027-01-01T09:40:02",
+   "last_ok_text": "Jan 01 9:40 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2776,10 +2775,9 @@
      },
      "n:great western express": {
       "name": "Great Western Express",
-      "status": "hold",
-      "since": "2027-01-01T09:15:02",
-      "seen": "2027-01-01",
-      "label": "Delayed"
+      "status": "open",
+      "since": "2027-01-01T09:40:02",
+      "seen": "2027-01-01"
      },
      "n:majestic": {
       "name": "Majestic",
@@ -12469,7 +12467,7 @@
       "closed": "8:30 AM"
      },
      "3281": {
-      "closed": "8:30 AM"
+      "opened": "9:40 AM"
      },
      "3319": {
       "closed": "8:30 AM"
@@ -12589,6 +12587,9 @@
      },
      "lift-6": {
       "opened": "9:25 AM"
+     },
+     "lift-3": {
+      "opened": "9:40 AM"
      }
     },
     "gates": {
@@ -12827,6 +12828,30 @@
      },
      "run-118": {
       "opened": "9:25 AM"
+     },
+     "run-11": {
+      "opened": "9:40 AM"
+     },
+     "run-12": {
+      "opened": "9:40 AM"
+     },
+     "run-13": {
+      "opened": "9:40 AM"
+     },
+     "run-14": {
+      "opened": "9:40 AM"
+     },
+     "run-15": {
+      "opened": "9:40 AM"
+     },
+     "run-17": {
+      "opened": "9:40 AM"
+     },
+     "run-18": {
+      "opened": "9:40 AM"
+     },
+     "run-65": {
+      "opened": "9:40 AM"
      }
     }
    },
@@ -12842,8 +12867,7 @@
       "opened": "9:05 AM"
      },
      "n:great western express": {
-      "opened": "9:05 AM",
-      "closed": "9:15 AM"
+      "opened": "9:05 AM"
      },
      "n:majestic": {
       "opened": "9:05 AM"
@@ -12859,7 +12883,7 @@
      }
     }
    },
-   "checks": 14
+   "checks": 15
   }
  },
  "last_summary": "2026-12-31",
