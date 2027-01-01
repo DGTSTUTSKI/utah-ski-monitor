@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:40:01",
-   "last_ok_text": "Jan 01 9:40 AM",
+   "last_ok": "2027-01-01T09:45:01",
+   "last_ok_text": "Jan 01 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -691,8 +691,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:40:02",
-   "last_ok_text": "Jan 01 9:40 AM",
+   "last_ok": "2027-01-01T09:45:02",
+   "last_ok_text": "Jan 01 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -746,8 +746,8 @@
      },
      "30edfb36-1bf4-48ed-9faf-2abe98574eea": {
       "name": "Gad 2",
-      "status": "open",
-      "since": "2027-01-01T09:20:01",
+      "status": "hold",
+      "since": "2027-01-01T09:45:02",
       "seen": "2027-01-01"
      },
      "d17c601d-a1e2-4abb-bf7b-e1039a9dbc6a": {
@@ -1884,8 +1884,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:40:02",
-   "last_ok_text": "Jan 01 9:40 AM",
+   "last_ok": "2027-01-01T09:45:02",
+   "last_ok_text": "Jan 01 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2750,8 +2750,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:40:02",
-   "last_ok_text": "Jan 01 9:40 AM",
+   "last_ok": "2027-01-01T09:45:02",
+   "last_ok_text": "Jan 01 9:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12499,7 +12499,8 @@
       "opened": "9:20 AM"
      },
      "30edfb36-1bf4-48ed-9faf-2abe98574eea": {
-      "opened": "9:20 AM"
+      "opened": "9:20 AM",
+      "closed": "9:45 AM"
      },
      "d17c601d-a1e2-4abb-bf7b-e1039a9dbc6a": {
       "opened": "9:20 AM"
@@ -12883,7 +12884,7 @@
      }
     }
    },
-   "checks": 15
+   "checks": 16
   }
  },
  "last_summary": "2026-12-31",
