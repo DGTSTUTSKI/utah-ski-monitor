@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:05:01",
-   "last_ok_text": "Jan 01 10:05 AM",
+   "last_ok": "2027-01-01T10:10:01",
+   "last_ok_text": "Jan 01 10:10 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -691,8 +691,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:05:02",
-   "last_ok_text": "Jan 01 10:05 AM",
+   "last_ok": "2027-01-01T10:10:02",
+   "last_ok_text": "Jan 01 10:10 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -784,8 +784,8 @@
     "gates": {
      "160f2c72-42ab-45c4-ba6e-ee6bca9fb3bd": {
       "name": "Cirque Traverse",
-      "status": "hold",
-      "since": "2027-01-01T09:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "5d2dfb0d-1977-49c6-a078-ddf353f246ba": {
@@ -796,8 +796,8 @@
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
       "name": "High Baldy",
-      "status": "hold",
-      "since": "2027-01-01T09:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
@@ -808,8 +808,8 @@
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
       "name": "Peruvian Gulch",
-      "status": "hold",
-      "since": "2027-01-01T09:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "33c50988-831d-4f57-9454-02117fdcaf7e": {
@@ -840,8 +840,8 @@
      },
      "16111a9d-f5df-45b4-9447-a82ff1324570": {
       "name": "Alice Avenue",
-      "status": "open",
-      "since": "2026-12-21T10:45:01",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "8c497b27-17d4-41bf-a168-65cb4662f86c": {
@@ -858,8 +858,8 @@
      },
      "c438b247-ad5c-4f31-9472-31c8b605590e": {
       "name": "Bananas",
-      "status": "open",
-      "since": "2026-12-15T11:04:38",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "b4696d92-ba78-4f0d-b455-0f4cd1c7ce03": {
@@ -912,8 +912,8 @@
      },
      "d8f7d983-10a7-4fec-89c0-cb0a667cd583": {
       "name": "Black Forest",
-      "status": "open",
-      "since": "2026-12-15T12:27:57",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "c8530900-c01b-4c0b-8dd9-6e1e3586cee4": {
@@ -924,8 +924,8 @@
      },
      "3979e1eb-bf2c-41a8-94af-3f39e6ad07d9": {
       "name": "Blackjack Traverse",
-      "status": "closed",
-      "since": "2026-12-30T08:50:01",
+      "status": "open",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "211c4172-e364-4d37-aaa5-5e6abae3576d": {
@@ -960,8 +960,8 @@
      },
      "f4c3b07f-6657-4160-bdcc-4262a8cf306e": {
       "name": "Lazy Susan",
-      "status": "open",
-      "since": "2026-12-22T12:10:02",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "abb658af-a06d-497a-b084-aafebdf080f1": {
@@ -1044,8 +1044,8 @@
      },
      "49007e2a-0256-471d-9660-698c2f46f7dc": {
       "name": "Election",
-      "status": "open",
-      "since": "2026-12-15T11:04:38",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "c025febe-41f7-4527-937f-654b4a49d6c7": {
@@ -1062,14 +1062,14 @@
      },
      "416f9491-5691-4a90-96a5-7c1617400d45": {
       "name": "Low Saddle",
-      "status": "open",
-      "since": "2026-12-30T08:55:01",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "2e347471-3caf-43b9-9e52-e7a4b7dc6e1f": {
       "name": "Exit Gully",
-      "status": "open",
-      "since": "2026-12-30T08:55:01",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "d3a79930-4331-455f-bc9b-c9a6a382df05": {
@@ -1116,14 +1116,14 @@
      },
      "1cbaaa7d-a146-4bde-b903-40b4ee553e3c": {
       "name": "Ted's Bowl",
-      "status": "open",
-      "since": "2026-12-30T08:55:01",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "e5bca704-3bd2-46d6-9ec1-db40fbfe5c12": {
       "name": "Upper Tiger Tail",
-      "status": "open",
-      "since": "2026-12-30T08:55:01",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "fd53e3cd-b168-478a-bc82-f8e2dd95e768": {
@@ -1134,8 +1134,8 @@
      },
      "81122b63-9de2-4ea0-94f2-e69dad412b3f": {
       "name": "Mozzarella Bowl",
-      "status": "open",
-      "since": "2026-12-30T08:55:01",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "44928707-d264-434c-b5f5-d6ceee2aa2bf": {
@@ -1152,8 +1152,8 @@
      },
      "6d0cf6bc-d453-44f0-9f65-f4c182d3743f": {
       "name": "Lower Tiger Tail",
-      "status": "open",
-      "since": "2026-12-30T08:55:01",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      },
      "caf1c104-65e3-4342-8b78-7017d2797222": {
@@ -1872,8 +1872,8 @@
      },
      "3242a94a-3bb8-4886-ac0f-5be08beb363e": {
       "name": "The Fin",
-      "status": "open",
-      "since": "2026-12-30T08:55:01",
+      "status": "closed",
+      "since": "2027-01-01T10:10:02",
       "seen": "2027-01-01"
      }
     }
@@ -1884,8 +1884,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:05:02",
-   "last_ok_text": "Jan 01 10:05 AM",
+   "last_ok": "2027-01-01T10:10:02",
+   "last_ok_text": "Jan 01 10:10 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2750,8 +2750,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:05:02",
-   "last_ok_text": "Jan 01 10:05 AM",
+   "last_ok": "2027-01-01T10:10:02",
+   "last_ok_text": "Jan 01 10:10 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12512,16 +12512,16 @@
     },
     "gates": {
      "160f2c72-42ab-45c4-ba6e-ee6bca9fb3bd": {
-      "closed": "8:30 AM"
+      "opened": "10:10 AM"
      },
      "d7e05482-c761-432c-8865-325194f4323e": {
-      "closed": "8:30 AM"
+      "opened": "10:10 AM"
      },
      "d2272159-05b3-49ee-b076-c75d98324920": {
       "closed": "8:30 AM"
      },
      "b821409c-661a-4e14-b44e-4cce05fd17e6": {
-      "closed": "8:30 AM"
+      "opened": "10:10 AM"
      },
      "d1560c28-c08a-46d5-a980-8329c903601d": {
       "closed": "8:30 AM"
@@ -12572,6 +12572,45 @@
      },
      "6be429d1-e807-421d-9dae-068ef0182e7d": {
       "closed": "8:30 AM"
+     },
+     "16111a9d-f5df-45b4-9447-a82ff1324570": {
+      "closed": "10:10 AM"
+     },
+     "c438b247-ad5c-4f31-9472-31c8b605590e": {
+      "closed": "10:10 AM"
+     },
+     "d8f7d983-10a7-4fec-89c0-cb0a667cd583": {
+      "closed": "10:10 AM"
+     },
+     "3979e1eb-bf2c-41a8-94af-3f39e6ad07d9": {
+      "opened": "10:10 AM"
+     },
+     "f4c3b07f-6657-4160-bdcc-4262a8cf306e": {
+      "closed": "10:10 AM"
+     },
+     "49007e2a-0256-471d-9660-698c2f46f7dc": {
+      "closed": "10:10 AM"
+     },
+     "416f9491-5691-4a90-96a5-7c1617400d45": {
+      "closed": "10:10 AM"
+     },
+     "2e347471-3caf-43b9-9e52-e7a4b7dc6e1f": {
+      "closed": "10:10 AM"
+     },
+     "1cbaaa7d-a146-4bde-b903-40b4ee553e3c": {
+      "closed": "10:10 AM"
+     },
+     "e5bca704-3bd2-46d6-9ec1-db40fbfe5c12": {
+      "closed": "10:10 AM"
+     },
+     "81122b63-9de2-4ea0-94f2-e69dad412b3f": {
+      "closed": "10:10 AM"
+     },
+     "6d0cf6bc-d453-44f0-9f65-f4c182d3743f": {
+      "closed": "10:10 AM"
+     },
+     "3242a94a-3bb8-4886-ac0f-5be08beb363e": {
+      "closed": "10:10 AM"
      }
     }
    },
@@ -12884,7 +12923,7 @@
      }
     }
    },
-   "checks": 20
+   "checks": 21
   }
  },
  "last_summary": "2026-12-31",
