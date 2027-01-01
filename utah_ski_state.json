@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T08:30:18",
-   "last_ok_text": "Jan 01 8:30 AM",
+   "last_ok": "2027-01-01T08:35:01",
+   "last_ok_text": "Jan 01 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -704,8 +704,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T08:30:19",
-   "last_ok_text": "Jan 01 8:30 AM",
+   "last_ok": "2027-01-01T08:35:02",
+   "last_ok_text": "Jan 01 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1897,8 +1897,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T08:30:20",
-   "last_ok_text": "Jan 01 8:30 AM",
+   "last_ok": "2027-01-01T08:35:02",
+   "last_ok_text": "Jan 01 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1968,11 +1968,10 @@
      },
      "area-14": {
       "name": "Main Street",
-      "status": "expected",
+      "status": "closed",
       "kind": "area",
-      "since": "2027-01-01T08:30:20",
-      "seen": "2027-01-01",
-      "label": "scheduled"
+      "since": "2027-01-01T08:35:02",
+      "seen": "2027-01-01"
      },
      "area-2": {
       "name": "Ballroom",
@@ -2767,8 +2766,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T08:30:20",
-   "last_ok_text": "Jan 01 8:30 AM",
+   "last_ok": "2027-01-01T08:35:03",
+   "last_ok_text": "Jan 01 8:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12772,7 +12771,7 @@
      }
     }
    },
-   "checks": 1
+   "checks": 2
   }
  },
  "last_summary": "2026-12-31",
