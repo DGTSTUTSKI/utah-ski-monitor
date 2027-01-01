@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:55:00",
-   "last_ok_text": "Jan 01 10:55 AM",
+   "last_ok": "2027-01-01T11:00:01",
+   "last_ok_text": "Jan 01 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -683,8 +683,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:55:02",
-   "last_ok_text": "Jan 01 10:55 AM",
+   "last_ok": "2027-01-01T11:00:02",
+   "last_ok_text": "Jan 01 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1300,8 +1300,8 @@
      },
      "bdca8044-421c-457b-a10c-a7298fb4ed7e": {
       "name": "Sneaky Pete",
-      "status": "open",
-      "since": "2026-12-13T09:43:36",
+      "status": "closed",
+      "since": "2027-01-01T11:00:02",
       "seen": "2027-01-01"
      },
      "a06f00dc-62a7-4a60-b13c-44bd8be77d82": {
@@ -1876,8 +1876,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:55:02",
-   "last_ok_text": "Jan 01 10:55 AM",
+   "last_ok": "2027-01-01T11:00:03",
+   "last_ok_text": "Jan 01 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2739,8 +2739,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:55:02",
-   "last_ok_text": "Jan 01 10:55 AM",
+   "last_ok": "2027-01-01T11:00:06",
+   "last_ok_text": "Jan 01 11:00 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12650,6 +12650,9 @@
      },
      "d52bafd6-efb7-4bc6-8890-507cb5b6bf05": {
       "closed": "10:45 AM"
+     },
+     "bdca8044-421c-457b-a10c-a7298fb4ed7e": {
+      "closed": "11:00 AM"
      }
     }
    },
@@ -13012,7 +13015,7 @@
      }
     }
    },
-   "checks": 30
+   "checks": 31
   }
  },
  "last_summary": "2026-12-31",
