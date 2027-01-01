@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:10:01",
-   "last_ok_text": "Jan 01 10:10 AM",
+   "last_ok": "2027-01-01T10:15:00",
+   "last_ok_text": "Jan 01 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -42,10 +42,9 @@
      },
      "539": {
       "name": "Powderhorn II",
-      "status": "expected",
-      "since": "2026-12-31T16:05:00",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2027-01-01T10:15:00",
+      "seen": "2027-01-01"
      },
      "537": {
       "name": "Apex Express",
@@ -193,24 +192,21 @@
      },
      "3304": {
       "name": "Concord",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2027-01-01T10:15:00",
+      "seen": "2027-01-01"
      },
      "3305": {
       "name": "Diamond Lane",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2027-01-01T10:15:00",
+      "seen": "2027-01-01"
      },
      "3302": {
       "name": "Eagle Ridge",
-      "status": "expected",
-      "since": "2027-01-01T09:15:00",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2027-01-01T10:15:00",
+      "seen": "2027-01-01"
      },
      "3278": {
       "name": "Fleet Street",
@@ -280,17 +276,15 @@
      },
      "3307": {
       "name": "Paradise",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2027-01-01T10:15:00",
+      "seen": "2027-01-01"
      },
      "3308": {
       "name": "Paradise Lost",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2027-01-01T10:15:00",
+      "seen": "2027-01-01"
      },
      "3288": {
       "name": "Post Card",
@@ -300,10 +294,9 @@
      },
      "3296": {
       "name": "Rhapsody",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2027-01-01T10:15:00",
+      "seen": "2027-01-01"
      },
      "4347": {
       "name": "Rumble Lower",
@@ -373,10 +366,9 @@
      },
      "3309": {
       "name": "Vertigo",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "open",
+      "since": "2027-01-01T10:15:00",
+      "seen": "2027-01-01"
      },
      "3283": {
       "name": "Wall Street",
@@ -691,8 +683,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:10:02",
-   "last_ok_text": "Jan 01 10:10 AM",
+   "last_ok": "2027-01-01T10:15:01",
+   "last_ok_text": "Jan 01 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1884,8 +1876,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:10:02",
-   "last_ok_text": "Jan 01 10:10 AM",
+   "last_ok": "2027-01-01T10:15:02",
+   "last_ok_text": "Jan 01 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2750,8 +2742,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:10:02",
-   "last_ok_text": "Jan 01 10:10 AM",
+   "last_ok": "2027-01-01T10:15:02",
+   "last_ok_text": "Jan 01 10:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12411,6 +12403,9 @@
      },
      "540": {
       "opened": "9:05 AM"
+     },
+     "539": {
+      "opened": "10:15 AM"
      }
     },
     "trails": {
@@ -12421,14 +12416,13 @@
       "opened": "9:05 AM"
      },
      "3304": {
-      "closed": "8:30 AM"
+      "opened": "10:15 AM"
      },
      "3305": {
-      "closed": "8:30 AM"
+      "opened": "10:15 AM"
      },
      "3302": {
-      "opened": "9:05 AM",
-      "closed": "9:15 AM"
+      "opened": "9:05 AM"
      },
      "3278": {
       "opened": "9:05 AM"
@@ -12437,19 +12431,19 @@
       "opened": "9:05 AM"
      },
      "3307": {
-      "closed": "8:30 AM"
+      "opened": "10:15 AM"
      },
      "3308": {
-      "closed": "8:30 AM"
+      "opened": "10:15 AM"
      },
      "3296": {
-      "closed": "8:30 AM"
+      "opened": "10:15 AM"
      },
      "3282": {
       "opened": "9:05 AM"
      },
      "3309": {
-      "closed": "8:30 AM"
+      "opened": "10:15 AM"
      },
      "3283": {
       "opened": "9:05 AM"
@@ -12923,7 +12917,7 @@
      }
     }
    },
-   "checks": 21
+   "checks": 22
   }
  },
  "last_summary": "2026-12-31",
