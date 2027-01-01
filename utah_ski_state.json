@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T15:30:00",
-   "last_ok_text": "Jan 01 3:30 PM",
+   "last_ok": "2027-01-01T15:35:01",
+   "last_ok_text": "Jan 01 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -120,7 +120,8 @@
       "status": "open",
       "kind": "area",
       "since": "2026-12-23T13:10:01",
-      "seen": "2027-01-01"
+      "seen": "2027-01-01",
+      "label": "Scheduled"
      }
     },
     "trails": {
@@ -683,8 +684,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T15:30:00",
-   "last_ok_text": "Jan 01 3:30 PM",
+   "last_ok": "2027-01-01T15:35:01",
+   "last_ok_text": "Jan 01 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1876,8 +1877,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T15:30:01",
-   "last_ok_text": "Jan 01 3:30 PM",
+   "last_ok": "2027-01-01T15:35:01",
+   "last_ok_text": "Jan 01 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1889,8 +1890,8 @@
      },
      "lift-3": {
       "name": "Supreme",
-      "status": "open",
-      "since": "2027-01-01T09:40:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "lift-4": {
@@ -1988,9 +1989,9 @@
      },
      "area-8": {
       "name": "Rock N' Roll",
-      "status": "open",
+      "status": "closed",
       "kind": "area",
-      "since": "2027-01-01T10:30:02",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "area-9": {
@@ -2091,50 +2092,50 @@
      },
      "run-11": {
       "name": "Challenger",
-      "status": "open",
-      "since": "2027-01-01T09:40:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "run-12": {
       "name": "No. 9 Express",
-      "status": "open",
-      "since": "2027-01-01T09:40:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "run-13": {
       "name": "Sleepy Hollow",
-      "status": "open",
-      "since": "2027-01-01T09:40:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "run-14": {
       "name": "Upper Big Dipper",
-      "status": "open",
-      "since": "2027-01-01T09:40:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "run-15": {
       "name": "Big Dipper",
-      "status": "open",
-      "since": "2027-01-01T09:40:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "run-16": {
       "name": "Rock N' Roll",
-      "status": "open",
-      "since": "2027-01-01T10:30:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "run-17": {
       "name": "3 Bears",
-      "status": "open",
-      "since": "2027-01-01T09:40:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "run-18": {
       "name": "Vicky's",
-      "status": "open",
-      "since": "2027-01-01T09:40:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "run-53": {
@@ -2211,8 +2212,8 @@
      },
      "run-65": {
       "name": "Upper Sleepy Hollow",
-      "status": "open",
-      "since": "2027-01-01T09:40:02",
+      "status": "closed",
+      "since": "2027-01-01T15:35:01",
       "seen": "2027-01-01"
      },
      "run-66": {
@@ -2739,8 +2740,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T15:30:01",
-   "last_ok_text": "Jan 01 3:30 PM",
+   "last_ok": "2027-01-01T15:35:02",
+   "last_ok_text": "Jan 01 3:35 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12677,7 +12678,8 @@
       "opened": "9:25 AM"
      },
      "lift-3": {
-      "opened": "9:40 AM"
+      "opened": "9:40 AM",
+      "closed": "3:35 PM"
      }
     },
     "gates": {
@@ -12689,7 +12691,8 @@
       "opened": "10:35 AM"
      },
      "area-8": {
-      "opened": "10:30 AM"
+      "opened": "10:30 AM",
+      "closed": "3:35 PM"
      },
      "area-9": {
       "opened": "10:35 AM",
@@ -12928,31 +12931,40 @@
       "opened": "9:25 AM"
      },
      "run-11": {
-      "opened": "9:40 AM"
+      "opened": "9:40 AM",
+      "closed": "3:35 PM"
      },
      "run-12": {
-      "opened": "9:40 AM"
+      "opened": "9:40 AM",
+      "closed": "3:35 PM"
      },
      "run-13": {
-      "opened": "9:40 AM"
+      "opened": "9:40 AM",
+      "closed": "3:35 PM"
      },
      "run-14": {
-      "opened": "9:40 AM"
+      "opened": "9:40 AM",
+      "closed": "3:35 PM"
      },
      "run-15": {
-      "opened": "9:40 AM"
+      "opened": "9:40 AM",
+      "closed": "3:35 PM"
      },
      "run-17": {
-      "opened": "9:40 AM"
+      "opened": "9:40 AM",
+      "closed": "3:35 PM"
      },
      "run-18": {
-      "opened": "9:40 AM"
+      "opened": "9:40 AM",
+      "closed": "3:35 PM"
      },
      "run-65": {
-      "opened": "9:40 AM"
+      "opened": "9:40 AM",
+      "closed": "3:35 PM"
      },
      "run-16": {
-      "opened": "10:30 AM"
+      "opened": "10:30 AM",
+      "closed": "3:35 PM"
      },
      "run-53": {
       "opened": "10:35 AM",
@@ -13035,7 +13047,7 @@
      }
     }
    },
-   "checks": 86
+   "checks": 87
   }
  },
  "last_summary": "2026-12-31",
