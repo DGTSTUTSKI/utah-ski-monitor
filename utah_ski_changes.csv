@@ -7625,3 +7625,6 @@
 2027-01-01 09:05:02,Brighton,lifts,Milly Express,expected,open,
 2027-01-01 09:05:02,Brighton,lifts,Porcupine,expected,open,
 2027-01-01 09:05:02,Brighton,lifts,Snake Creek,expected,open,
+2027-01-01 09:15:00,Solitude,trails,Eagle Ridge,open,expected,Pending Avalanche Mitigation
+2027-01-01 09:15:02,Brighton,lifts,Great Western Express,open,hold,Delayed
+2027-01-01 09:15:02,Brighton,lifts,Milly Express,open,hold,Delayed

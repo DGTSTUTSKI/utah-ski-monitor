@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:10:01",
-   "last_ok_text": "Jan 01 9:10 AM",
+   "last_ok": "2027-01-01T09:15:00",
+   "last_ok_text": "Jan 01 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -207,9 +207,10 @@
      },
      "3302": {
       "name": "Eagle Ridge",
-      "status": "open",
-      "since": "2027-01-01T09:05:00",
-      "seen": "2027-01-01"
+      "status": "expected",
+      "since": "2027-01-01T09:15:00",
+      "seen": "2027-01-01",
+      "label": "Pending Avalanche Mitigation"
      },
      "3278": {
       "name": "Fleet Street",
@@ -691,8 +692,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:10:02",
-   "last_ok_text": "Jan 01 9:10 AM",
+   "last_ok": "2027-01-01T09:15:01",
+   "last_ok_text": "Jan 01 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1884,8 +1885,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:10:02",
-   "last_ok_text": "Jan 01 9:10 AM",
+   "last_ok": "2027-01-01T09:15:02",
+   "last_ok_text": "Jan 01 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2753,8 +2754,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T09:10:02",
-   "last_ok_text": "Jan 01 9:10 AM",
+   "last_ok": "2027-01-01T09:15:02",
+   "last_ok_text": "Jan 01 9:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2778,9 +2779,10 @@
      },
      "n:great western express": {
       "name": "Great Western Express",
-      "status": "open",
-      "since": "2027-01-01T09:05:02",
-      "seen": "2027-01-01"
+      "status": "hold",
+      "since": "2027-01-01T09:15:02",
+      "seen": "2027-01-01",
+      "label": "Delayed"
      },
      "n:majestic": {
       "name": "Majestic",
@@ -2790,9 +2792,10 @@
      },
      "n:milly express": {
       "name": "Milly Express",
-      "status": "open",
-      "since": "2027-01-01T09:05:02",
-      "seen": "2027-01-01"
+      "status": "hold",
+      "since": "2027-01-01T09:15:02",
+      "seen": "2027-01-01",
+      "label": "Delayed"
      },
      "n:porcupine": {
       "name": "Porcupine",
@@ -12430,7 +12433,8 @@
       "closed": "8:30 AM"
      },
      "3302": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "9:15 AM"
      },
      "3278": {
       "opened": "9:05 AM"
@@ -12758,13 +12762,15 @@
       "opened": "9:05 AM"
      },
      "n:great western express": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "9:15 AM"
      },
      "n:majestic": {
       "opened": "9:05 AM"
      },
      "n:milly express": {
-      "opened": "9:05 AM"
+      "opened": "9:05 AM",
+      "closed": "9:15 AM"
      },
      "n:porcupine": {
       "opened": "9:05 AM"
@@ -12774,7 +12780,7 @@
      }
     }
    },
-   "checks": 9
+   "checks": 10
   }
  },
  "last_summary": "2026-12-31",
