@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:30:01",
-   "last_ok_text": "Jan 01 10:30 AM",
+   "last_ok": "2027-01-01T10:35:01",
+   "last_ok_text": "Jan 01 10:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -683,8 +683,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:30:02",
-   "last_ok_text": "Jan 01 10:30 AM",
+   "last_ok": "2027-01-01T10:35:02",
+   "last_ok_text": "Jan 01 10:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1876,8 +1876,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:30:02",
-   "last_ok_text": "Jan 01 10:30 AM",
+   "last_ok": "2027-01-01T10:35:02",
+   "last_ok_text": "Jan 01 10:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1967,11 +1967,10 @@
      },
      "area-4": {
       "name": "EBT/East Baldy Traverse",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2027-01-01T08:30:20",
-      "seen": "2027-01-01",
-      "label": "scheduled"
+      "since": "2027-01-01T10:35:02",
+      "seen": "2027-01-01"
      },
      "area-5": {
       "name": "Devil's Castle",
@@ -1996,19 +1995,17 @@
      },
      "area-9": {
       "name": "Catherine's Area",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2027-01-01T08:30:20",
-      "seen": "2027-01-01",
-      "label": "scheduled"
+      "since": "2027-01-01T10:35:02",
+      "seen": "2027-01-01"
      },
      "area-10": {
       "name": "Supreme Bowl",
-      "status": "expected",
+      "status": "open",
       "kind": "area",
-      "since": "2027-01-01T08:30:20",
-      "seen": "2027-01-01",
-      "label": "scheduled"
+      "since": "2027-01-01T10:35:02",
+      "seen": "2027-01-01"
      },
      "area-11": {
       "name": "East Castle",
@@ -2142,74 +2139,74 @@
      },
      "run-53": {
       "name": "Catherine's Outrun",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-54": {
       "name": "Last Chance",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-55": {
       "name": "Snowshoe Hill",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-56": {
       "name": "Sunset",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-57": {
       "name": "So Long",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-58": {
       "name": "Sidewinder",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-59": {
       "name": "Back Forty",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-60": {
       "name": "Spiney Chutes",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-61": {
       "name": "Piney Glade",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-62": {
       "name": "Supreme Challenge",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-63": {
       "name": "Hammer Head",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-64": {
       "name": "Aviary",
-      "status": "closed",
-      "since": "2026-12-31T15:05:02",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-65": {
@@ -2268,8 +2265,8 @@
      },
      "run-24": {
       "name": "East Baldy Traverse (EBT)",
-      "status": "closed",
-      "since": "2026-12-30T08:30:05",
+      "status": "open",
+      "since": "2027-01-01T10:35:02",
       "seen": "2027-01-01"
      },
      "run-25": {
@@ -2742,8 +2739,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:30:02",
-   "last_ok_text": "Jan 01 10:30 AM",
+   "last_ok": "2027-01-01T10:35:02",
+   "last_ok_text": "Jan 01 10:35 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12633,12 +12630,18 @@
       "opened": "9:25 AM"
      },
      "area-14": {},
-     "area-4": {},
+     "area-4": {
+      "opened": "10:35 AM"
+     },
      "area-8": {
       "opened": "10:30 AM"
      },
-     "area-9": {},
-     "area-10": {},
+     "area-9": {
+      "opened": "10:35 AM"
+     },
+     "area-10": {
+      "opened": "10:35 AM"
+     },
      "area-12": {},
      "gate-4": {
       "opened": "9:25 AM"
@@ -12893,6 +12896,45 @@
      },
      "run-16": {
       "opened": "10:30 AM"
+     },
+     "run-53": {
+      "opened": "10:35 AM"
+     },
+     "run-54": {
+      "opened": "10:35 AM"
+     },
+     "run-55": {
+      "opened": "10:35 AM"
+     },
+     "run-56": {
+      "opened": "10:35 AM"
+     },
+     "run-57": {
+      "opened": "10:35 AM"
+     },
+     "run-58": {
+      "opened": "10:35 AM"
+     },
+     "run-59": {
+      "opened": "10:35 AM"
+     },
+     "run-60": {
+      "opened": "10:35 AM"
+     },
+     "run-61": {
+      "opened": "10:35 AM"
+     },
+     "run-62": {
+      "opened": "10:35 AM"
+     },
+     "run-63": {
+      "opened": "10:35 AM"
+     },
+     "run-64": {
+      "opened": "10:35 AM"
+     },
+     "run-24": {
+      "opened": "10:35 AM"
      }
     }
    },
@@ -12924,7 +12966,7 @@
      }
     }
    },
-   "checks": 25
+   "checks": 26
   }
  },
  "last_summary": "2026-12-31",
