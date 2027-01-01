@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T11:10:01",
-   "last_ok_text": "Jan 01 11:10 AM",
+   "last_ok": "2027-01-01T11:15:00",
+   "last_ok_text": "Jan 01 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -683,8 +683,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T11:10:02",
-   "last_ok_text": "Jan 01 11:10 AM",
+   "last_ok": "2027-01-01T11:15:01",
+   "last_ok_text": "Jan 01 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -832,8 +832,8 @@
      },
      "16111a9d-f5df-45b4-9447-a82ff1324570": {
       "name": "Alice Avenue",
-      "status": "closed",
-      "since": "2027-01-01T10:10:02",
+      "status": "open",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "8c497b27-17d4-41bf-a168-65cb4662f86c": {
@@ -850,14 +850,14 @@
      },
      "c438b247-ad5c-4f31-9472-31c8b605590e": {
       "name": "Bananas",
-      "status": "closed",
-      "since": "2027-01-01T10:10:02",
+      "status": "open",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "b4696d92-ba78-4f0d-b455-0f4cd1c7ce03": {
       "name": "Barry Barry Steep",
-      "status": "closed",
-      "since": "2027-01-01T10:45:02",
+      "status": "open",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "925bd7cb-78b9-4ec3-a358-23e772fd2bf6": {
@@ -904,8 +904,8 @@
      },
      "d8f7d983-10a7-4fec-89c0-cb0a667cd583": {
       "name": "Black Forest",
-      "status": "closed",
-      "since": "2027-01-01T10:10:02",
+      "status": "open",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "c8530900-c01b-4c0b-8dd9-6e1e3586cee4": {
@@ -952,8 +952,8 @@
      },
      "f4c3b07f-6657-4160-bdcc-4262a8cf306e": {
       "name": "Lazy Susan",
-      "status": "closed",
-      "since": "2027-01-01T10:10:02",
+      "status": "open",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "abb658af-a06d-497a-b084-aafebdf080f1": {
@@ -1036,8 +1036,8 @@
      },
      "49007e2a-0256-471d-9660-698c2f46f7dc": {
       "name": "Election",
-      "status": "closed",
-      "since": "2027-01-01T10:10:02",
+      "status": "open",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "c025febe-41f7-4527-937f-654b4a49d6c7": {
@@ -1048,8 +1048,8 @@
      },
      "29bf4c4d-7198-4df4-95c0-79d7030b774e": {
       "name": "Gad 2 Return",
-      "status": "open",
-      "since": "2026-12-20T10:35:02",
+      "status": "closed",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "416f9491-5691-4a90-96a5-7c1617400d45": {
@@ -1096,8 +1096,8 @@
      },
      "b410a496-1ce8-44b8-8363-446cf634c637": {
       "name": "Thunder Alley",
-      "status": "open",
-      "since": "2026-12-30T08:55:01",
+      "status": "closed",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "1dc8f90e-84fe-4664-ac09-4dbb7c6e37e2": {
@@ -1240,8 +1240,8 @@
      },
      "ddccbc20-da5f-428b-ad18-ec9341adde87": {
       "name": "Wilma's",
-      "status": "closed",
-      "since": "2027-01-01T10:45:02",
+      "status": "open",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "bf0c5726-7286-4c70-9430-61ed0dd0e72b": {
@@ -1300,8 +1300,8 @@
      },
      "bdca8044-421c-457b-a10c-a7298fb4ed7e": {
       "name": "Sneaky Pete",
-      "status": "closed",
-      "since": "2027-01-01T11:00:02",
+      "status": "open",
+      "since": "2027-01-01T11:15:01",
       "seen": "2027-01-01"
      },
      "a06f00dc-62a7-4a60-b13c-44bd8be77d82": {
@@ -1876,8 +1876,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T11:10:02",
-   "last_ok_text": "Jan 01 11:10 AM",
+   "last_ok": "2027-01-01T11:15:02",
+   "last_ok_text": "Jan 01 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2739,8 +2739,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T11:10:03",
-   "last_ok_text": "Jan 01 11:10 AM",
+   "last_ok": "2027-01-01T11:15:02",
+   "last_ok_text": "Jan 01 11:15 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12568,22 +12568,22 @@
       "closed": "8:30 AM"
      },
      "16111a9d-f5df-45b4-9447-a82ff1324570": {
-      "closed": "10:10 AM"
+      "opened": "11:15 AM"
      },
      "c438b247-ad5c-4f31-9472-31c8b605590e": {
-      "closed": "10:10 AM"
+      "opened": "11:15 AM"
      },
      "d8f7d983-10a7-4fec-89c0-cb0a667cd583": {
-      "closed": "10:10 AM"
+      "opened": "11:15 AM"
      },
      "3979e1eb-bf2c-41a8-94af-3f39e6ad07d9": {
       "opened": "10:10 AM"
      },
      "f4c3b07f-6657-4160-bdcc-4262a8cf306e": {
-      "closed": "10:10 AM"
+      "opened": "11:15 AM"
      },
      "49007e2a-0256-471d-9660-698c2f46f7dc": {
-      "closed": "10:10 AM"
+      "opened": "11:15 AM"
      },
      "416f9491-5691-4a90-96a5-7c1617400d45": {
       "closed": "10:10 AM"
@@ -12607,7 +12607,7 @@
       "closed": "10:10 AM"
      },
      "b4696d92-ba78-4f0d-b455-0f4cd1c7ce03": {
-      "closed": "10:45 AM"
+      "opened": "11:15 AM"
      },
      "fc5ec9c3-fb87-4ddc-9f9d-f0d7a66aa40e": {
       "opened": "11:10 AM"
@@ -12619,7 +12619,7 @@
       "closed": "10:45 AM"
      },
      "ddccbc20-da5f-428b-ad18-ec9341adde87": {
-      "closed": "10:45 AM"
+      "opened": "11:15 AM"
      },
      "5438c0d0-b92f-4ef0-a9c4-14990374ceeb": {
       "closed": "10:45 AM"
@@ -12652,7 +12652,13 @@
       "opened": "11:10 AM"
      },
      "bdca8044-421c-457b-a10c-a7298fb4ed7e": {
-      "closed": "11:00 AM"
+      "opened": "11:15 AM"
+     },
+     "29bf4c4d-7198-4df4-95c0-79d7030b774e": {
+      "closed": "11:15 AM"
+     },
+     "b410a496-1ce8-44b8-8363-446cf634c637": {
+      "closed": "11:15 AM"
      }
     }
    },
@@ -13015,7 +13021,7 @@
      }
     }
    },
-   "checks": 33
+   "checks": 34
   }
  },
  "last_summary": "2026-12-31",
