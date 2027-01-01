@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:40:01",
-   "last_ok_text": "Jan 01 10:40 AM",
+   "last_ok": "2027-01-01T10:45:01",
+   "last_ok_text": "Jan 01 10:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -683,8 +683,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:40:02",
-   "last_ok_text": "Jan 01 10:40 AM",
+   "last_ok": "2027-01-01T10:45:02",
+   "last_ok_text": "Jan 01 10:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -856,8 +856,8 @@
      },
      "b4696d92-ba78-4f0d-b455-0f4cd1c7ce03": {
       "name": "Barry Barry Steep",
-      "status": "open",
-      "since": "2026-12-11T09:53:07",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "925bd7cb-78b9-4ec3-a358-23e772fd2bf6": {
@@ -1216,20 +1216,20 @@
      },
      "fc5ec9c3-fb87-4ddc-9f9d-f0d7a66aa40e": {
       "name": "Cirque Traverse",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "c8ecd09a-e781-4c1e-b6b3-811d11d86488": {
       "name": "Gad Chutes",
-      "status": "open",
-      "since": "2026-12-13T09:43:36",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "3ea3bab3-32a0-48fc-901f-0a1aadaaeee7": {
       "name": "Restaurant Roll",
-      "status": "open",
-      "since": "2026-12-11T09:53:07",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "4c3b3527-3b3a-4ee2-aeaf-c9a3145e7a09": {
@@ -1240,8 +1240,8 @@
      },
      "ddccbc20-da5f-428b-ad18-ec9341adde87": {
       "name": "Wilma's",
-      "status": "open",
-      "since": "2026-12-11T09:53:07",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "bf0c5726-7286-4c70-9430-61ed0dd0e72b": {
@@ -1378,50 +1378,50 @@
      },
      "5438c0d0-b92f-4ef0-a9c4-14990374ceeb": {
       "name": "Upper Primrose Path",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "7683c47e-4b64-4dfc-a130-d6e23a36e01b": {
       "name": "Great Scott",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "50cf1b5a-87eb-44f4-a8f9-27720bd8c151": {
       "name": "Upper Cirque",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "450e2c24-ea6d-4c00-a0ed-c5724d5f3bb2": {
       "name": "Middle Cirque",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "11fce765-37e7-4f2f-bfb8-96b8b144bb3d": {
       "name": "Lower Cirque",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "0cdd709d-ece6-46b6-8a66-bc85759b37b7": {
       "name": "Glen's",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "3d855a64-4f3f-4bcc-bbd0-86d811ab5907": {
       "name": "Tower 3",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "6c18404f-7673-4603-83f6-a668117b027d": {
       "name": "Dalton's Draw",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "50192469-858b-49e3-8d0f-e46e4a52b20d": {
@@ -1432,8 +1432,8 @@
      },
      "26dfe995-a5f5-4901-8482-543c021ced79": {
       "name": "Upper Mach Schnell",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "dc9ba12c-0a3a-4776-a3b9-6206dc1089ea": {
@@ -1480,8 +1480,8 @@
      },
      "d52bafd6-efb7-4bc6-8890-507cb5b6bf05": {
       "name": "Upper Silver Fox",
-      "status": "open",
-      "since": "2026-12-12T11:34:30",
+      "status": "closed",
+      "since": "2027-01-01T10:45:02",
       "seen": "2027-01-01"
      },
      "ebe6df75-e0a0-41dc-b2e6-9ffd68102c3b": {
@@ -1876,8 +1876,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:40:03",
-   "last_ok_text": "Jan 01 10:40 AM",
+   "last_ok": "2027-01-01T10:45:02",
+   "last_ok_text": "Jan 01 10:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2739,8 +2739,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T10:40:03",
-   "last_ok_text": "Jan 01 10:40 AM",
+   "last_ok": "2027-01-01T10:45:02",
+   "last_ok_text": "Jan 01 10:45 AM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -12605,6 +12605,51 @@
      },
      "3242a94a-3bb8-4886-ac0f-5be08beb363e": {
       "closed": "10:10 AM"
+     },
+     "b4696d92-ba78-4f0d-b455-0f4cd1c7ce03": {
+      "closed": "10:45 AM"
+     },
+     "fc5ec9c3-fb87-4ddc-9f9d-f0d7a66aa40e": {
+      "closed": "10:45 AM"
+     },
+     "c8ecd09a-e781-4c1e-b6b3-811d11d86488": {
+      "closed": "10:45 AM"
+     },
+     "3ea3bab3-32a0-48fc-901f-0a1aadaaeee7": {
+      "closed": "10:45 AM"
+     },
+     "ddccbc20-da5f-428b-ad18-ec9341adde87": {
+      "closed": "10:45 AM"
+     },
+     "5438c0d0-b92f-4ef0-a9c4-14990374ceeb": {
+      "closed": "10:45 AM"
+     },
+     "7683c47e-4b64-4dfc-a130-d6e23a36e01b": {
+      "closed": "10:45 AM"
+     },
+     "50cf1b5a-87eb-44f4-a8f9-27720bd8c151": {
+      "closed": "10:45 AM"
+     },
+     "450e2c24-ea6d-4c00-a0ed-c5724d5f3bb2": {
+      "closed": "10:45 AM"
+     },
+     "11fce765-37e7-4f2f-bfb8-96b8b144bb3d": {
+      "closed": "10:45 AM"
+     },
+     "0cdd709d-ece6-46b6-8a66-bc85759b37b7": {
+      "closed": "10:45 AM"
+     },
+     "3d855a64-4f3f-4bcc-bbd0-86d811ab5907": {
+      "closed": "10:45 AM"
+     },
+     "6c18404f-7673-4603-83f6-a668117b027d": {
+      "closed": "10:45 AM"
+     },
+     "26dfe995-a5f5-4901-8482-543c021ced79": {
+      "closed": "10:45 AM"
+     },
+     "d52bafd6-efb7-4bc6-8890-507cb5b6bf05": {
+      "closed": "10:45 AM"
      }
     }
    },
@@ -12967,7 +13012,7 @@
      }
     }
    },
-   "checks": 27
+   "checks": 28
   }
  },
  "last_summary": "2026-12-31",
