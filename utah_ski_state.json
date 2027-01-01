@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T13:45:01",
-   "last_ok_text": "Jan 01 1:45 PM",
+   "last_ok": "2027-01-01T13:50:00",
+   "last_ok_text": "Jan 01 1:50 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -60,10 +60,10 @@
      },
      "541": {
       "name": "Summit Express",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
       "seen": "2027-01-01",
-      "label": "Wind Hold"
+      "label": "Closed (opens tomorrow)"
      },
      "542": {
       "name": "Honeycomb Return",
@@ -390,15 +390,17 @@
      },
      "3322": {
       "name": "Back Door",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3323": {
       "name": "Broadway",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3341": {
       "name": "Cathedral Cirque",
@@ -408,33 +410,38 @@
      },
      "3333": {
       "name": "Corner Chute",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3324": {
       "name": "Dynamite",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3325": {
       "name": "Front Door",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3344": {
       "name": "Headwall Forest",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3326": {
       "name": "Liberty",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3346": {
       "name": "Middle Slope",
@@ -450,9 +457,10 @@
      },
      "3327": {
       "name": "Mine",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3313": {
       "name": "North Star",
@@ -498,9 +506,10 @@
      },
      "3336": {
       "name": "Shaft",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3328": {
       "name": "SolBright",
@@ -516,9 +525,10 @@
      },
      "3317": {
       "name": "Summit Access East",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3281": {
       "name": "Summit Access West",
@@ -534,9 +544,10 @@
      },
      "3319": {
       "name": "Zip-A-Dee",
-      "status": "hold",
-      "since": "2027-01-01T12:05:00",
-      "seen": "2027-01-01"
+      "status": "closed",
+      "since": "2027-01-01T13:50:00",
+      "seen": "2027-01-01",
+      "label": "Closed (opens tomorrow)"
      },
      "3329": {
       "name": "Black Bess",
@@ -672,8 +683,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T13:45:01",
-   "last_ok_text": "Jan 01 1:45 PM",
+   "last_ok": "2027-01-01T13:50:01",
+   "last_ok_text": "Jan 01 1:50 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1865,8 +1876,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T13:45:01",
-   "last_ok_text": "Jan 01 1:45 PM",
+   "last_ok": "2027-01-01T13:50:01",
+   "last_ok_text": "Jan 01 1:50 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2728,8 +2739,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T13:45:02",
-   "last_ok_text": "Jan 01 1:45 PM",
+   "last_ok": "2027-01-01T13:50:01",
+   "last_ok_text": "Jan 01 1:50 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -13010,7 +13021,7 @@
      }
     }
    },
-   "checks": 65
+   "checks": 66
   }
  },
  "last_summary": "2026-12-31",
