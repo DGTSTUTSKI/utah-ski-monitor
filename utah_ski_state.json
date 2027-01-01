@@ -5,8 +5,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T12:00:00",
-   "last_ok_text": "Jan 01 12:00 PM",
+   "last_ok": "2027-01-01T12:05:00",
+   "last_ok_text": "Jan 01 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -60,10 +60,10 @@
      },
      "541": {
       "name": "Summit Express",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
       "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "label": "Wind Hold"
      },
      "542": {
       "name": "Honeycomb Return",
@@ -390,17 +390,15 @@
      },
      "3322": {
       "name": "Back Door",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3323": {
       "name": "Broadway",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3341": {
       "name": "Cathedral Cirque",
@@ -410,38 +408,33 @@
      },
      "3333": {
       "name": "Corner Chute",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3324": {
       "name": "Dynamite",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3325": {
       "name": "Front Door",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3344": {
       "name": "Headwall Forest",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3326": {
       "name": "Liberty",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3346": {
       "name": "Middle Slope",
@@ -457,10 +450,9 @@
      },
      "3327": {
       "name": "Mine",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3313": {
       "name": "North Star",
@@ -506,10 +498,9 @@
      },
      "3336": {
       "name": "Shaft",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3328": {
       "name": "SolBright",
@@ -525,10 +516,9 @@
      },
      "3317": {
       "name": "Summit Access East",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3281": {
       "name": "Summit Access West",
@@ -544,10 +534,9 @@
      },
      "3319": {
       "name": "Zip-A-Dee",
-      "status": "expected",
-      "since": "2027-01-01T08:30:18",
-      "seen": "2027-01-01",
-      "label": "Pending Avalanche Mitigation"
+      "status": "hold",
+      "since": "2027-01-01T12:05:00",
+      "seen": "2027-01-01"
      },
      "3329": {
       "name": "Black Bess",
@@ -683,8 +672,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T12:00:02",
-   "last_ok_text": "Jan 01 12:00 PM",
+   "last_ok": "2027-01-01T12:05:01",
+   "last_ok_text": "Jan 01 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -1876,8 +1865,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T12:00:02",
-   "last_ok_text": "Jan 01 12:00 PM",
+   "last_ok": "2027-01-01T12:05:01",
+   "last_ok_text": "Jan 01 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -2739,8 +2728,8 @@
    "fail_count": 0,
    "fail_alerted": false,
    "last_error": "",
-   "last_ok": "2027-01-01T12:00:02",
-   "last_ok_text": "Jan 01 12:00 PM",
+   "last_ok": "2027-01-01T12:05:02",
+   "last_ok_text": "Jan 01 12:05 PM",
    "odd_statuses": [],
    "items": {
     "lifts": {
@@ -13021,7 +13010,7 @@
      }
     }
    },
-   "checks": 43
+   "checks": 44
   }
  },
  "last_summary": "2026-12-31",
